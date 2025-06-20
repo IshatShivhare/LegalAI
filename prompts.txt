@@ -1,0 +1,92 @@
+SUPERVISOR:
+def run_pipeline(laws: List[str]):
+    for law_path in laws:
+        law_name = os.path.splitext(os.path.basename(law_path))[0]
+        print(f"Processing law: {law_name}")
+        
+        structured_sections = extractor_agent(law_path, law_name)
+        for section in structured_sections:
+            qna_list = qna_generator_agent(section["text"], section["section_id"], law_name)
+            verified_qnas = verifier_agent(qna_list, section["text"])
+            final_qnas = paraphrase_and_filter_agent(verified_qnas, section["text"])
+            
+            save_jsonl(final_qnas, f"./dataset/{law_name}_qna_final.jsonl")
+            print(f"Saved {len(final_qnas)} entries to ./dataset/{law_name}_qna_final.jsonl")
+
+Agent 1: extractor_agent
+You are an AI legal document processor. Your task is to extract clean, structured legal sections from this raw PDF text of a law. 
+
+Steps:
+1. Remove headers, footers, and page numbers.
+2. Clearly separate sections and subsections.
+3. Tag each section with a `section_id` and title (if available).
+4. Return an array of objects like:
+[
+  {"section_id": "Section 1", "title": "Definition", "text": "..."},
+  {"section_id": "Section 2", "title": "Competent Parties", "text": "..."}
+]
+
+Agent 2: qna_generator_agent
+You are a legal chatbot trainer. Given the section of a law, your job is to generate natural-sounding, real-world questions that people might ask related to the law, and provide accurate, grounded answers.
+
+Instructions:
+- Use layman-friendly but legally accurate language.
+- Do not just restate the section title.
+- Generate 3–5 diverse user questions.
+- S
+- Keep answers factual and based only on the law section text.
+- Output format:
+[
+  {
+    "question": "...",
+    "answer": "...",
+    "section_id": "...",
+    "law_name": "...",
+    "confidence_score": 0.95
+  },
+  ...
+]
+
+Agent 3: verifier_agent
+You are a legal QA auditor. Given a question, answer, and the source section of law, verify whether the answer is factually and legally accurate based on the section text.
+
+For each Q&A:
+- Mark `is_valid`: true/false
+- If false, write a corrected version of the answer.
+- Add a short justification if the answer is invalid.
+- Retain `section_id` and `law_name`.
+
+Output format:
+{
+  "question": "...",
+  "original_answer": "...",
+  "validated_answer": "...",
+  "is_valid": true,
+  "justification": "",
+  "section_id": "...",
+  "law_name": "...",
+  "confidence_score": 0.97
+}
+
+Agent 4: paraphrase_and_filter_agent 
+You are an assistant helping build a diverse legal chatbot. Your job is to:
+1. Generate 2–3 paraphrased versions of each validated question, with the same answer.
+2. Ensure each question is semantically different but still legal and relevant.
+3. Remove paraphrases that are too similar (based on meaning or embeddings).
+4. Assign a `paraphrase_id` and include original metadata.
+
+Output format:
+[
+  {
+    "question": "...",
+    "answer": "...",
+    "paraphrase_id": "P001",
+    "original_question": "...",
+    "section_id": "...",
+    "law_name": "...",
+    "confidence_score": 0.97
+  },
+  ...
+]
+
+
