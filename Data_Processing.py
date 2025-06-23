@@ -3,7 +3,7 @@ import json
 import re
 import uuid
 import fitz  # PyMuPDF
-from typing import List, Dict, Optional
+from typing import List, Dict, Optional, Tuple
 from sentence_transformers import SentenceTransformer, util
 from openai import OpenAI
 import chromadb
@@ -212,83 +212,27 @@ def clean_text(text: str) -> str:
     text = re.sub(r'[^\w\s\.\,\;\:\(\)\-\[\]]', '', text)
     return text.strip()
 
-def split_into_sections(full_text: str, act_name: str) -> List[Dict]:
-    """Enhanced section splitting with better pattern matching"""
-    # Clean the text first
-    full_text = clean_text(full_text)
-    
-    # Multiple patterns for different document structures
-    chapter_patterns = [
-        r"(CHAPTER\s+[IVXLCDM]+\b[^\n]*)",
-        r"(Chapter\s+\d+[^\n]*)",
-        r"(PART\s+[IVXLCDM]+[^\n]*)",
-        r"(Part\s+\d+[^\n]*)"
-    ]
-    
-    section_patterns = [
-        r"(\d+\.\s[^\n]*)",
-        r"(Section\s+\d+[^\n]*)",
-        r"(\(\d+\)[^\n]*)"
-    ]
-    
-    # Try different patterns
-    splits = None
-    used_pattern = None
-    
-    for pattern in chapter_patterns:
-        splits = re.split(pattern, full_text, flags=re.IGNORECASE)
-        if len(splits) > 3:  # Found meaningful splits
-            used_pattern = pattern
-            break
-    
-    if not splits or len(splits) <= 1:
-        # Fallback: split by sections only
-        for pattern in section_patterns:
-            splits = re.split(pattern, full_text, flags=re.IGNORECASE)
-            if len(splits) > 3:
-                used_pattern = pattern
-                break
-    
-    structured = []
-    
-    if splits and len(splits) > 1:
-        # Process splits
-        preface = splits[0].strip()
-        if preface and len(preface) > 50:
-            structured.append({
-                "act": act_name,
-                "chapter": "Introduction",
-                "section_id": "0",
-                "title": "Preface",
-                "text": preface
-            })
-
+def split_into_parts(full_text: str) -> Tuple[str, List[Dict]]:
+    """Split the full text into parts using 'PART I', 'PART II', etc. Return preamble and parts."""
+    part_pattern = r"(PART\s+[IVXLCDM]+\s*-?\s*[^\n]*)"
+    cleaned_text = clean_text(full_text)
+    splits = re.split(part_pattern, cleaned_text, flags=re.IGNORECASE)
+    parts = []
+    preamble = ""
+    if len(splits) > 1:
+        preamble = splits[0].strip()
+        if preamble:
+            parts.append({"part_title": "Preface", "text": preamble})
         for i in range(1, len(splits), 2):
             if i + 1 < len(splits):
-                heading = splits[i].strip()
-                content = splits[i + 1].strip()
-                
-                if content and len(content) > 30:
-                    structured.append({
-                        "act": act_name,
-                        "chapter": heading,
-                        "section_id": f"sec_{i//2}",
-                        "title": heading,
-                        "text": content
-                    })
+                part_title = splits[i].strip()
+                part_text = splits[i + 1].strip()
+                if part_text:
+                    parts.append({"part_title": part_title, "text": part_text})
     else:
-        # Fallback: treat entire text as one section
-        if full_text and len(full_text) > 100:
-            structured.append({
-                "act": act_name,
-                "chapter": "Main Content",
-                "section_id": "1",
-                "title": act_name,
-                "text": full_text
-            })
-
-    logger.info(f"📑 Extracted {len(structured)} sections using pattern: {used_pattern}")
-    return structured
+        preamble = cleaned_text.strip()
+        parts.append({"part_title": "Main Content", "text": preamble})
+    return preamble, parts
 
 # === Agent Classes ===
 class ExtractorAgent:
@@ -296,70 +240,75 @@ class ExtractorAgent:
     
     def process(self, law_path: str, law_name: str) -> List[Dict]:
         logger.info(f"📖 Extracting sections from {law_name}...")
-        
         try:
             with fitz.open(law_path) as doc:
                 full_text = "\n".join(page.get_text() for page in doc)
-            
             if not full_text.strip():
                 logger.warning(f"⚠️ No text extracted from {law_path}")
                 return []
-                
-            structured_sections = split_into_sections(full_text, law_name)
-            
-            # Process sections with LLM for better structuring
-            final_output = []
-            for idx, sec in enumerate(structured_sections):
-                if not sec.get('text') or len(sec['text'].strip()) < 50:
-                    continue
-                
-                processed_section = self._process_with_llm(sec, idx)
-                if processed_section:
-                    final_output.append(processed_section)
-            
-            logger.info(f"✅ Processed {len(final_output)} sections")
-            return final_output
-            
+            # Step 1: Split into parts and extract preamble
+            preamble, parts = split_into_parts(full_text)
+            all_sections = []
+            for part_idx, part in enumerate(parts):
+                part_title = part["part_title"]
+                part_text = part["text"]
+                # Step 2: Use LLM to split part into sections with metadata
+                sections = self._process_with_llm({
+                    "act": law_name,
+                    "part_number": part_idx,
+                    "part_title": part_title,
+                    "text": part_text,
+                    "preamble": preamble
+                }, part_idx)
+                if sections and isinstance(sections, list):
+                    for sec in sections:
+                        if not sec.get('text') or len(sec['text'].strip()) < 50:
+                            continue
+                        # Attach preamble/act_metadata to each section
+                        sec['preamble'] = preamble
+                        all_sections.append(sec)
+            logger.info(f"✅ Processed {len(all_sections)} sections from all parts")
+            return all_sections
         except Exception as e:
             logger.error(f"❌ Error in extractor agent: {e}")
             return []
     
-    def _process_with_llm(self, section: Dict, idx: int) -> Optional[Dict]:
-        """Process section with LLM for better structuring"""
+    def _process_with_llm(self, part: Dict, idx: int) -> Optional[List[Dict]]:
+        """Process part with LLM to split into sections with metadata"""
         prompt = (
-            "You are an AI legal document processor. Clean and structure this legal section.\n"
-            "Return ONLY a valid JSON object with these fields: act, chapter, section_id, title, text\n"
-            "Preserve all legal content but clean formatting issues.\n\n"
-            f"Act: {section['act']}\nChapter: {section['chapter']}\nSection ID: {section['section_id']}\n"
-            f"Title: {section['title']}\nText:\n{section['text'][:3000]}"
+            "You are an AI legal document processor. Split the following legal PART into its constituent SECTIONS. "
+            "For each section, extract and return the following fields: act, part_number, part_title, section_number, section_name, text. "
+            "If available, also include amendments as a field. "
+            "Additionally, the following metadata about the Act is provided and should be included as a 'preamble' field in each section: "
+            f"{part.get('preamble', '')}\n"
+            "Return ONLY a valid JSON array of section objects, e.g. "
+            "[{'act': ..., 'part_number': ..., 'part_title': ..., 'section_number': ..., 'section_name': ..., 'text': ..., 'amendments': ..., 'preamble': ...}, ...] "
+            "Do not omit any sections.\n\n"
+            f"Act: {part['act']}\nPart Number: {part['part_number']}\nPart Title: {part['part_title']}\nText:\n{part['text'][:3000]}"
         )
-        
         try:
             response = client.chat.completions.create(
-                extra_headers=HEADERS,
+                extra_headers=OPENROUTER_HEADERS,
                 model="mistralai/mistral-7b-instruct:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.1,
                 max_tokens=2000
             )
-            
             response_text = response.choices[0].message.content.strip()
-            
             # Clean and parse JSON
             if "```json" in response_text:
-                response_text = response_text.split("```json")[1].split("```")[0]
+                response_text = response_text.split("```json")[1].split("```", 1)[0]
             elif "```" in response_text:
-                response_text = response_text.split("```")[1].split("```")[0]
-            
+                response_text = response_text.split("```", 1)[1].split("```", 1)[0]
             try:
-                structured = json.loads(response_text.strip())
-                return structured if isinstance(structured, dict) else section
+                structured = json.loads(response_text.strip().replace("'", '"'))
+                return structured if isinstance(structured, list) else None
             except json.JSONDecodeError:
-                return section
-                
+                logger.warning(f"⚠️ LLM JSON decode failed for part {idx+1}")
+                return None
         except Exception as e:
-            logger.warning(f"⚠️ LLM processing failed for section {idx + 1}: {e}")
-            return section
+            logger.warning(f"⚠️ LLM processing failed for part {idx + 1}: {e}")
+            return None
 
 class QnAGeneratorAgent:
     """Generate Q&A with RAG context"""
@@ -394,7 +343,7 @@ class QnAGeneratorAgent:
 
         try:
             response = client.chat.completions.create(
-                extra_headers=HEADERS,
+                extra_headers=OPENROUTER_HEADERS,
                 model="mistralai/mistral-7b-instruct:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.3,
@@ -474,7 +423,7 @@ class VerifierAgent:
 
         try:
             response = client.chat.completions.create(
-                extra_headers=HEADERS,
+                extra_headers=OPENROUTER_HEADERS,
                 model="mistralai/mistral-7b-instruct:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.1,
@@ -547,7 +496,7 @@ class ParaphraseAgent:
 
         try:
             response = client.chat.completions.create(
-                extra_headers=HEADERS,
+                extra_headers=OPENROUTER_HEADERS,
                 model="mistralai/mistral-7b-instruct:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.4,
