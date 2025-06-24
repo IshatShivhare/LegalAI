@@ -212,104 +212,151 @@ def clean_text(text: str) -> str:
     text = re.sub(r'[^\w\s\.\,\;\:\(\)\-\[\]]', '', text)
     return text.strip()
 
-def split_into_parts(full_text: str) -> Tuple[str, List[Dict]]:
-    """Split the full text into parts using 'PART I', 'PART II', etc. Return preamble and parts."""
-    part_pattern = r"(PART\s+[IVXLCDM]+\s*-?\s*[^\n]*)"
-    cleaned_text = clean_text(full_text)
-    splits = re.split(part_pattern, cleaned_text, flags=re.IGNORECASE)
-    parts = []
-    preamble = ""
-    if len(splits) > 1:
-        preamble = splits[0].strip()
-        if preamble:
-            parts.append({"part_title": "Preface", "text": preamble})
-        for i in range(1, len(splits), 2):
-            if i + 1 < len(splits):
-                part_title = splits[i].strip()
-                part_text = splits[i + 1].strip()
-                if part_text:
-                    parts.append({"part_title": part_title, "text": part_text})
-    else:
-        preamble = cleaned_text.strip()
-        parts.append({"part_title": "Main Content", "text": preamble})
-    return preamble, parts
-
 # === Agent Classes ===
 class ExtractorAgent:
-    """Extracts and structures legal sections from PDF"""
+    """Extracts and structures legal sections from PDF with hierarchical organization"""
     
-    def process(self, law_path: str, law_name: str) -> List[Dict]:
-        logger.info(f"📖 Extracting sections from {law_name}...")
+    def process(self, law_path: str, law_name: str) -> Dict:
+        logger.info(f"📖 Extracting hierarchical structure from {law_name}...")
         try:
+            # Extract full text from PDF
             with fitz.open(law_path) as doc:
                 full_text = "\n".join(page.get_text() for page in doc)
+            
             if not full_text.strip():
                 logger.warning(f"⚠️ No text extracted from {law_path}")
-                return []
-            # Step 1: Split into parts and extract preamble
-            preamble, parts = split_into_parts(full_text)
-            all_sections = []
-            for part_idx, part in enumerate(parts):
-                part_title = part["part_title"]
-                part_text = part["text"]
-                # Step 2: Use LLM to split part into sections with metadata
-                sections = self._process_with_llm({
-                    "act": law_name,
-                    "part_number": part_idx,
-                    "part_title": part_title,
-                    "text": part_text,
-                    "preamble": preamble
-                }, part_idx)
-                if sections and isinstance(sections, list):
-                    for sec in sections:
-                        if not sec.get('text') or len(sec['text'].strip()) < 50:
-                            continue
-                        # Attach preamble/act_metadata to each section
-                        sec['preamble'] = preamble
-                        all_sections.append(sec)
-            logger.info(f"✅ Processed {len(all_sections)} sections from all parts")
-            return all_sections
+                return self._empty_structure(law_name)
+            
+            # Process entire document with LLM
+            structured_law = self._process_with_llm(full_text, law_name)
+            
+            if not structured_law:
+                logger.warning(f"⚠️ LLM processing failed for {law_name}")
+                return self._empty_structure(law_name)
+            
+            logger.info(f"✅ Successfully processed {law_name} with hierarchical structure")
+            return structured_law
+            
         except Exception as e:
             logger.error(f"❌ Error in extractor agent: {e}")
-            return []
+            return self._empty_structure(law_name)
     
-    def _process_with_llm(self, part: Dict, idx: int) -> Optional[List[Dict]]:
-        """Process part with LLM to split into sections with metadata"""
-        prompt = (
-            "You are an AI legal document processor. Split the following legal PART into its constituent SECTIONS. "
-            "For each section, extract and return the following fields: act, part_number, part_title, section_number, section_name, text. "
-            "If available, also include amendments as a field. "
-            "Additionally, the following metadata about the Act is provided and should be included as a 'preamble' field in each section: "
-            f"{part.get('preamble', '')}\n"
-            "Return ONLY a valid JSON array of section objects, e.g. "
-            "[{'act': ..., 'part_number': ..., 'part_title': ..., 'section_number': ..., 'section_name': ..., 'text': ..., 'amendments': ..., 'preamble': ...}, ...] "
-            "Do not omit any sections.\n\n"
-            f"Act: {part['act']}\nPart Number: {part['part_number']}\nPart Title: {part['part_title']}\nText:\n{part['text'][:3000]}"
-        )
+    def _process_with_llm(self, full_text: str, law_name: str) -> Optional[Dict]:
+        """Process entire document with LLM to extract hierarchical structure"""
+        
+        # Truncate text if too long (adjust based on model's context limit)
+        text_to_process = clean_text(full_text)
+        
+        prompt = f"""You are an AI legal document processor. Analyze the following legal document and structure it hierarchically into parts, chapters, and sections.
+
+IMPORTANT: Return ONLY a valid JSON object with the following exact structure:
+{{
+    "law_name": "{law_name}",
+    "preamble": "extracted preamble or introductory text",
+    "parts": [
+        {{
+            "part_number": "number or identifier",
+            "part_title": "title of the part",
+            "chapters": [
+                {{
+                    "chapter_number": "number or identifier", 
+                    "chapter_title": "title of the chapter",
+                    "sections": [
+                        {{
+                            "section_number": "number or identifier",
+                            "section_name": "name/title of the section",
+                            "text": "full text content of the section",
+                            "amendments": "any amendments mentioned (if any)",
+                            "metadata": "any metadata mentioned (if any)"
+                        }}
+                    ]
+                }}
+            ]
+        }}
+    ]
+}}
+
+RULES:
+1. If no parts are found, create a single part with part_number: "1" and part_title: "Main"
+2. If no chapters are found within a part, create a single chapter with chapter_number: "1" and chapter_title: "General"
+3. Extract all numbered sections you can identify
+4. Include preamble/introductory text at the document level
+5. For metadata, extract any relevant information like effective dates, state jurisdiction, cross-references
+6. If amendments are mentioned, include them in the amendments field
+7. Ensure all text content is preserved in the appropriate sections
+8. IMPORTANT: Look for schedules at the end of the document (often marked as "Schedule", "Annexure", "Appendix", etc.) and extract them separately
+9. If no schedules are found, return an empty schedules array
+
+Document to process:
+{text_to_process}"""
+
         try:
             response = client.chat.completions.create(
                 extra_headers=OPENROUTER_HEADERS,
-                model="mistralai/mistral-7b-instruct:free",
+                model="google/gemini-2.0-flash-exp:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.1,
-                max_tokens=2000
+                max_tokens=4000
             )
+            
             response_text = response.choices[0].message.content.strip()
-            # Clean and parse JSON
+            
+            # Clean JSON response
             if "```json" in response_text:
                 response_text = response_text.split("```json")[1].split("```", 1)[0]
             elif "```" in response_text:
                 response_text = response_text.split("```", 1)[1].split("```", 1)[0]
+            
             try:
-                structured = json.loads(response_text.strip().replace("'", '"'))
-                return structured if isinstance(structured, list) else None
-            except json.JSONDecodeError:
-                logger.warning(f"⚠️ LLM JSON decode failed for part {idx+1}")
+                structured = json.loads(response_text.strip())
+                return structured
+                    
+            except json.JSONDecodeError as e:
+                logger.warning(f"⚠️ LLM JSON decode failed: {e}")
                 return None
+                
         except Exception as e:
-            logger.warning(f"⚠️ LLM processing failed for part {idx + 1}: {e}")
+            logger.warning(f"⚠️ LLM processing failed: {e}")
             return None
-
+    
+    def _empty_structure(self, law_name: str) -> Dict:
+        """Return empty structure in case of failure"""
+        return {
+            "law_name": law_name,
+            "preamble": "",
+            "parts": [{
+                "part_number": "1",
+                "part_title": "Main",
+                "chapters": [{
+                    "chapter_number": "1", 
+                    "chapter_title": "General",
+                    "sections": []
+                }]
+            }],
+            "schedules": []
+        }
+    
+    def get_all_sections(self, structured_law: Dict) -> List[Dict]:
+        """Extract all sections from structured law for compatibility with existing code"""
+        all_sections = []
+        
+        for part in structured_law.get("parts", []):
+            for chapter in part.get("chapters", []):
+                for section in chapter.get("sections", []):
+                    # Add hierarchical context to each section
+                    section_with_context = {
+                        **section,
+                        "law_name": structured_law["law_name"],
+                        "preamble": structured_law.get("preamble", ""),
+                        "part_number": part.get("part_number"),
+                        "part_title": part.get("part_title"),
+                        "chapter_number": chapter.get("chapter_number"),
+                        "chapter_title": chapter.get("chapter_title")
+                    }
+                    all_sections.append(section_with_context)
+        
+        return all_sections
+   
 class QnAGeneratorAgent:
     """Generate Q&A with RAG context"""
     
@@ -542,25 +589,44 @@ class RAGSFTPipeline:
             law_name = os.path.splitext(os.path.basename(law_path))[0]
             logger.info(f"\n📘 Processing law: {law_name}")
 
-            # Step 1: Extract sections
-            structured_sections = self.extractor.process(law_path, law_name)
-            if not structured_sections:
-                logger.error(f"❌ No sections extracted from {law_name}")
+            # Step 1: Extract hierarchical structure
+            structured_law = self.extractor.process(law_path, law_name)
+            if not structured_law:
+                logger.error(f"❌ No structure extracted from {law_name}")
                 continue
 
-            # Step 2: Store in vector database
-            success = self.vector_db.add_sections(structured_sections)
+            # Step 2: Convert to flat sections for vector DB and processing
+            flat_sections = self.extractor.get_all_sections(structured_law)
+            if not flat_sections:
+                logger.error(f"❌ No sections found in {law_name}")
+                continue
+
+            logger.info(f"📊 Extracted structure: {len(structured_law.get('parts', []))} parts, "
+                       f"{sum(len(part.get('chapters', [])) for part in structured_law.get('parts', []))} chapters, "
+                       f"{len(flat_sections)} sections, "
+                       f"{len(structured_law.get('schedules', []))} schedules")
+
+            # Step 3: Store in vector database
+            success = self.vector_db.add_sections(flat_sections)
             if not success:
                 logger.warning("⚠️ Failed to store some sections in vector DB")
             
-            # Step 3: Test RAG functionality
+            # Step 4: Test RAG functionality
             stats = self.vector_db.get_collection_stats()
             logger.info(f"📊 Vector DB now contains {stats['total_documents']} documents")
 
-            # Step 4: Generate Q&A with all agents
+            # Step 5: Generate Q&A with all agents
             all_qnas = []
-            for i, section in enumerate(structured_sections):
-                logger.info(f"\n📝 Processing section {i+1}/{len(structured_sections)}: {section.get('title', 'Untitled')[:50]}...")
+            total_items = len(flat_sections) + len(structured_law.get('schedules', []))
+            current_item = 0
+            
+            # Process sections
+            for section in flat_sections:
+                current_item += 1
+                logger.info(f"\n📝 Processing section {current_item}/{total_items}: "
+                           f"Part {section.get('part_number', 'N/A')} - "
+                           f"Chapter {section.get('chapter_number', 'N/A')} - "
+                           f"Section {section.get('section_number', 'N/A')}")
                 
                 if not section.get('text') or len(section['text'].strip()) < 100:
                     logger.info("⏭️ Skipping short section")
@@ -586,33 +652,115 @@ class RAGSFTPipeline:
                 except Exception as e:
                     logger.error(f"⚠️ Error processing section: {e}")
                     continue
+            
+            # Process schedules separately
+            for schedule in structured_law.get('schedules', []):
+                current_item += 1
+                logger.info(f"\n📋 Processing schedule {current_item}/{total_items}: "
+                           f"Schedule {schedule.get('schedule_number', 'N/A')} - "
+                           f"{schedule.get('schedule_title', 'Untitled')[:50]}")
+                
+                if not schedule.get('content') or len(schedule['content'].strip()) < 100:
+                    logger.info("⏭️ Skipping short schedule")
+                    continue
+                
+                # Convert schedule to section-like format for processing
+                schedule_section = {
+                    'law_name': structured_law['law_name'],
+                    'preamble': structured_law.get('preamble', ''),
+                    'type': 'schedule',
+                    'schedule_number': schedule.get('schedule_number'),
+                    'section_name': schedule.get('schedule_title', 'Schedule'),
+                    'text': schedule.get('content'),
+                    'metadata': schedule.get('metadata', {})
+                }
+                
+                try:
+                    # Generate Q&A for schedule
+                    qna_list = self.qna_generator.process(schedule_section)
+                    if not qna_list:
+                        continue
+                    
+                    # Verify Q&A
+                    verified_qnas = self.verifier.process(qna_list, schedule_section)
+                    if not verified_qnas:
+                        continue
+                    
+                    # Paraphrase and filter
+                    final_qnas = self.paraphraser.process(verified_qnas, schedule_section)
+                    all_qnas.extend(final_qnas)
+                    
+                    logger.info(f"✅ Schedule complete: {len(final_qnas)} final Q&A pairs")
+                    
+                except Exception as e:
+                    logger.error(f"⚠️ Error processing schedule: {e}")
+                    continue
 
-            # Step 5: Save results
+            # Step 6: Save results
             if all_qnas:
+                # Create output directory
+                os.makedirs("./dataset", exist_ok=True)
+                
                 output_path = f"./dataset/{law_name}_qna_final.jsonl"
                 save_jsonl(all_qnas, output_path)
                 logger.info(f"\n🎉 Pipeline complete! Saved {len(all_qnas)} Q&A pairs to {output_path}")
                 
-                # Save structured sections for reference
+                # Save full hierarchical structure
+                structure_path = f"./dataset/{law_name}_structure.json"
+                with open(structure_path, 'w', encoding='utf-8') as f:
+                    json.dump(structured_law, f, indent=2, ensure_ascii=False)
+                logger.info(f"📁 Full structure saved to {structure_path}")
+                
+                # Save flat sections for reference
                 sections_path = f"./dataset/{law_name}_sections.json"
                 with open(sections_path, 'w', encoding='utf-8') as f:
-                    json.dump(structured_sections, f, indent=2, ensure_ascii=False)
+                    json.dump(flat_sections, f, indent=2, ensure_ascii=False)
+                logger.info(f"📄 Flat sections saved to {sections_path}")
                 
-                # Save summary
+                # Save detailed summary
                 summary = {
                     "law_name": law_name,
-                    "total_sections": len(structured_sections),
-                    "total_qna_pairs": len(all_qnas),
-                    "vector_db_documents": stats['total_documents'],
-                    "output_file": output_path,
-                    "sections_file": sections_path,
-                    "embedding_model": MODEL_NAME
+                    "structure": {
+                        "total_parts": len(structured_law.get('parts', [])),
+                        "total_chapters": sum(len(part.get('chapters', [])) for part in structured_law.get('parts', [])),
+                        "total_sections": len(flat_sections),
+                        "total_schedules": len(structured_law.get('schedules', []))
+                    },
+                    "processing": {
+                        "total_qna_pairs": len(all_qnas),
+                        "vector_db_documents": stats['total_documents']
+                    },
+                    "files": {
+                        "qna_output": output_path,
+                        "full_structure": structure_path,
+                        "flat_sections": sections_path
+                    },
+                    "metadata": {
+                        "embedding_model": MODEL_NAME,
+                        "has_preamble": bool(structured_law.get('preamble')),
+                        "parts_info": [
+                            {
+                                "part_number": part.get('part_number'),
+                                "part_title": part.get('part_title'),
+                                "chapters_count": len(part.get('chapters', []))
+                            }
+                            for part in structured_law.get('parts', [])
+                        ],
+                        "schedules_info": [
+                            {
+                                "schedule_number": sched.get('schedule_number'),
+                                "schedule_title": sched.get('schedule_title'),
+                                "content_length": len(sched.get('content', ''))
+                            }
+                            for sched in structured_law.get('schedules', [])
+                        ]
+                    }
                 }
                 
                 summary_path = f"./dataset/{law_name}_summary.json"
                 with open(summary_path, 'w') as f:
                     json.dump(summary, f, indent=2)
-                logger.info(f"📊 Summary saved to {summary_path}")
+                logger.info(f"📊 Detailed summary saved to {summary_path}")
                 
                 all_results[law_name] = summary
             else:
@@ -621,10 +769,16 @@ class RAGSFTPipeline:
         # Save overall pipeline summary
         if all_results:
             pipeline_summary = {
-                "total_laws_processed": len(all_results),
-                "total_qna_pairs": sum(r['total_qna_pairs'] for r in all_results.values()),
-                "vector_db_path": self.vector_db.persist_directory,
-                "embedding_model": MODEL_NAME,
+                "pipeline_info": {
+                    "total_laws_processed": len(all_results),
+                    "total_qna_pairs": sum(r['processing']['total_qna_pairs'] for r in all_results.values()),
+                    "total_sections": sum(r['structure']['total_sections'] for r in all_results.values()),
+                    "total_schedules": sum(r['structure']['total_schedules'] for r in all_results.values())
+                },
+                "configuration": {
+                    "vector_db_path": self.vector_db.persist_directory,
+                    "embedding_model": MODEL_NAME
+                },
                 "results": all_results
             }
             
@@ -632,10 +786,16 @@ class RAGSFTPipeline:
                 json.dump(pipeline_summary, f, indent=2)
             
             logger.info(f"\n🎯 Pipeline Summary:")
-            logger.info(f"   Laws processed: {pipeline_summary['total_laws_processed']}")
-            logger.info(f"   Total Q&A pairs: {pipeline_summary['total_qna_pairs']}")
-            logger.info(f"   Vector DB: {pipeline_summary['vector_db_path']}")
-
+            logger.info(f"   Laws processed: {pipeline_summary['pipeline_info']['total_laws_processed']}")
+            logger.info(f"   Total sections: {pipeline_summary['pipeline_info']['total_sections']}")
+            logger.info(f"   Total schedules: {pipeline_summary['pipeline_info']['total_schedules']}")
+            logger.info(f"   Total Q&A pairs: {pipeline_summary['pipeline_info']['total_qna_pairs']}")
+            logger.info(f"   Vector DB: {pipeline_summary['configuration']['vector_db_path']}")
+            
+            return pipeline_summary
+        
+        return None
+    
 # === Usage Example ===
 if __name__ == "__main__":
     # Setup
