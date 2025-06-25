@@ -1,4 +1,5 @@
 import os
+from dotenv import load_dotenv
 import json
 import re
 import uuid
@@ -18,7 +19,8 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # === Config ===
-OPENROUTER_API_KEY = "<OPENROUTER_API_KEY>"
+load_dotenv()
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 YOUR_SITE_URL = "<YOUR_SITE_URL>"
 YOUR_SITE_NAME = "<YOUR_SITE_NAME>"
 
@@ -42,14 +44,10 @@ class VectorDatabase:
     def __init__(self, persist_directory: str = "./vector_db", collection_name: str = "law_sections"):
         self.persist_directory = persist_directory
         self.collection_name = collection_name
-        
-        # Create persistent client
         self.client = chromadb.PersistentClient(
             path=persist_directory,
             settings=Settings(anonymized_telemetry=False)
         )
-        
-        # Initialize or get collection
         try:
             self.collection = self.client.get_collection(name=collection_name)
             logger.info(f"📂 Loaded existing collection: {collection_name}")
@@ -59,77 +57,54 @@ class VectorDatabase:
                 metadata={"description": "Legal sections for RAG retrieval"}
             )
             logger.info(f"🆕 Created new collection: {collection_name}")
-    
+
     def reset_collection(self):
-        """Reset collection for fresh start"""
         try:
             self.client.delete_collection(name=self.collection_name)
             logger.info("🗑️ Deleted existing collection")
         except:
             pass
-        
         self.collection = self.client.create_collection(
             name=self.collection_name,
             metadata={"description": "Legal sections for RAG retrieval"}
         )
-    
+
     def add_sections(self, sections: List[Dict]):
-        """Store sections in ChromaDB with proper error handling"""
         if not sections:
             logger.warning("⚠️ No sections provided to store")
             return False
-            
         documents = []
         metadatas = []
         ids = []
-        
         for section in sections:
-            # Validate section has required text content
             text_content = section.get('text', '').strip()
             if not text_content or len(text_content) < 10:
                 logger.debug(f"Skipping section {section.get('section_id', 'unknown')}: insufficient content")
                 continue
-            
-            # Generate unique ID
             act_safe = section.get('act', 'unknown').replace(' ', '_')[:50]
             section_id = str(section.get('section_id', 'unknown')).replace(' ', '_')[:20]
             doc_id = f"{act_safe}_{section_id}_{uuid.uuid4().hex[:8]}"
-            
-            # Prepare metadata with safe defaults
             metadata = {
                 "act": section.get("act", ""),
-                "part_number": section.get("part", {}).get("number", "") if section.get("part") else "",
-                "part_title": section.get("part", {}).get("title", "") if section.get("part") else "",
-                "chapter_number": section.get("chapter", {}).get("number", "") if section.get("chapter") else "",
-                "chapter_title": section.get("chapter", {}).get("title", "") if section.get("chapter") else "",
                 "section_id": str(section.get("section_id", "")),
                 "title": section.get("title", ""),
                 "text_length": len(text_content),
+                "metadata": section.get("metadata", ""),
                 "preamble": section.get("preamble", "")
             }
-            
-            # Add any additional metadata
-            if section.get("metadata"):
-                metadata["additional_metadata"] = str(section["metadata"])
-            
             documents.append(text_content)
             metadatas.append(metadata)
             ids.append(doc_id)
-        
         if not documents:
             logger.warning("⚠️ No valid documents to store after filtering")
             return False
-        
         try:
-            # Add in batches to avoid memory issues
             batch_size = 100
             total_stored = 0
-            
             for i in range(0, len(documents), batch_size):
                 batch_docs = documents[i:i+batch_size]
                 batch_metas = metadatas[i:i+batch_size]
                 batch_ids = ids[i:i+batch_size]
-                
                 self.collection.add(
                     documents=batch_docs,
                     metadatas=batch_metas,
@@ -137,16 +112,13 @@ class VectorDatabase:
                 )
                 total_stored += len(batch_docs)
                 logger.debug(f"Stored batch: {total_stored}/{len(documents)} documents")
-            
             logger.info(f"✅ Successfully stored {total_stored} sections in vector database")
             return True
-            
         except Exception as e:
             logger.error(f"⚠️ Error storing in vector DB: {e}")
             return False
-    
+
     def query(self, query: str, n_results: int = 3, filter_dict: Dict = None) -> List[Dict]:
-        """Retrieve relevant sections from ChromaDB"""
         try:
             results = self.collection.query(
                 query_texts=[query],
@@ -154,48 +126,25 @@ class VectorDatabase:
                 include=['documents', 'metadatas', 'distances'],
                 where=filter_dict
             )
-            
             retrieved_sections = []
             if results['documents'] and results['documents'][0]:
                 for i, doc in enumerate(results['documents'][0]):
                     metadata = results['metadatas'][0][i]
                     distance = results['distances'][0][i]
-                    
-                    # Reconstruct the original section format
-                    part_info = None
-                    if metadata.get('part_number') or metadata.get('part_title'):
-                        part_info = {
-                            "number": metadata.get('part_number', ''),
-                            "title": metadata.get('part_title', '')
-                        }
-                    
-                    chapter_info = None
-                    if metadata.get('chapter_number') or metadata.get('chapter_title'):
-                        chapter_info = {
-                            "number": metadata.get('chapter_number', ''),
-                            "title": metadata.get('chapter_title', '')
-                        }
-                    
                     retrieved_sections.append({
                         'text': doc,
                         'act': metadata.get('act', ''),
-                        'part': part_info,
-                        'chapter': chapter_info,
                         'section_id': metadata.get('section_id', ''),
                         'title': metadata.get('title', ''),
-                        'metadata': metadata.get('additional_metadata', {}),
+                        'metadata': metadata.get('metadata', {}),
                         'preamble': metadata.get('preamble', ''),
                         'similarity_score': 1 - distance
                     })
-            
             return retrieved_sections
-            
         except Exception as e:
             logger.error(f"⚠️ Error retrieving from vector DB: {e}")
             return []
-    
     def get_collection_stats(self):
-        """Get collection statistics"""
         try:
             count = self.collection.count()
             return {"total_documents": count}
@@ -256,13 +205,14 @@ def clean_text(text: str) -> str:
 
 # === Agent Classes ===
 class ExtractorAgent:
-    """Extracts and structures legal sections from PDF and flattens to the new format"""
+    """Extracts and structures legal sections from PDF with chunking for large documents"""
     
     def __init__(self):
-        self.max_text_length = 50000 
+        self.max_text_length = 25000  # Reduced for better LLM handling
+        self.overlap_size = 2000  # Overlap between chunks to avoid cutting sections
     
     def process(self, law_path: str, law_name: str) -> List[Dict]:
-        """Process a law PDF and return flattened sections"""
+        """Process a law PDF and return flattened sections with chunking support"""
         logger.info(f"📖 Extracting sections from {law_name}...")
         
         try:
@@ -272,17 +222,17 @@ class ExtractorAgent:
                 logger.warning(f"⚠️ No text extracted from {law_path}")
                 return []
             
-            # Process with LLM to get structured format
-            structured_law = self._process_with_llm(full_text, law_name)
-            if not structured_law:
-                logger.warning(f"⚠️ LLM processing failed for {law_name}")
-                return []
+            logger.info(f"📄 Extracted {len(full_text.split())} words from PDF")
             
-            # Flatten to section format
-            flat_sections = self._flatten_sections(structured_law)
+            # Extract preamble first
+            preamble = self._extract_preamble(full_text)
+            logger.info(f"📝 Extracted preamble: {len(preamble)} characters")
             
-            logger.info(f"✅ Successfully extracted {len(flat_sections)} sections from {law_name}")
-            return flat_sections
+            # Split document into section-aware chunks
+            sections = self._extract_sections_chunked(full_text, law_name, preamble)
+            
+            logger.info(f"✅ Successfully extracted {len(sections)} sections from {law_name}")
+            return sections
             
         except Exception as e:
             logger.error(f"❌ Error in extractor agent: {e}")
@@ -297,7 +247,7 @@ class ExtractorAgent:
                     try:
                         page_text = page.get_text()
                         if page_text.strip():
-                            full_text += f"\n--- Page {page_num + 1} ---\n{page_text}"
+                            full_text += f"\n{page_text}"
                     except Exception as e:
                         logger.warning(f"Error extracting page {page_num + 1}: {e}")
                         continue
@@ -308,109 +258,190 @@ class ExtractorAgent:
             logger.error(f"Error opening PDF {law_path}: {e}")
             return ""
     
-    def _process_with_llm(self, full_text: str, law_name: str) -> Optional[Dict]:
-        """Process entire document with LLM to extract hierarchical structure"""
+    def _extract_preamble(self, full_text: str) -> str:
+        """Extract preamble from the beginning of the document"""
+        lines = full_text.split('\n')
+        preamble_lines = []
         
-        # Clean and truncate text if necessary
-        text_to_process = clean_text(full_text)
-        if len(text_to_process) > self.max_text_length:
-            logger.warning(f"Text truncated from {len(text_to_process)} to {self.max_text_length} characters")
-            text_to_process = text_to_process[:self.max_text_length] + "\n[TEXT TRUNCATED]"
+        # Look for the first section (number followed by dot)
+        section_pattern = r'^\s*\d+\.\s+'
         
-        prompt = self._get_extraction_prompt(law_name, text_to_process)
+        for line in lines:
+            if re.match(section_pattern, line.strip()):
+                break
+            preamble_lines.append(line)
+        
+        preamble = '\n'.join(preamble_lines).strip()
+        
+        # Clean up preamble - remove excessive whitespace and page markers
+        preamble = re.sub(r'\n\s*\n\s*\n', '\n\n', preamble)
+        preamble = re.sub(r'--- Page \d+ ---', '', preamble)
+        
+        return preamble
+    
+    def _extract_sections_chunked(self, full_text: str, law_name: str, preamble: str) -> List[Dict]:
+        """Extract sections using intelligent chunking to handle large documents"""
+        
+        # First, identify all section boundaries
+        section_boundaries = self._find_section_boundaries(full_text)
+        
+        if not section_boundaries:
+            logger.warning("No section boundaries found, processing as single chunk")
+            return self._process_single_chunk(full_text, law_name, preamble)
+        
+        logger.info(f"📍 Found {len(section_boundaries)} section boundaries")
+        
+        # Group sections into chunks that respect size limits
+        chunks = self._create_section_chunks(full_text, section_boundaries)
+        
+        all_sections = []
+        for i, chunk in enumerate(chunks):
+            logger.info(f"🔄 Processing chunk {i+1}/{len(chunks)} ({len(chunk.split())} words)")
+            
+            chunk_sections = self._process_chunk_with_llm(chunk, law_name, preamble)
+            if chunk_sections:
+                all_sections.extend(chunk_sections)
+        
+        return all_sections
+    
+    def _find_section_boundaries(self, text: str) -> List[Tuple[int, str]]:
+        """Find all section boundaries in the text"""
+        lines = text.split('\n')
+        boundaries = []
+        
+        # Pattern for section headers: number followed by dot
+        section_pattern = r'^\s*(\d+)\.\s+(.+?)$'
+        
+        for i, line in enumerate(lines):
+            match = re.match(section_pattern, line.strip())
+            if match:
+                section_num = match.group(1)
+                section_title = match.group(2).strip()
+                boundaries.append((i, f"{section_num}. {section_title}"))
+        
+        return boundaries
+    
+    def _create_section_chunks(self, text: str, boundaries: List[Tuple[int, str]]) -> List[str]:
+        """Create chunks that respect section boundaries and size limits"""
+        lines = text.split('\n')
+        chunks = []
+        current_chunk_lines = []
+        current_size = 0
+        
+        for i, (boundary_line_idx, section_header) in enumerate(boundaries):
+            # Determine end of current section
+            if i + 1 < len(boundaries):
+                next_boundary = boundaries[i + 1][0]
+                section_lines = lines[boundary_line_idx:next_boundary]
+            else:
+                section_lines = lines[boundary_line_idx:]
+            
+            section_text = '\n'.join(section_lines)
+            section_size = len(section_text)
+            
+            # If adding this section would exceed limit, save current chunk
+            if current_size + section_size > self.max_text_length and current_chunk_lines:
+                chunks.append('\n'.join(current_chunk_lines))
+                current_chunk_lines = []
+                current_size = 0
+            
+            # Add section to current chunk
+            current_chunk_lines.extend(section_lines)
+            current_size += section_size
+        
+        # Add final chunk if not empty
+        if current_chunk_lines:
+            chunks.append('\n'.join(current_chunk_lines))
+        
+        return chunks
+    
+    def _process_chunk_with_llm(self, chunk_text: str, law_name: str, preamble: str) -> List[Dict]:
+        """Process a single chunk with LLM"""
+        
+        prompt = self._get_chunk_extraction_prompt(law_name, chunk_text, preamble)
         
         try:
             response = client.chat.completions.create(
-                # extra_headers=OPENROUTER_HEADERS,
                 model="google/gemini-2.0-flash-exp:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.1,
             )
             
             response_text = response.choices[0].message.content.strip()
-            return self._parse_llm_response(response_text)
+            parsed_response = self._parse_llm_response(response_text)
+            
+            if parsed_response and 'sections' in parsed_response:
+                return parsed_response['sections']
+            else:
+                logger.warning("No valid sections found in chunk response")
+                return []
                 
         except Exception as e:
-            logger.error(f"⚠️ LLM processing failed: {e}")
-            return None
+            logger.error(f"⚠️ LLM processing failed for chunk: {e}")
+            return []
     
-    def _get_extraction_prompt(self, law_name: str, text_to_process: str) -> str:
-        """Generate the extraction prompt for the LLM"""
-        return f"""You are an AI legal document processor. Analyze the following legal document and structure it hierarchically.
+    def _process_single_chunk(self, text: str, law_name: str, preamble: str) -> List[Dict]:
+        """Fallback for when no section boundaries are found"""
+        
+        # Truncate if too long
+        if len(text) > self.max_text_length:
+            text = text[:self.max_text_length] + "\n[TEXT TRUNCATED]"
+        
+        return self._process_chunk_with_llm(text, law_name, preamble)
+    
+    def _get_chunk_extraction_prompt(self, law_name: str, chunk_text: str, preamble: str) -> str:
+        return f"""You are an AI legal document processor. Extract ALL sections from this chunk of a legal document.
+
+IMPORTANT CONTEXT:
+- Act Name: {law_name}
+- Preamble: {preamble[:500]}{"..." if len(preamble) > 500 else ""}
 
 CRITICAL: Return ONLY a valid JSON object with this EXACT structure:
-
 {{
-    "law_name": "{law_name}",
-    "preamble": "document preamble or introduction",
-    "parts": [
-        {{
-            "part_number": "part identifier or number",
-            "part_title": "title of the part",
-            "chapters": [
-                {{
-                    "chapter_number": "chapter identifier or number",
-                    "chapter_title": "title of the chapter",
-                    "sections": [
-                        {{
-                            "section_number": "section identifier or number",
-                            "section_name": "name or title of the section",
-                            "text": "complete text content of the section",
-                            "metadata": "any relevant metadata like amendments, dates, etc."
-                        }}
-                    ]
-                }}
-            ]
-        }}
-    ],
-    "schedules": [
-        {{
-            "schedule_number": "schedule identifier",
-            "schedule_title": "title of the schedule",
-            "content": "complete content of the schedule",
-            "metadata": "any relevant metadata"
-        }}
-    ]
+  "sections": [
+    {{
+      "act": "{law_name}",
+      "section_id": "section number (e.g., '1', '2', '15A')",
+      "title": "section title or heading",
+      "text": "complete text content of the section including sub-sections",
+      "metadata": "any relevant metadata like illustrations, amendments, etc.",
+      "preamble": "{preamble[:200]}{"..." if len(preamble) > 200 else ""}"
+    }}
+  ]
 }}
 
 EXTRACTION RULES:
-1. If no parts exist, create ONE part: {{"part_number": "1", "part_title": "Main"}}
-2. If no chapters exist, create ONE chapter: {{"chapter_number": "1", "chapter_title": "General"}}
-3. Extract ALL identifiable sections with their complete text
-4. Look for schedules, annexures, or appendices at the end
-5. Preserve all legal text - do not summarize or truncate
-6. Extract metadata like effective dates, amendments, jurisdiction
-7. Ensure valid JSON format - escape quotes and special characters
-8. If a field is empty, use empty string ""
+1. Look for sections starting with numbers followed by a dot (e.g., "1.", "2.", "15A.")
+2. Extract the complete text of each section including all sub-sections and clauses
+3. Include section title/heading after the number
+4. Preserve all legal text - do not summarize
+5. Include any metadata like illustrations, state amendments, effective dates
+6. If a field is empty, use empty string ""
+7. Ensure valid JSON - escape quotes and special characters
 
-Document to analyze:
-{text_to_process}"""
+Document chunk to analyze:
+{chunk_text}"""
     
     def _parse_llm_response(self, response_text: str) -> Optional[Dict]:
         """Parse and validate LLM response"""
         try:
-            # Clean JSON response
             json_text = response_text
             if "```json" in json_text:
                 json_text = json_text.split("```json")[1].split("```")[0]
             elif "```" in json_text:
                 json_text = json_text.split("```")[1].split("```")[0]
-            
             json_text = json_text.strip()
             
-            # Parse JSON
             structured = json.loads(json_text)
             
-            # Validate structure
             if not self._validate_structure(structured):
                 logger.warning("⚠️ Invalid structure returned by LLM")
                 return None
                 
             return structured
-                    
+            
         except json.JSONDecodeError as e:
             logger.error(f"⚠️ LLM JSON decode failed: {e}")
-            # Try to fix common JSON issues
             return self._attempt_json_repair(response_text)
         except Exception as e:
             logger.error(f"⚠️ Error parsing LLM response: {e}")
@@ -418,17 +449,25 @@ Document to analyze:
     
     def _validate_structure(self, structured: Dict) -> bool:
         """Validate the structure returned by LLM"""
-        required_fields = ["law_name", "parts"]
-        for field in required_fields:
-            if field not in structured:
-                logger.warning(f"Missing required field: {field}")
-                return False
-        
-        # Ensure parts is a list
-        if not isinstance(structured["parts"], list):
-            logger.warning("Parts field must be a list")
+        if not isinstance(structured, dict):
             return False
             
+        if 'sections' not in structured:
+            return False
+        
+        if not isinstance(structured['sections'], list):
+            return False
+        
+        # Validate each section has required fields
+        for section in structured['sections']:
+            if not isinstance(section, dict):
+                return False
+            required_fields = ['act', 'section_id', 'title', 'text']
+            for field in required_fields:
+                if field not in section:
+                    logger.warning(f"Missing required field in section: {field}")
+                    return False
+        
         return True
     
     def _attempt_json_repair(self, response_text: str) -> Optional[Dict]:
@@ -443,6 +482,9 @@ Document to analyze:
             
             if start_idx != -1 and end_idx != -1:
                 json_text = text[start_idx:end_idx+1]
+                # Try to fix common issues
+                json_text = json_text.replace('\n', '\\n')
+                json_text = json_text.replace('\t', '\\t')
                 return json.loads(json_text)
                 
         except Exception:
@@ -451,74 +493,6 @@ Document to analyze:
         logger.error("Could not repair JSON response")
         return None
     
-    def _flatten_sections(self, structured_law: Dict) -> List[Dict]:
-        """Convert hierarchical structure to flat section list optimized for vector DB"""
-        flat_sections = []
-        
-        # Extract basic info
-        act_name = structured_law.get("law_name", "Unknown Act")
-        preamble = structured_law.get("preamble", "")
-        
-        # Process parts and chapters
-        parts = structured_law.get("parts", [])
-        if not parts:
-            # Create default structure if none exists
-            parts = [{"part_number": "1", "part_title": "Main", "chapters": []}]
-        
-        for part in parts:
-            part_info = {
-                "number": str(part.get("part_number", "")),
-                "title": part.get("part_title", "")
-            }
-            
-            chapters = part.get("chapters", [])
-            if not chapters:
-                # Create default chapter if none exists
-                chapters = [{"chapter_number": "1", "chapter_title": "General", "sections": []}]
-            
-            for chapter in chapters:
-                chapter_info = {
-                    "number": str(chapter.get("chapter_number", "")),
-                    "title": chapter.get("chapter_title", "")
-                }
-                
-                # Process sections
-                for section in chapter.get("sections", []):
-                    section_text = section.get("text", "").strip()
-                    if not section_text:
-                        continue
-                    
-                    flat_sections.append({
-                        "act": act_name,
-                        "part": part_info,
-                        "chapter": chapter_info,
-                        "section_id": str(section.get("section_number", "")),
-                        "title": section.get("section_name", ""),
-                        "text": section_text,
-                        "metadata": section.get("metadata", ""),
-                        "preamble": preamble
-                    })
-        
-        # Process schedules as separate sections
-        for schedule in structured_law.get("schedules", []):
-            schedule_content = schedule.get("content", "").strip()
-            if not schedule_content:
-                continue
-                
-            flat_sections.append({
-                "act": act_name,
-                "part": None,  # Schedules don't belong to parts
-                "chapter": None,  # Schedules don't belong to chapters
-                "section_id": str(schedule.get("schedule_number", "Schedule")),
-                "title": schedule.get("schedule_title", "Schedule"),
-                "text": schedule_content,
-                "metadata": schedule.get("metadata", ""),
-                "preamble": preamble
-            })
-        
-        logger.info(f"Flattened {len(flat_sections)} sections from hierarchical structure")
-        return flat_sections
-
 class QnAGeneratorAgent:
     """Generate Q&A with RAG context"""
     
@@ -535,7 +509,7 @@ class QnAGeneratorAgent:
         )
         
         # Build context with related sections
-        context = f"Primary Section:\n{section['text'][:3000]}\n\n"
+        context = f"Preamble:\n{section.get('preamble', '')}\n\nPrimary Section:\n{section['text'][:3000]}\n\n"
         if related_sections:
             context += "Related Sections:\n"
             for rel_sec in related_sections:
@@ -544,7 +518,7 @@ class QnAGeneratorAgent:
         
         prompt = (
             f"You are a legal expert creating training data. Based on the following content from "
-            f"Act: '{section['act']}', Chapter: '{section['chapter']}', generate 5-7 real-life or factual-based legal questions "
+            f"Act: '{section['act']}', Section: '{section['section_id']} - {section['title']}', generate 5-7 real-life or factual-based legal questions "
             f"that practitioners or laymen might ask, with accurate answers.\n\n"
             f"Return ONLY a valid JSON array: [{{\"question\": \"...\", \"answer\": \"...\"}}, ...]\n\n"
             f"Context:\n{context}"
@@ -552,7 +526,7 @@ class QnAGeneratorAgent:
 
         try:
             response = client.chat.completions.create(
-                extra_headers=OPENROUTER_HEADERS,
+                # extra_headers=OPENROUTER_HEADERS,
                 model="mistralai/mistral-7b-instruct:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.3,
@@ -576,7 +550,7 @@ class QnAGeneratorAgent:
             for item in raw_qnas:
                 if 'question' in item and 'answer' in item and len(item['answer'].strip()) > 10:
                     sft_qnas.append({
-                        "input": f"Act: {section['act']}\nChapter: {section['chapter']}\nContext:\n{section['text'][:2000]}\n\nQuestion: {item['question']}",
+                        "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {item['question']}",
                         "output": item["answer"]
                     })
             
@@ -606,7 +580,7 @@ class VerifierAgent:
 
             # Get additional context for verification
             related_sections = self.vector_db.query(question, n_results=2)
-            verification_context = section['text'][:2000]
+            verification_context = section['text'][:3000]
             
             if related_sections:
                 verification_context += "\n\nAdditional Context:\n"
@@ -632,7 +606,7 @@ class VerifierAgent:
 
         try:
             response = client.chat.completions.create(
-                extra_headers=OPENROUTER_HEADERS,
+                # extra_headers=OPENROUTER_HEADERS,
                 model="mistralai/mistral-7b-instruct:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.1,
@@ -649,7 +623,7 @@ class VerifierAgent:
             
             if final_answer and len(final_answer.strip()) > 10:
                 return {
-                    "input": f"Act: {section['act']}\nChapter: {section['chapter']}\nContext:\n{section['text'][:2000]}\n\nQuestion: {question}",
+                    "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {question}",
                     "output": final_answer
                 }
 
@@ -657,7 +631,7 @@ class VerifierAgent:
             logger.warning(f"⚠️ Verification failed for question: {question[:50]}... Error: {e}")
             # Keep original if verification fails
             return {
-                "input": f"Act: {section['act']}\nChapter: {section['chapter']}\nContext:\n{section['text'][:2000]}\n\nQuestion: {question}",
+                "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {question}",
                 "output": answer
             }
         
@@ -686,7 +660,7 @@ class ParaphraseAgent:
             for para_q in paraphrases:
                 if isinstance(para_q, str) and len(para_q.strip()) > 10:
                     all_pairs.append({
-                        "input": f"Act: {section['act']}\nChapter: {section['chapter']}\nContext:\n{section['text'][:2000]}\n\nQuestion: {para_q}",
+                        "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {para_q}",
                         "output": answer
                     })
 
@@ -705,7 +679,7 @@ class ParaphraseAgent:
 
         try:
             response = client.chat.completions.create(
-                extra_headers=OPENROUTER_HEADERS,
+                # extra_headers=OPENROUTER_HEADERS,
                 model="mistralai/mistral-7b-instruct:free",
                 messages=[{"role": "user", "content": prompt}],
                 temperature=0.4,
@@ -861,9 +835,9 @@ class RAGSFTPipeline:
                     {
                         "section_id": section.get('section_id', ''),
                         "title": section.get('title', ''),
-                        "part": section.get('part', {}).get('number', '') if section.get('part') else '',
-                        "chapter": section.get('chapter', {}).get('number', '') if section.get('chapter') else '',
-                        "text_length": len(section.get('text', ''))
+                        "text_length": len(section.get('text', '')),
+                        "metadata": section.get('metadata', ''),
+                        "preamble": section.get('preamble', '')
                     }
                     for section in sections[:10]  # Limit to first 10 for summary
                 ]
@@ -903,11 +877,12 @@ class RAGSFTPipeline:
         logger.info(f"   Vector DB: {pipeline_summary['configuration']['vector_db_path']}")
         
         return pipeline_summary   
+
 # === Usage Example ===
 if __name__ == "__main__":
     # Setup
     laws = [
-        "./laws/sample_act.pdf",
+        "./Data/Raw/indian_contract_act_1872-pages-deleted.pdf",
         # Add more PDF paths here
     ]
     
