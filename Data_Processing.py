@@ -7,12 +7,15 @@ import fitz  # PyMuPDF
 from typing import List, Dict, Optional, Tuple
 from sentence_transformers import SentenceTransformer, util
 from openai import OpenAI
+from google import genai
+from google.genai import types
 import chromadb
 from chromadb.config import Settings
 import numpy as np
 import pickle
 from pathlib import Path
 import logging
+import time
 
 # === Setup Logging ===
 logging.basicConfig(level=logging.INFO)
@@ -21,6 +24,7 @@ logger = logging.getLogger(__name__)
 # === Config ===
 load_dotenv()
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
+GEMINI_API_KEY=os.getenv("GEMINI_API_KEY")
 YOUR_SITE_URL = "<YOUR_SITE_URL>"
 YOUR_SITE_NAME = "<YOUR_SITE_NAME>"
 
@@ -28,11 +32,12 @@ YOUR_SITE_NAME = "<YOUR_SITE_NAME>"
 MODEL_NAME = 'all-MiniLM-L6-v2'
 embedder = SentenceTransformer(MODEL_NAME)
 
-# === OpenRouter Setup ===
+# === Client Setup ===
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
     api_key=OPENROUTER_API_KEY
 )
+client2 = genai.Client(api_key=GEMINI_API_KEY)
 
 OPENROUTER_HEADERS = {
     "HTTP-Referer": YOUR_SITE_URL,
@@ -90,7 +95,6 @@ class VectorDatabase:
                 "title": section.get("title", ""),
                 "text_length": len(text_content),
                 "metadata": section.get("metadata", ""),
-                "preamble": section.get("preamble", "")
             }
             documents.append(text_content)
             metadatas.append(metadata)
@@ -137,13 +141,13 @@ class VectorDatabase:
                         'section_id': metadata.get('section_id', ''),
                         'title': metadata.get('title', ''),
                         'metadata': metadata.get('metadata', {}),
-                        'preamble': metadata.get('preamble', ''),
                         'similarity_score': 1 - distance
                     })
             return retrieved_sections
         except Exception as e:
             logger.error(f"⚠️ Error retrieving from vector DB: {e}")
             return []
+    
     def get_collection_stats(self):
         try:
             count = self.collection.count()
@@ -169,6 +173,27 @@ def load_jsonl(path: str) -> List[Dict]:
             for line in f:
                 data.append(json.loads(line.strip()))
     return data
+
+def save_json(data: Dict, path: str):
+    """Save data in JSON format"""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+
+def load_json(path: str) -> Dict:
+    """Load data from JSON format"""
+    if os.path.exists(path):
+        with open(path, 'r', encoding='utf-8') as f:
+            return json.load(f)
+    return {}
+
+def get_law_name_from_path(law_path: str) -> str:
+    """Extract law name from file path"""
+    return os.path.splitext(os.path.basename(law_path))[0]
+
+def get_processed_path(agent_name: str, law_name: str, file_type: str = "json") -> str:
+    """Generate path for processed data"""
+    return f"./data/processed/{agent_name}/{law_name}.{file_type}"
 
 def filter_similar_questions(qna_list: List[Dict], threshold: float = 0.9) -> List[Dict]:
     """Filter out similar questions using embeddings"""
@@ -205,301 +230,447 @@ def clean_text(text: str) -> str:
 
 # === Agent Classes ===
 class ExtractorAgent:
-    """Extracts and structures legal sections from PDF with chunking for large documents"""
+    """Simple legal document processor with overlapping chunks to capture cut-off sections"""
     
     def __init__(self):
-        self.max_text_length = 25000  # Reduced for better LLM handling
-        self.overlap_size = 2000  # Overlap between chunks to avoid cutting sections
+        self.max_chunk_size = 15000  # Characters per chunk
+        self.overlap_size = 3000     # Overlap between chunks to catch cut-off sections
+        self.rate_limit_delay = 1.0  # Simple rate limiting
     
     def process(self, law_path: str, law_name: str) -> List[Dict]:
-        """Process a law PDF and return flattened sections with chunking support"""
-        logger.info(f"📖 Extracting sections from {law_name}...")
+        """Process a law PDF and return all sections"""
+        logger.info(f"📖 Processing {law_name}...")
+        
+        # Check if already processed
+        output_path = get_processed_path("extractor", law_name)
+        if os.path.exists(output_path):
+            logger.info(f"📂 Loading existing extracted data for {law_name}")
+            return self.load_extracted_data(law_name)
         
         try:
-            # Extract full text from PDF
+            # Extract text from PDF
             full_text = self._extract_text_from_pdf(law_path)
             if not full_text:
                 logger.warning(f"⚠️ No text extracted from {law_path}")
                 return []
             
-            logger.info(f"📄 Extracted {len(full_text.split())} words from PDF")
+            logger.info(f"📄 Extracted {len(full_text)} characters from PDF")
             
-            # Extract preamble first
-            preamble = self._extract_preamble(full_text)
-            logger.info(f"📝 Extracted preamble: {len(preamble)} characters")
+            # Create overlapping chunks
+            chunks = self._create_overlapping_chunks(full_text)
+            logger.info(f"📦 Created {len(chunks)} overlapping chunks")
             
-            # Split document into section-aware chunks
-            sections = self._extract_sections_chunked(full_text, law_name, preamble)
+            # Process each chunk
+            all_sections = []
+            for i, chunk in enumerate(chunks):
+                logger.info(f"🔄 Processing chunk {i+1}/{len(chunks)}")
+                
+                sections = self._process_chunk(chunk, law_name, i+1)
+                if sections:
+                    all_sections.extend(sections)
+                
+                # Simple rate limiting
+                if i < len(chunks) - 1:
+                    time.sleep(self.rate_limit_delay)
             
-            logger.info(f"✅ Successfully extracted {len(sections)} sections from {law_name}")
-            return sections
+            # Merge partial sections and remove duplicates
+            merged_sections = self._merge_and_deduplicate(all_sections)
+            
+            # Save extracted data
+            self.save_extracted_data(law_name, merged_sections)
+            
+            logger.info(f"✅ Extracted {len(merged_sections)} sections from {law_name}")
+            return merged_sections
             
         except Exception as e:
-            logger.error(f"❌ Error in extractor agent: {e}")
+            logger.error(f"❌ Error processing {law_name}: {e}")
+            return []
+    
+    def save_extracted_data(self, law_name: str, sections: List[Dict]):
+        """Save extracted sections to file"""
+        output_data = {
+            "law_name": law_name,
+            "extraction_date": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "total_sections": len(sections),
+            "sections": sections
+        }
+        
+        output_path = get_processed_path("extractor", law_name)
+        save_json(output_data, output_path)
+        logger.info(f"💾 Saved extracted data to {output_path}")
+    
+    def load_extracted_data(self, law_name: str) -> List[Dict]:
+        """Load previously extracted sections"""
+        output_path = get_processed_path("extractor", law_name)
+        data = load_json(output_path)
+        
+        if data and "sections" in data:
+            logger.info(f"📂 Loaded {len(data['sections'])} sections from {output_path}")
+            return data["sections"]
+        else:
+            logger.warning(f"⚠️ No valid extracted data found at {output_path}")
             return []
     
     def _extract_text_from_pdf(self, law_path: str) -> str:
-        """Extract text from PDF with error handling"""
+        """Extract text from PDF"""
         try:
             with fitz.open(law_path) as doc:
                 full_text = ""
-                for page_num, page in enumerate(doc):
-                    try:
-                        page_text = page.get_text()
-                        if page_text.strip():
-                            full_text += f"\n{page_text}"
-                    except Exception as e:
-                        logger.warning(f"Error extracting page {page_num + 1}: {e}")
-                        continue
-                        
+                for page in doc:
+                    page_text = page.get_text()
+                    if page_text.strip():
+                        full_text += page_text + "\n"
                 return full_text.strip()
-                
         except Exception as e:
-            logger.error(f"Error opening PDF {law_path}: {e}")
+            logger.error(f"Error reading PDF {law_path}: {e}")
             return ""
     
-    def _extract_preamble(self, full_text: str) -> str:
-        """Extract preamble from the beginning of the document"""
-        lines = full_text.split('\n')
-        preamble_lines = []
-        
-        # Look for the first section (number followed by dot)
-        section_pattern = r'^\s*\d+\.\s+'
-        
-        for line in lines:
-            if re.match(section_pattern, line.strip()):
-                break
-            preamble_lines.append(line)
-        
-        preamble = '\n'.join(preamble_lines).strip()
-        
-        # Clean up preamble - remove excessive whitespace and page markers
-        preamble = re.sub(r'\n\s*\n\s*\n', '\n\n', preamble)
-        preamble = re.sub(r'--- Page \d+ ---', '', preamble)
-        
-        return preamble
-    
-    def _extract_sections_chunked(self, full_text: str, law_name: str, preamble: str) -> List[Dict]:
-        """Extract sections using intelligent chunking to handle large documents"""
-        
-        # First, identify all section boundaries
-        section_boundaries = self._find_section_boundaries(full_text)
-        
-        if not section_boundaries:
-            logger.warning("No section boundaries found, processing as single chunk")
-            return self._process_single_chunk(full_text, law_name, preamble)
-        
-        logger.info(f"📍 Found {len(section_boundaries)} section boundaries")
-        
-        # Group sections into chunks that respect size limits
-        chunks = self._create_section_chunks(full_text, section_boundaries)
-        
-        all_sections = []
-        for i, chunk in enumerate(chunks):
-            logger.info(f"🔄 Processing chunk {i+1}/{len(chunks)} ({len(chunk.split())} words)")
-            
-            chunk_sections = self._process_chunk_with_llm(chunk, law_name, preamble)
-            if chunk_sections:
-                all_sections.extend(chunk_sections)
-        
-        return all_sections
-    
-    def _find_section_boundaries(self, text: str) -> List[Tuple[int, str]]:
-        """Find all section boundaries in the text"""
-        lines = text.split('\n')
-        boundaries = []
-        
-        # Pattern for section headers: number followed by dot
-        section_pattern = r'^\s*(\d+)\.\s+(.+?)$'
-        
-        for i, line in enumerate(lines):
-            match = re.match(section_pattern, line.strip())
-            if match:
-                section_num = match.group(1)
-                section_title = match.group(2).strip()
-                boundaries.append((i, f"{section_num}. {section_title}"))
-        
-        return boundaries
-    
-    def _create_section_chunks(self, text: str, boundaries: List[Tuple[int, str]]) -> List[str]:
-        """Create chunks that respect section boundaries and size limits"""
-        lines = text.split('\n')
+    def _create_overlapping_chunks(self, text: str) -> List[str]:
+        """Create overlapping chunks to ensure no sections are lost"""
         chunks = []
-        current_chunk_lines = []
-        current_size = 0
+        start = 0
         
-        for i, (boundary_line_idx, section_header) in enumerate(boundaries):
-            # Determine end of current section
-            if i + 1 < len(boundaries):
-                next_boundary = boundaries[i + 1][0]
-                section_lines = lines[boundary_line_idx:next_boundary]
-            else:
-                section_lines = lines[boundary_line_idx:]
+        while start < len(text):
+            # Calculate end position
+            end = start + self.max_chunk_size
             
-            section_text = '\n'.join(section_lines)
-            section_size = len(section_text)
+            # Get chunk
+            chunk = text[start:end]
             
-            # If adding this section would exceed limit, save current chunk
-            if current_size + section_size > self.max_text_length and current_chunk_lines:
-                chunks.append('\n'.join(current_chunk_lines))
-                current_chunk_lines = []
-                current_size = 0
+            # If not the last chunk, try to break at section boundary or sentence
+            if end < len(text):
+                # Look for the last section start pattern in the chunk
+                section_pattern = r'\n\s*\d+[A-Z]?\.\s+'
+                matches = list(re.finditer(section_pattern, chunk))
+                
+                if matches:
+                    # Break after the last complete section in this chunk
+                    last_section_start = matches[-1].start()
+                    if last_section_start > self.max_chunk_size * 0.6:  # Only if section is in latter part
+                        chunk = chunk[:last_section_start]
+                        end = start + last_section_start
+                else:
+                    # Fall back to breaking at last newline
+                    last_newline = chunk.rfind('\n')
+                    if last_newline > self.max_chunk_size * 0.8:
+                        chunk = chunk[:last_newline]
+                        end = start + last_newline
             
-            # Add section to current chunk
-            current_chunk_lines.extend(section_lines)
-            current_size += section_size
-        
-        # Add final chunk if not empty
-        if current_chunk_lines:
-            chunks.append('\n'.join(current_chunk_lines))
+            chunks.append(chunk)
+            
+            # Calculate next start position with overlap
+            if end >= len(text):
+                break
+            
+            # Move start forward, but with overlap
+            start = end - self.overlap_size
+            
+            # Ensure we don't go backwards
+            if start < 0:
+                start = 0
         
         return chunks
     
-    def _process_chunk_with_llm(self, chunk_text: str, law_name: str, preamble: str) -> List[Dict]:
-        """Process a single chunk with LLM"""
-        
-        prompt = self._get_chunk_extraction_prompt(law_name, chunk_text, preamble)
+    def _process_chunk(self, chunk_text: str, law_name: str, chunk_num: int) -> List[Dict]:
+        """Process a single chunk with Gemini LLM"""
+        prompt = self._get_extraction_prompt(law_name, chunk_text, chunk_num)
         
         try:
-            response = client.chat.completions.create(
-                model="google/gemini-2.0-flash-exp:free",
-                messages=[{"role": "user", "content": prompt}],
-                temperature=0.1,
+            response = client2.models.generate_content(
+                model="gemini-2.0-flash",
+                contents=prompt,
+                config=types.GenerateContentConfig(temperature=0.1)
             )
             
-            response_text = response.choices[0].message.content.strip()
-            parsed_response = self._parse_llm_response(response_text)
+            response_text = response.text.strip()
+            sections = self._parse_response(response_text)
             
-            if parsed_response and 'sections' in parsed_response:
-                return parsed_response['sections']
-            else:
-                logger.warning("No valid sections found in chunk response")
-                return []
-                
+            # Add chunk metadata to each section
+            for section in sections:
+                section['chunk_number'] = chunk_num
+                section['chunk_position'] = self._determine_section_position(section, chunk_text)
+            
+            return sections
+            
         except Exception as e:
-            logger.error(f"⚠️ LLM processing failed for chunk: {e}")
+            logger.error(f"❌ LLM processing failed for chunk {chunk_num}: {e}")
             return []
     
-    def _process_single_chunk(self, text: str, law_name: str, preamble: str) -> List[Dict]:
-        """Fallback for when no section boundaries are found"""
-        
-        # Truncate if too long
-        if len(text) > self.max_text_length:
-            text = text[:self.max_text_length] + "\n[TEXT TRUNCATED]"
-        
-        return self._process_chunk_with_llm(text, law_name, preamble)
-    
-    def _get_chunk_extraction_prompt(self, law_name: str, chunk_text: str, preamble: str) -> str:
-        return f"""You are an AI legal document processor. Extract ALL sections from this chunk of a legal document.
+    def _get_extraction_prompt(self, law_name: str, chunk_text: str, chunk_num: int) -> str:
+        """Generate extraction prompt for LLM"""
+        return f"""Extract ALL legal sections from this document chunk, including partial sections.
 
-IMPORTANT CONTEXT:
-- Act Name: {law_name}
-- Preamble: {preamble[:500]}{"..." if len(preamble) > 500 else ""}
+Act Name: {law_name}
+Chunk Number: {chunk_num}
 
-CRITICAL: Return ONLY a valid JSON object with this EXACT structure:
+INSTRUCTIONS:
+1. Find sections starting with numbers + dot (e.g., "1.", "2.", "15A.")
+2. Extract BOTH complete AND partial sections
+3. For partial sections, extract what you can see
+4. Mark each section as complete or partial
+5. Preserve exact text content
+
+Return valid JSON:
 {{
   "sections": [
     {{
       "act": "{law_name}",
-      "section_id": "section number (e.g., '1', '2', '15A')",
-      "title": "section title or heading",
-      "text": "complete text content of the section including sub-sections",
-      "metadata": "any relevant metadata like illustrations, amendments, etc.",
-      "preamble": "{preamble[:200]}{"..." if len(preamble) > 200 else ""}"
+      "section_id": "section number",
+      "title": "section title/heading(usually the fist part of each section)", 
+      "text": "section text (complete or partial; do not include the section number again here)",
+      "metadata": "any additional information like illustrations, explanations or state-amendments",
+      "is_complete": true/false,
+      "is_partial_start": true/false,
+      "is_partial_end": true/false
     }}
   ]
 }}
 
-EXTRACTION RULES:
-1. Look for sections starting with numbers followed by a dot (e.g., "1.", "2.", "15A.")
-2. Extract the complete text of each section including all sub-sections and clauses
-3. Include section title/heading after the number
-4. Preserve all legal text - do not summarize
-5. Include any metadata like illustrations, state amendments, effective dates
-6. If a field is empty, use empty string ""
-7. Ensure valid JSON - escape quotes and special characters
+RULES:
+- Mark "is_complete": false for any section that appears cut off
+- Mark "is_partial_start": true if section starts mid-way through
+- Mark "is_partial_end": true if section ends abruptly  
+- Use empty string "" for missing fields
+- Extract exact text, don't summarize
+- Add metadata if there are any illustrations, state-amendments or explanations
+- Do not add any special characters in the text
 
-Document chunk to analyze:
+Document chunk:
 {chunk_text}"""
     
-    def _parse_llm_response(self, response_text: str) -> Optional[Dict]:
-        """Parse and validate LLM response"""
+    def _determine_section_position(self, section: Dict, chunk_text: str) -> str:
+        """Determine if section appears at start, middle, or end of chunk"""
+        section_text = section.get('text', '')
+        if not section_text:
+            return 'unknown'
+        
+        # Find where this section appears in the chunk
+        section_start = chunk_text.find(section_text[:100])  # Use first 100 chars to find position
+        
+        chunk_length = len(chunk_text)
+        
+        if section_start < chunk_length * 0.1:
+            return 'start'
+        elif section_start > chunk_length * 0.9:
+            return 'end'
+        else:
+            return 'middle'
+    
+    def _parse_response(self, response_text: str) -> List[Dict]:
+        """Parse LLM response and extract sections"""
         try:
-            json_text = response_text
+            # Clean response text
+            json_text = response_text.strip()
+            
+            # Extract JSON from code blocks if present
             if "```json" in json_text:
                 json_text = json_text.split("```json")[1].split("```")[0]
             elif "```" in json_text:
                 json_text = json_text.split("```")[1].split("```")[0]
+            
             json_text = json_text.strip()
             
-            structured = json.loads(json_text)
+            # Parse JSON
+            data = json.loads(json_text)
             
-            if not self._validate_structure(structured):
-                logger.warning("⚠️ Invalid structure returned by LLM")
-                return None
-                
-            return structured
+            # Validate structure
+            if not isinstance(data, dict) or 'sections' not in data:
+                logger.warning("Invalid response structure")
+                return []
+            
+            sections = data['sections']
+            if not isinstance(sections, list):
+                logger.warning("Sections is not a list")
+                return []
+            
+            # Validate each section
+            valid_sections = []
+            for section in sections:
+                if self._is_valid_section(section):
+                    # Set default values for new fields
+                    section.setdefault('is_complete', True)
+                    section.setdefault('is_partial_start', False)
+                    section.setdefault('is_partial_end', False)
+                    valid_sections.append(section)
+                else:
+                    logger.debug(f"Skipping invalid section: {section}")
+            
+            return valid_sections
             
         except json.JSONDecodeError as e:
-            logger.error(f"⚠️ LLM JSON decode failed: {e}")
-            return self._attempt_json_repair(response_text)
+            logger.error(f"JSON parsing failed: {e}")
+            return []
         except Exception as e:
-            logger.error(f"⚠️ Error parsing LLM response: {e}")
-            return None
+            logger.error(f"Response parsing error: {e}")
+            return []
     
-    def _validate_structure(self, structured: Dict) -> bool:
-        """Validate the structure returned by LLM"""
-        if not isinstance(structured, dict):
-            return False
-            
-        if 'sections' not in structured:
+    def _is_valid_section(self, section: Dict) -> bool:
+        """Validate section has required fields"""
+        required_fields = ['act', 'section_id', 'title', 'text']
+        
+        if not isinstance(section, dict):
             return False
         
-        if not isinstance(structured['sections'], list):
-            return False
-        
-        # Validate each section has required fields
-        for section in structured['sections']:
-            if not isinstance(section, dict):
+        for field in required_fields:
+            if field not in section:
                 return False
-            required_fields = ['act', 'section_id', 'title', 'text']
-            for field in required_fields:
-                if field not in section:
-                    logger.warning(f"Missing required field in section: {field}")
-                    return False
+            if not isinstance(section[field], str):
+                return False
+        
+        # Section must have actual content
+        if not section['section_id'].strip() or not section['text'].strip():
+            return False
         
         return True
     
-    def _attempt_json_repair(self, response_text: str) -> Optional[Dict]:
-        """Attempt to repair common JSON issues"""
-        try:
-            # Remove common prefixes/suffixes
-            text = response_text.strip()
-            
-            # Find JSON boundaries
-            start_idx = text.find('{')
-            end_idx = text.rfind('}')
-            
-            if start_idx != -1 and end_idx != -1:
-                json_text = text[start_idx:end_idx+1]
-                # Try to fix common issues
-                json_text = json_text.replace('\n', '\\n')
-                json_text = json_text.replace('\t', '\\t')
-                return json.loads(json_text)
-                
-        except Exception:
-            pass
+    def _merge_and_deduplicate(self, sections: List[Dict]) -> List[Dict]:
+        """Merge partial sections and remove duplicates"""
+        # Group sections by section_id
+        sections_by_id = {}
+        for section in sections:
+            section_id = section['section_id']
+            if section_id not in sections_by_id:
+                sections_by_id[section_id] = []
+            sections_by_id[section_id].append(section)
         
-        logger.error("Could not repair JSON response")
-        return None
+        merged_sections = []
+        
+        for section_id, section_list in sections_by_id.items():
+            if len(section_list) == 1:
+                # Single section, just add it
+                merged_sections.append(section_list[0])
+            else:
+                # Multiple sections with same ID - merge them
+                merged_section = self._merge_duplicate_sections(section_list)
+                if merged_section:
+                    merged_sections.append(merged_section)
+        
+        # Sort by section number for better organization
+        merged_sections.sort(key=lambda x: self._extract_section_number(x['section_id']))
+        
+        logger.info(f"🔗 Merged {len(sections)} raw sections into {len(merged_sections)} unique sections")
+        return merged_sections
     
+    def _merge_duplicate_sections(self, section_list: List[Dict]) -> Dict:
+        """Merge multiple versions of the same section"""
+        # Sort by chunk number to process in order
+        section_list.sort(key=lambda x: x.get('chunk_number', 0))
+        
+        # Find the most complete version
+        complete_sections = [s for s in section_list if s.get('is_complete', True)]
+        
+        if complete_sections:
+            # Use the first complete section
+            best_section = complete_sections[0]
+            logger.debug(f"Using complete version of section {best_section['section_id']}")
+        else:
+            # Try to merge partial sections
+            logger.debug(f"Merging partial sections for {section_list[0]['section_id']}")
+            best_section = self._merge_partial_sections(section_list)
+        
+        # Clean up the merged section
+        if 'chunk_number' in best_section:
+            del best_section['chunk_number']
+        if 'chunk_position' in best_section:
+            del best_section['chunk_position']
+        
+        return best_section
+    
+    def _merge_partial_sections(self, section_list: List[Dict]) -> Dict:
+        """Merge partial sections into one complete section"""
+        # Start with the first section as base
+        merged = section_list[0].copy()
+        
+        # Combine text from all sections, removing duplicates
+        all_text = []
+        seen_text_parts = set()
+        
+        for section in section_list:
+            text = section.get('text', '').strip()
+            if text:
+                # Split into sentences to avoid duplicating text
+                sentences = re.split(r'(?<=[.!?])\s+', text)
+                for sentence in sentences:
+                    sentence = sentence.strip()
+                    if sentence and sentence not in seen_text_parts:
+                        seen_text_parts.add(sentence)
+                        all_text.append(sentence)
+        
+        # Reconstruct the merged text
+        merged['text'] = ' '.join(all_text)
+        merged['is_complete'] = True
+        merged['is_partial_start'] = False
+        merged['is_partial_end'] = False
+        merged['metadata'] = f"Merged from {len(section_list)} partial sections"
+        
+        logger.debug(f"Merged {len(section_list)} partial sections for {merged['section_id']}")
+        return merged
+    
+    def _extract_section_number(self, section_id: str) -> float:
+        """Extract numeric part of section ID for sorting"""
+        try:
+            # Extract number part (handle cases like "15A", "2B", etc.)
+            match = re.match(r'(\d+)', section_id)
+            if match:
+                return float(match.group(1))
+            return float('inf')  # Put non-numeric sections at end
+        except:
+            return float('inf')      
+
 class QnAGeneratorAgent:
     """Generate Q&A with RAG context"""
     
     def __init__(self, vector_db: VectorDatabase):
         self.vector_db = vector_db
     
-    def process(self, section: Dict) -> List[Dict]:
+    def process(self, law_name: str) -> List[Dict]:
+        """Process all sections for a law and generate Q&A pairs"""
+        logger.info(f"🤖 Generating Q&A for {law_name}")
+        
+        # Check if already processed
+        output_path = get_processed_path("qna_generator", law_name, "jsonl")
+        if os.path.exists(output_path):
+            logger.info(f"📂 Loading existing Q&A data for {law_name}")
+            return self.load_qna_data(law_name)
+        
+        # Load sections from extractor
+        extractor_path = get_processed_path("extractor", law_name)
+        if not os.path.exists(extractor_path):
+            logger.error(f"❌ No extracted data found for {law_name}. Run extractor first.")
+            return []
+        
+        extractor_data = load_json(extractor_path)
+        sections = extractor_data.get("sections", [])
+        
+        if not sections:
+            logger.warning(f"⚠️ No sections found for {law_name}")
+            return []
+        
+        logger.info(f"📄 Processing {len(sections)} sections for Q&A generation")
+        
+        all_qnas = []
+        for i, section in enumerate(sections, 1):
+            logger.info(f"🔄 Processing section {i}/{len(sections)}: {section.get('section_id', 'N/A')}")
+            
+            # Skip sections with insufficient content
+            if not section.get('text') or len(section['text'].strip()) < 20:
+                logger.info("⏭️ Skipping section with insufficient content")
+                continue
+            
+            qna_list = self.process_section(section)
+            if qna_list:
+                all_qnas.extend(qna_list)
+                logger.info(f"✅ Generated {len(qna_list)} Q&A pairs for section {section.get('section_id', 'N/A')}")
+        
+        # Save Q&A data
+        if all_qnas:
+            self.save_qna_data(law_name, all_qnas)
+            logger.info(f"✅ Generated total {len(all_qnas)} Q&A pairs for {law_name}")
+        
+        return all_qnas
+    
+    def process_section(self, section: Dict) -> List[Dict]:
+        """Generate Q&A for a single section"""
         logger.info(f"🤖 Generating Q&A for section {section.get('section_id', 'unknown')}")
         
         # Get related sections using RAG
@@ -509,7 +680,7 @@ class QnAGeneratorAgent:
         )
         
         # Build context with related sections
-        context = f"Preamble:\n{section.get('preamble', '')}\n\nPrimary Section:\n{section['text'][:3000]}\n\n"
+        context = f"Primary Section:\n{section['text'][:3000]}\n\n"
         if related_sections:
             context += "Related Sections:\n"
             for rel_sec in related_sections:
@@ -550,7 +721,7 @@ class QnAGeneratorAgent:
             for item in raw_qnas:
                 if 'question' in item and 'answer' in item and len(item['answer'].strip()) > 10:
                     sft_qnas.append({
-                        "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {item['question']}",
+                        "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nContext:\n{section['text'][:4000]}\n\nQuestion: {item['question']}",
                         "output": item["answer"]
                     })
             
@@ -560,6 +731,19 @@ class QnAGeneratorAgent:
         except Exception as e:
             logger.error(f"⚠️ Q&A generation failed: {e}")
             return []
+    
+    def save_qna_data(self, law_name: str, qnas: List[Dict]):
+        """Save Q&A data to file"""
+        output_path = get_processed_path("qna_generator", law_name, "jsonl")
+        save_jsonl(qnas, output_path)
+        logger.info(f"💾 Saved Q&A data to {output_path}")
+    
+    def load_qna_data(self, law_name: str) -> List[Dict]:
+        """Load previously generated Q&A data"""
+        output_path = get_processed_path("qna_generator", law_name, "jsonl")
+        data = load_jsonl(output_path)
+        logger.info(f"📂 Loaded {len(data)} Q&A pairs from {output_path}")
+        return data
 
 class VerifierAgent:
     """Verify Q&A accuracy with RAG support"""
@@ -567,34 +751,68 @@ class VerifierAgent:
     def __init__(self, vector_db: VectorDatabase):
         self.vector_db = vector_db
     
-    def process(self, qna_list: List[Dict], section: Dict) -> List[Dict]:
-        if not qna_list:
+    def process(self, law_name: str) -> List[Dict]:
+        """Process all Q&A pairs for a law and verify them"""
+        logger.info(f"🔍 Verifying Q&A for {law_name}")
+        
+        # Check if already processed
+        output_path = get_processed_path("verifier", law_name, "jsonl")
+        if os.path.exists(output_path):
+            logger.info(f"📂 Loading existing verified data for {law_name}")
+            return self.load_verified_data(law_name)
+        
+        # Load Q&A data from qna_generator
+        qna_path = get_processed_path("qna_generator", law_name, "jsonl")
+        if not os.path.exists(qna_path):
+            logger.error(f"❌ No Q&A data found for {law_name}. Run qna_generator first.")
             return []
-            
+        
+        qna_list = load_jsonl(qna_path)
+        if not qna_list:
+            logger.warning(f"⚠️ No Q&A pairs found for {law_name}")
+            return []
+        
+        # Load sections for context
+        extractor_path = get_processed_path("extractor", law_name)
+        extractor_data = load_json(extractor_path)
+        sections = extractor_data.get("sections", [])
+        
         logger.info(f"🔍 Verifying {len(qna_list)} Q&A pairs")
         verified_pairs = []
 
-        for qna in qna_list:
+        for i, qna in enumerate(qna_list, 1):
+            logger.info(f"🔄 Verifying Q&A {i}/{len(qna_list)}")
+            
             question = qna["input"].split("Question:")[-1].strip()
             answer = qna["output"]
 
             # Get additional context for verification
             related_sections = self.vector_db.query(question, n_results=2)
-            verification_context = section['text'][:3000]
+            verification_context = ""
+            
+            # Find relevant section for context
+            for section in sections:
+                if section.get('section_id') in qna["input"]:
+                    verification_context = section['text'][:3000]
+                    break
             
             if related_sections:
                 verification_context += "\n\nAdditional Context:\n"
                 for rel_sec in related_sections[:1]:
                     verification_context += f"{rel_sec['text'][:1000]}\n"
 
-            verified_qna = self._verify_with_llm(question, answer, verification_context, section)
+            verified_qna = self._verify_with_llm(question, answer, verification_context, qna["input"])
             if verified_qna:
                 verified_pairs.append(verified_qna)
 
-        logger.info(f"✅ Verified {len(verified_pairs)} Q&A pairs")
+        # Save verified data
+        if verified_pairs:
+            self.save_verified_data(law_name, verified_pairs)
+            logger.info(f"✅ Verified {len(verified_pairs)} Q&A pairs for {law_name}")
+        
         return verified_pairs
     
-    def _verify_with_llm(self, question: str, answer: str, context: str, section: Dict) -> Optional[Dict]:
+    def _verify_with_llm(self, question: str, answer: str, context: str, original_input: str) -> Optional[Dict]:
         """Verify single Q&A with LLM"""
         prompt = (
             f"Verify this legal Q&A for accuracy. If incorrect, provide the corrected answer.\n"
@@ -623,7 +841,7 @@ class VerifierAgent:
             
             if final_answer and len(final_answer.strip()) > 10:
                 return {
-                    "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {question}",
+                    "input": original_input,
                     "output": final_answer
                 }
 
@@ -631,23 +849,60 @@ class VerifierAgent:
             logger.warning(f"⚠️ Verification failed for question: {question[:50]}... Error: {e}")
             # Keep original if verification fails
             return {
-                "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {question}",
+                "input": original_input,
                 "output": answer
             }
         
         return None
+    
+    def save_verified_data(self, law_name: str, verified_qnas: List[Dict]):
+        """Save verified Q&A data to file"""
+        output_path = get_processed_path("verifier", law_name, "jsonl")
+        save_jsonl(verified_qnas, output_path)
+        logger.info(f"💾 Saved verified data to {output_path}")
+    
+    def load_verified_data(self, law_name: str) -> List[Dict]:
+        """Load previously verified Q&A data"""
+        output_path = get_processed_path("verifier", law_name, "jsonl")
+        data = load_jsonl(output_path)
+        logger.info(f"📂 Loaded {len(data)} verified Q&A pairs from {output_path}")
+        return data
 
 class ParaphraseAgent:
     """Generate paraphrases with better filtering"""
     
-    def process(self, validated_qnas: List[Dict], section: Dict) -> List[Dict]:
-        if not validated_qnas:
+    def process(self, law_name: str) -> List[Dict]:
+        """Process all verified Q&A pairs for a law and generate paraphrases"""
+        logger.info(f"🔄 Paraphrasing Q&A for {law_name}")
+        
+        # Check if already processed
+        output_path = get_processed_path("paraphraser", law_name, "jsonl")
+        if os.path.exists(output_path):
+            logger.info(f"📂 Loading existing paraphrased data for {law_name}")
+            return self.load_paraphrased_data(law_name)
+        
+        # Load verified Q&A data from verifier
+        verifier_path = get_processed_path("verifier", law_name, "jsonl")
+        if not os.path.exists(verifier_path):
+            logger.error(f"❌ No verified data found for {law_name}. Run verifier first.")
             return []
-            
+        
+        validated_qnas = load_jsonl(verifier_path)
+        if not validated_qnas:
+            logger.warning(f"⚠️ No verified Q&A pairs found for {law_name}")
+            return []
+        
+        # Load sections for context
+        extractor_path = get_processed_path("extractor", law_name)
+        extractor_data = load_json(extractor_path)
+        sections = extractor_data.get("sections", [])
+        
         logger.info(f"🔄 Paraphrasing {len(validated_qnas)} Q&A pairs")
         all_pairs = []
 
-        for qna in validated_qnas:
+        for i, qna in enumerate(validated_qnas, 1):
+            logger.info(f"🔄 Paraphrasing Q&A {i}/{len(validated_qnas)}")
+            
             original_question = qna["input"].split("Question:")[-1].strip()
             answer = qna["output"]
 
@@ -657,16 +912,28 @@ class ParaphraseAgent:
             # Generate paraphrases
             paraphrases = self._generate_paraphrases(original_question)
             
+            # Find relevant section for context
+            section_context = ""
+            for section in sections:
+                if section.get('section_id') in qna["input"]:
+                    section_context = f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nContext:\n{section['text'][:4000]}\n\n"
+                    break
+            
             for para_q in paraphrases:
                 if isinstance(para_q, str) and len(para_q.strip()) > 10:
                     all_pairs.append({
-                        "input": f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nPreamble: {section.get('preamble', '')}\nContext:\n{section['text'][:4000]}\n\nQuestion: {para_q}",
+                        "input": f"{section_context}Question: {para_q}",
                         "output": answer
                     })
 
         # Filter similar questions
         filtered_pairs = filter_similar_questions(all_pairs, threshold=0.85)
-        logger.info(f"✅ Generated {len(filtered_pairs)} unique Q&A pairs after filtering")
+        
+        # Save paraphrased data
+        if filtered_pairs:
+            self.save_paraphrased_data(law_name, filtered_pairs)
+            logger.info(f"✅ Generated {len(filtered_pairs)} unique Q&A pairs for {law_name}")
+        
         return filtered_pairs
     
     def _generate_paraphrases(self, question: str) -> List[str]:
@@ -696,6 +963,19 @@ class ParaphraseAgent:
         except Exception as e:
             logger.warning(f"⚠️ Paraphrasing failed: {e}")
             return []
+    
+    def save_paraphrased_data(self, law_name: str, paraphrased_qnas: List[Dict]):
+        """Save paraphrased Q&A data to file"""
+        output_path = get_processed_path("paraphraser", law_name, "jsonl")
+        save_jsonl(paraphrased_qnas, output_path)
+        logger.info(f"💾 Saved paraphrased data to {output_path}")
+    
+    def load_paraphrased_data(self, law_name: str) -> List[Dict]:
+        """Load previously paraphrased Q&A data"""
+        output_path = get_processed_path("paraphraser", law_name, "jsonl")
+        data = load_jsonl(output_path)
+        logger.info(f"📂 Loaded {len(data)} paraphrased Q&A pairs from {output_path}")
+        return data
 
 # === Main Pipeline ===
 class RAGSFTPipeline:
@@ -708,12 +988,25 @@ class RAGSFTPipeline:
         self.verifier = VerifierAgent(self.vector_db)
         self.paraphraser = ParaphraseAgent()
     
-    def run(self, laws: List[str], reset_db: bool = False):
-        """Run the complete multi-agent pipeline with improved flow"""
+    def run(self, laws: List[str], reset_db: bool = False, start_from: str = "extractor"):
+        """Run the complete multi-agent pipeline with file-based data flow"""
         logger.info("🚀 Starting Multi-Agent Legal Dataset Pipeline with RAG")
         
         if reset_db:
             self.vector_db.reset_collection()
+        
+        # Define agent order
+        agents = ["extractor", "qna_generator", "verifier", "paraphraser"]
+        
+        # Find starting point
+        if start_from not in agents:
+            logger.error(f"❌ Invalid start_from: {start_from}. Must be one of {agents}")
+            return None
+        
+        start_index = agents.index(start_from)
+        agents_to_run = agents[start_index:]
+        
+        logger.info(f"🔄 Running agents: {agents_to_run}")
         
         all_results = {}
         
@@ -722,36 +1015,51 @@ class RAGSFTPipeline:
                 logger.error(f"❌ File not found: {law_path}")
                 continue
                 
-            law_name = os.path.splitext(os.path.basename(law_path))[0]
+            law_name = get_law_name_from_path(law_path)
             logger.info(f"\n📘 Processing law: {law_name}")
 
             try:
-                # Step 1: Extract and flatten sections
-                flat_sections = self.extractor.process(law_path, law_name)
-                if not flat_sections:
-                    logger.error(f"❌ No sections extracted from {law_name}")
-                    continue
-
-                logger.info(f"📄 Extracted {len(flat_sections)} sections from {law_name}")
-
-                # Step 2: Store in vector database
-                storage_success = self.vector_db.add_sections(flat_sections)
-                if not storage_success:
-                    logger.warning("⚠️ Issues storing sections in vector DB, continuing anyway")
+                # Step 1: Extract sections (if starting from extractor)
+                if "extractor" in agents_to_run:
+                    logger.info(f"📖 Running ExtractorAgent for {law_name}")
+                    flat_sections = self.extractor.process(law_path, law_name)
+                    if not flat_sections:
+                        logger.error(f"❌ No sections extracted from {law_name}")
+                        continue
+                    
+                    # Store in vector database
+                    storage_success = self.vector_db.add_sections(flat_sections)
+                    if not storage_success:
+                        logger.warning("⚠️ Issues storing sections in vector DB, continuing anyway")
+                    
+                    # Get updated stats
+                    stats = self.vector_db.get_collection_stats()
+                    logger.info(f"📊 Vector DB now contains {stats['total_documents']} documents")
                 
-                # Step 3: Get updated stats
-                stats = self.vector_db.get_collection_stats()
-                logger.info(f"📊 Vector DB now contains {stats['total_documents']} documents")
-
-                # Step 4: Generate Q&A pairs
-                all_qnas = self._process_sections_for_qna(flat_sections)
-
-                # Step 5: Save results
-                if all_qnas:
-                    summary = self._save_results(law_name, flat_sections, all_qnas, stats)
-                    all_results[law_name] = summary
-                else:
-                    logger.error(f"❌ No Q&A pairs generated for {law_name}")
+                # Step 2: Generate Q&A pairs
+                if "qna_generator" in agents_to_run:
+                    logger.info(f"🤖 Running QnAGeneratorAgent for {law_name}")
+                    qna_pairs = self.qna_generator.process(law_name)
+                    if not qna_pairs:
+                        logger.warning(f"⚠️ No Q&A pairs generated for {law_name}")
+                
+                # Step 3: Verify Q&A pairs
+                if "verifier" in agents_to_run:
+                    logger.info(f"🔍 Running VerifierAgent for {law_name}")
+                    verified_pairs = self.verifier.process(law_name)
+                    if not verified_pairs:
+                        logger.warning(f"⚠️ No Q&A pairs verified for {law_name}")
+                
+                # Step 4: Paraphrase Q&A pairs
+                if "paraphraser" in agents_to_run:
+                    logger.info(f"🔄 Running ParaphraseAgent for {law_name}")
+                    final_pairs = self.paraphraser.process(law_name)
+                    if final_pairs:
+                        # Save final results
+                        summary = self._save_final_results(law_name, final_pairs)
+                        all_results[law_name] = summary
+                    else:
+                        logger.warning(f"⚠️ No final Q&A pairs for {law_name}")
                     
             except Exception as e:
                 logger.error(f"❌ Error processing {law_name}: {e}")
@@ -763,57 +1071,19 @@ class RAGSFTPipeline:
         
         return None
     
-    def _process_sections_for_qna(self, sections: List[Dict]) -> List[Dict]:
-        """Process sections to generate Q&A pairs"""
-        all_qnas = []
-        total_sections = len(sections)
-        
-        for idx, section in enumerate(sections, 1):
-            logger.info(f"\n📝 Processing section {idx}/{total_sections}: "
-                       f"Section {section.get('section_id', 'N/A')} - {section.get('title', 'Untitled')}")
-            
-            # Skip sections with insufficient content
-            if not section.get('text') or len(section['text'].strip()) < 20:
-                logger.info("⏭️ Skipping section with insufficient content")
-                continue
-                
-            try:
-                # Generate Q&A
-                qna_list = self.qna_generator.process(section)
-                if not qna_list:
-                    logger.info("⏭️ No Q&A generated for this section")
-                    continue
-                
-                # Verify Q&A
-                verified_qnas = self.verifier.process(qna_list, section)
-                if not verified_qnas:
-                    logger.info("⏭️ No Q&A passed verification")
-                    continue
-                
-                # Paraphrase and finalize
-                final_qnas = self.paraphraser.process(verified_qnas, section)
-                if final_qnas:
-                    all_qnas.extend(final_qnas)
-                    logger.info(f"✅ Section complete: {len(final_qnas)} final Q&A pairs")
-                else:
-                    logger.info("⏭️ No Q&A survived paraphrasing")
-                
-            except Exception as e:
-                logger.error(f"⚠️ Error processing section {idx}: {e}")
-                continue
-        
-        logger.info(f"\n🎯 Total Q&A pairs generated: {len(all_qnas)}")
-        return all_qnas
-    
-    def _save_results(self, law_name: str, sections: List[Dict], qnas: List[Dict], stats: Dict) -> Dict:
-        """Save results and return summary"""
+    def _save_final_results(self, law_name: str, final_qnas: List[Dict]) -> Dict:
+        """Save final results and return summary"""
         # Create output directory
         os.makedirs("./dataset", exist_ok=True)
         
-        # Save Q&A pairs
+        # Save final Q&A pairs
         output_path = f"./dataset/{law_name}_qna_final.jsonl"
-        save_jsonl(qnas, output_path)
-        logger.info(f"💾 Saved {len(qnas)} Q&A pairs to {output_path}")
+        save_jsonl(final_qnas, output_path)
+        logger.info(f"💾 Saved {len(final_qnas)} final Q&A pairs to {output_path}")
+        
+        # Load extractor data for summary
+        extractor_data = load_json(get_processed_path("extractor", law_name))
+        sections = extractor_data.get("sections", [])
         
         # Create summary
         summary = {
@@ -823,11 +1093,15 @@ class RAGSFTPipeline:
                 "sections_with_content": len([s for s in sections if s.get('text', '').strip()])
             },
             "processing": {
-                "total_qna_pairs": len(qnas),
-                "vector_db_documents": stats['total_documents']
+                "total_qna_pairs": len(final_qnas),
+                "vector_db_documents": self.vector_db.get_collection_stats()['total_documents']
             },
             "files": {
-                "qna_output": output_path
+                "qna_output": output_path,
+                "extractor_data": get_processed_path("extractor", law_name),
+                "qna_generator_data": get_processed_path("qna_generator", law_name, "jsonl"),
+                "verifier_data": get_processed_path("verifier", law_name, "jsonl"),
+                "paraphraser_data": get_processed_path("paraphraser", law_name, "jsonl")
             },
             "metadata": {
                 "embedding_model": MODEL_NAME,
@@ -837,7 +1111,6 @@ class RAGSFTPipeline:
                         "title": section.get('title', ''),
                         "text_length": len(section.get('text', '')),
                         "metadata": section.get('metadata', ''),
-                        "preamble": section.get('preamble', '')
                     }
                     for section in sections[:10]  # Limit to first 10 for summary
                 ]
@@ -846,8 +1119,7 @@ class RAGSFTPipeline:
         
         # Save detailed summary
         summary_path = f"./dataset/{law_name}_summary.json"
-        with open(summary_path, 'w', encoding='utf-8') as f:
-            json.dump(summary, f, indent=2, ensure_ascii=False)
+        save_json(summary, summary_path)
         logger.info(f"📊 Summary saved to {summary_path}")
         
         return summary
@@ -862,7 +1134,8 @@ class RAGSFTPipeline:
             },
             "configuration": {
                 "vector_db_path": self.vector_db.persist_directory,
-                "embedding_model": MODEL_NAME
+                "embedding_model": MODEL_NAME,
+                "processed_data_path": "./data/processed"
             },
             "results": all_results
         }
@@ -875,21 +1148,33 @@ class RAGSFTPipeline:
         logger.info(f"   Total sections: {pipeline_summary['pipeline_info']['total_sections']}")
         logger.info(f"   Total Q&A pairs: {pipeline_summary['pipeline_info']['total_qna_pairs']}")
         logger.info(f"   Vector DB: {pipeline_summary['configuration']['vector_db_path']}")
+        logger.info(f"   Processed data: {pipeline_summary['configuration']['processed_data_path']}")
         
-        return pipeline_summary   
+        return pipeline_summary
 
 # === Usage Example ===
 if __name__ == "__main__":
     # Setup
     laws = [
-        "./Data/Raw/indian_contract_act_1872-pages-deleted.pdf",
+        "./data/raw/indian_contract_act_1872-pages-deleted.pdf",
         # Add more PDF paths here
     ]
     
     # Ensure directories exist
     os.makedirs("./dataset", exist_ok=True)
     os.makedirs("./vector_db", exist_ok=True)
+    os.makedirs("./data/processed", exist_ok=True)
     
     # Run pipeline
     pipeline = RAGSFTPipeline(vector_db_path="./vector_db")
-    pipeline.run(laws, reset_db=True)  # Set reset_db=False to keep existing embeddings
+    
+    # Run complete pipeline from start
+    # pipeline.run(laws, reset_db=True, start_from="extractor")
+    
+    # Or run from a specific agent (useful for resuming)
+    # pipeline.run(laws, reset_db=False, start_from="qna_generator")
+    # pipeline.run(laws, reset_db=False, start_from="verifier")
+    # pipeline.run(laws, reset_db=False, start_from="paraphraser")
+    
+    # Example: Run complete pipeline
+    pipeline.run(laws, reset_db=True, start_from="extractor")
