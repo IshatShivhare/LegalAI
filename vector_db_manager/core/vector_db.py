@@ -1,0 +1,161 @@
+"""
+Vector Database management for legal sections
+"""
+import logging
+from typing import List, Dict, Optional
+import chromadb
+from chromadb.config import Settings
+
+from vector_db_manager.config.settings import VECTOR_DB_CONFIG, VECTOR_DB_DIR
+from vector_db_manager.utils.db_utils import (
+    generate_document_id, 
+    validate_section_data, 
+    prepare_metadata,
+    filter_sections_by_quality
+)
+
+logger = logging.getLogger(__name__)
+
+class VectorDatabase:
+    """Enhanced ChromaDB wrapper for legal sections storage and retrieval"""
+    
+    def __init__(self, persist_directory: str = None, collection_name: str = None):
+        self.persist_directory = persist_directory or str(VECTOR_DB_DIR)
+        self.collection_name = collection_name or VECTOR_DB_CONFIG["collection_name"]
+        
+        self.client = chromadb.PersistentClient(
+            path=self.persist_directory,
+            settings=Settings(anonymized_telemetry=False)
+        )
+        
+        try:
+            self.collection = self.client.get_collection(name=self.collection_name)
+            logger.info(f"📂 Loaded existing collection: {self.collection_name}")
+        except:
+            self.collection = self.client.create_collection(
+                name=self.collection_name,
+                metadata={"description": "Legal sections for RAG retrieval"}
+            )
+            logger.info(f"🆕 Created new collection: {self.collection_name}")
+
+    def reset_collection(self) -> bool:
+        """Reset the collection by deleting and recreating it"""
+        try:
+            self.client.delete_collection(name=self.collection_name)
+            logger.info("🗑️ Deleted existing collection")
+        except:
+            pass
+        
+        try:
+            self.collection = self.client.create_collection(
+                name=self.collection_name,
+                metadata={"description": "Legal sections for RAG retrieval"}
+            )
+            logger.info("🆕 Created new collection")
+            return True
+        except Exception as e:
+            logger.error(f"Error creating collection: {e}")
+            return False
+
+    def add_sections(self, sections: List[Dict]) -> bool:
+        """Add sections to the vector database"""
+        if not sections:
+            logger.warning("⚠️ No sections provided to store")
+            return False
+        
+        # Filter sections by quality
+        valid_sections = filter_sections_by_quality(sections)
+        
+        if not valid_sections:
+            logger.warning("⚠️ No valid sections to store after filtering")
+            return False
+        
+        documents = []
+        metadatas = []
+        ids = []
+        
+        for section in valid_sections:
+            doc_id = generate_document_id(section.get('act', 'unknown'), section.get('section_id', 'unknown'))
+            metadata = prepare_metadata(section)
+            
+            documents.append(section['text'])
+            metadatas.append(metadata)
+            ids.append(doc_id)
+        
+        try:
+            batch_size = VECTOR_DB_CONFIG["batch_size"]
+            total_stored = 0
+            
+            for i in range(0, len(documents), batch_size):
+                batch_docs = documents[i:i+batch_size]
+                batch_metas = metadatas[i:i+batch_size]
+                batch_ids = ids[i:i+batch_size]
+                
+                self.collection.add(
+                    documents=batch_docs,
+                    metadatas=batch_metas,
+                    ids=batch_ids
+                )
+                total_stored += len(batch_docs)
+                logger.debug(f"Stored batch: {total_stored}/{len(documents)} documents")
+            
+            logger.info(f"✅ Successfully stored {total_stored} sections in vector database")
+            return True
+            
+        except Exception as e:
+            logger.error(f"⚠️ Error storing in vector DB: {e}")
+            return False
+
+    def query(self, query: str, n_results: int = None, filter_dict: Dict = None) -> List[Dict]:
+        """Query the vector database for similar sections"""
+        n_results = n_results or VECTOR_DB_CONFIG["n_results"]
+        
+        try:
+            results = self.collection.query(
+                query_texts=[query],
+                n_results=n_results,
+                include=['documents', 'metadatas', 'distances'],
+                where=filter_dict
+            )
+            
+            retrieved_sections = []
+            if results['documents'] and results['documents'][0]:
+                for i, doc in enumerate(results['documents'][0]):
+                    metadata = results['metadatas'][0][i]
+                    distance = results['distances'][0][i]
+                    
+                    retrieved_sections.append({
+                        'text': doc,
+                        'act': metadata.get('act', ''),
+                        'section_id': metadata.get('section_id', ''),
+                        'title': metadata.get('title', ''),
+                        'metadata': metadata.get('metadata', {}),
+                        'similarity_score': 1 - distance
+                    })
+            
+            return retrieved_sections
+            
+        except Exception as e:
+            logger.error(f"⚠️ Error retrieving from vector DB: {e}")
+            return []
+    
+    def get_collection_stats(self) -> Dict:
+        """Get collection statistics"""
+        try:
+            count = self.collection.count()
+            return {"total_documents": count}
+        except Exception as e:
+            logger.error(f"Error getting stats: {e}")
+            return {"total_documents": 0}
+    
+    def delete_sections_by_act(self, act_name: str) -> bool:
+        """Delete all sections for a specific act"""
+        try:
+            # Note: This is a simplified implementation
+            # ChromaDB doesn't have a direct delete by metadata filter
+            # You might need to implement this differently based on your needs
+            logger.warning("Delete by act not implemented - would need to query first then delete by IDs")
+            return False
+        except Exception as e:
+            logger.error(f"Error deleting sections for act {act_name}: {e}")
+            return False 

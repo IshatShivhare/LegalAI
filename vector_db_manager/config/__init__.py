@@ -1,0 +1,1 @@
+# Configuration for Vector Database Manager Component 

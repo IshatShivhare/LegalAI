@@ -1,0 +1,31 @@
+# Default Fine-tuning Configuration
+model:
+  name: "microsoft/DialoGPT-medium"
+  max_length: 512
+  padding: "max_length"
+  truncation: true
+
+training:
+  batch_size: 4
+  learning_rate: 5e-5
+  num_epochs: 3
+  warmup_steps: 500
+  weight_decay: 0.01
+  gradient_accumulation_steps: 4
+
+data:
+  train_file: "../data/dataset/train.jsonl"
+  validation_file: "../data/dataset/validation.jsonl"
+  test_file: "../data/dataset/test.jsonl"
+  max_input_length: 512
+  max_output_length: 128
+
+output:
+  output_dir: "./models"
+  save_steps: 1000
+  eval_steps: 500
+  logging_steps: 100
+
+evaluation:
+  metrics: ["bleu", "rouge", "exact_match"]
+  eval_batch_size: 8 
