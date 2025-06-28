@@ -4,6 +4,7 @@ Configuration settings for the Dataset Preparation Component
 import os
 from pathlib import Path
 from dotenv import load_dotenv
+from sentence_transformers import SentenceTransformer
 
 # Load environment variables
 load_dotenv()
@@ -16,6 +17,7 @@ YOUR_SITE_NAME = os.getenv("YOUR_SITE_NAME", "<YOUR_SITE_NAME>")
 
 # === Model Configuration ===
 MODEL_NAME = 'all-MiniLM-L6-v2'
+EMBEDDING_MODEL = SentenceTransformer(MODEL_NAME)
 
 # === Directory Structure ===
 PROJECT_ROOT = Path(__file__).parent.parent.parent
