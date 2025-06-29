@@ -3,15 +3,12 @@ Verifier Agent for validating Q&A accuracy
 """
 import os
 import json
-import logging
 from typing import List, Dict, Optional
 from openai import OpenAI
 
 from dataset_preparation.config.settings import VERIFIER_CONFIG, LLM_CONFIG
 from dataset_preparation.utils.file_utils import save_jsonl, load_jsonl, get_processed_path, load_json
 from vector_db_manager.core.vector_db import VectorDatabase
-
-logger = logging.getLogger(__name__)
 
 class VerifierAgent:
     """Verify Q&A accuracy with RAG support"""
@@ -25,23 +22,23 @@ class VerifierAgent:
     
     def process(self, law_name: str) -> List[Dict]:
         """Process all Q&A pairs for a law and verify them"""
-        logger.info(f"🔍 Verifying Q&A for {law_name}")
+        print(f"🔍 Verifying Q&A for {law_name}")
         
         # Check if already processed
         output_path = get_processed_path("verifier", law_name, "jsonl")
         if os.path.exists(output_path):
-            logger.info(f"📂 Loading existing verified data for {law_name}")
+            print(f"📂 Loading existing verified data for {law_name}")
             return self.load_verified_data(law_name)
         
         # Load Q&A data from qna_generator
         qna_path = get_processed_path("qna_generator", law_name, "jsonl")
         if not os.path.exists(qna_path):
-            logger.error(f"❌ No Q&A data found for {law_name}. Run qna_generator first.")
+            print(f"❌ No Q&A data found for {law_name}. Run qna_generator first.")
             return []
         
         qna_list = load_jsonl(qna_path)
         if not qna_list:
-            logger.warning(f"⚠️ No Q&A pairs found for {law_name}")
+            print(f"⚠️ No Q&A pairs found for {law_name}")
             return []
         
         # Load sections for context
@@ -49,11 +46,11 @@ class VerifierAgent:
         extractor_data = load_json(extractor_path)
         sections = extractor_data.get("sections", [])
         
-        logger.info(f"🔍 Verifying {len(qna_list)} Q&A pairs")
+        print(f"🔍 Verifying {len(qna_list)} Q&A pairs")
         verified_pairs = []
 
         for i, qna in enumerate(qna_list, 1):
-            logger.info(f"🔄 Verifying Q&A {i}/{len(qna_list)}")
+            print(f"🔄 Verifying Q&A {i}/{len(qna_list)}")
             
             question = qna["input"].split("Question:")[-1].strip()
             answer = qna["output"]
@@ -80,7 +77,7 @@ class VerifierAgent:
         # Save verified data
         if verified_pairs:
             self.save_verified_data(law_name, verified_pairs)
-            logger.info(f"✅ Verified {len(verified_pairs)} Q&A pairs for {law_name}")
+            print(f"✅ Verified {len(verified_pairs)} Q&A pairs for {law_name}")
         
         return verified_pairs
     
@@ -117,7 +114,7 @@ class VerifierAgent:
                 }
 
         except Exception as e:
-            logger.warning(f"⚠️ Verification failed for question: {question[:50]}... Error: {e}")
+            print(f"⚠️ Verification failed for question: {question[:50]}... Error: {e}")
             # Keep original if verification fails
             return {
                 "input": original_input,
@@ -135,5 +132,5 @@ class VerifierAgent:
         """Load previously verified Q&A data"""
         output_path = get_processed_path("verifier", law_name, "jsonl")
         data = load_jsonl(output_path)
-        logger.info(f"📂 Loaded {len(data)} verified Q&A pairs from {output_path}")
+        print(f"📂 Loaded {len(data)} verified Q&A pairs from {output_path}")
         return data 

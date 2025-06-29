@@ -3,15 +3,12 @@ Q&A Generator Agent for creating training data
 """
 import os
 import json
-import logging
 from typing import List, Dict, Optional
 from openai import OpenAI
 
 from dataset_preparation.config.settings import QNA_GENERATOR_CONFIG, LLM_CONFIG
 from dataset_preparation.utils.file_utils import save_jsonl, load_jsonl, get_processed_path, load_json
 from vector_db_manager.core.vector_db import VectorDatabase
-
-logger = logging.getLogger(__name__)
 
 class QnAGeneratorAgent:
     """Generate Q&A with RAG context"""
@@ -25,53 +22,53 @@ class QnAGeneratorAgent:
     
     def process(self, law_name: str) -> List[Dict]:
         """Process all sections for a law and generate Q&A pairs"""
-        logger.info(f"🤖 Generating Q&A for {law_name}")
+        print(f"🤖 Generating Q&A for {law_name}")
         
         # Check if already processed
         output_path = get_processed_path("qna_generator", law_name, "jsonl")
         if os.path.exists(output_path):
-            logger.info(f"📂 Loading existing Q&A data for {law_name}")
+            print(f"📂 Loading existing Q&A data for {law_name}")
             return self.load_qna_data(law_name)
         
         # Load sections from extractor
         extractor_path = get_processed_path("extractor", law_name)
         if not os.path.exists(extractor_path):
-            logger.error(f"❌ No extracted data found for {law_name}. Run extractor first.")
+            print(f"❌ No extracted data found for {law_name}. Run extractor first.")
             return []
         
         extractor_data = load_json(extractor_path)
         sections = extractor_data.get("sections", [])
         
         if not sections:
-            logger.warning(f"⚠️ No sections found for {law_name}")
+            print(f"⚠️ No sections found for {law_name}")
             return []
         
-        logger.info(f"📄 Processing {len(sections)} sections for Q&A generation")
+        print(f"📄 Processing {len(sections)} sections for Q&A generation")
         
         all_qnas = []
         for i, section in enumerate(sections, 1):
-            logger.info(f"🔄 Processing section {i}/{len(sections)}: {section.get('section_id', 'N/A')}")
+            print(f"🔄 Processing section {i}/{len(sections)}: {section.get('section_id', 'N/A')}")
             
             # Skip sections with insufficient content
             if not section.get('text') or len(section['text'].strip()) < 20:
-                logger.info("⏭️ Skipping section with insufficient content")
+                print("⏭️ Skipping section with insufficient content")
                 continue
             
             qna_list = self.process_section(section)
             if qna_list:
                 all_qnas.extend(qna_list)
-                logger.info(f"✅ Generated {len(qna_list)} Q&A pairs for section {section.get('section_id', 'N/A')}")
+                print(f"✅ Generated {len(qna_list)} Q&A pairs for section {section.get('section_id', 'N/A')}")
         
         # Save Q&A data
         if all_qnas:
             self.save_qna_data(law_name, all_qnas)
-            logger.info(f"✅ Generated total {len(all_qnas)} Q&A pairs for {law_name}")
+            print(f"✅ Generated total {len(all_qnas)} Q&A pairs for {law_name}")
         
         return all_qnas
     
     def process_section(self, section: Dict) -> List[Dict]:
         """Generate Q&A for a single section"""
-        logger.info(f"🤖 Generating Q&A for section {section.get('section_id', 'unknown')}")
+        print(f"🤖 Generating Q&A for section {section.get('section_id', 'unknown')}")
         
         # Get related sections using RAG
         related_sections = self.vector_db.query(
@@ -124,11 +121,11 @@ class QnAGeneratorAgent:
                         "output": item["answer"]
                     })
             
-            logger.info(f"✅ Generated {len(sft_qnas)} Q&A pairs")
+            print(f"✅ Generated {len(sft_qnas)} Q&A pairs")
             return sft_qnas
             
         except Exception as e:
-            logger.error(f"⚠️ Q&A generation failed: {e}")
+            print(f"⚠️ Q&A generation failed: {e}")
             return []
     
     def save_qna_data(self, law_name: str, qnas: List[Dict]) -> bool:
@@ -140,5 +137,5 @@ class QnAGeneratorAgent:
         """Load previously generated Q&A data"""
         output_path = get_processed_path("qna_generator", law_name, "jsonl")
         data = load_jsonl(output_path)
-        logger.info(f"📂 Loaded {len(data)} Q&A pairs from {output_path}")
+        print(f"📂 Loaded {len(data)} Q&A pairs from {output_path}")
         return data 

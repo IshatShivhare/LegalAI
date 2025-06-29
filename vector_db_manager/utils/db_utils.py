@@ -1,12 +1,9 @@
 """
 Utility functions for Vector Database operations
 """
-import logging
 import uuid
 from typing import List, Dict, Optional
 from pathlib import Path
-
-logger = logging.getLogger(__name__)
 
 def generate_document_id(act_name: str, section_id: str) -> str:
     """Generate a unique document ID for vector database"""
@@ -51,7 +48,7 @@ def filter_sections_by_quality(sections: List[Dict], min_length: int = 10) -> Li
         if text_content and len(text_content) >= min_length:
             filtered.append(section)
         else:
-            logger.debug(f"Skipping section {section.get('section_id', 'unknown')}: insufficient content")
+            pass  # Skip section silently
     
     return filtered
 

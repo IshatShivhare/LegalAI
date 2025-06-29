@@ -4,27 +4,15 @@ Main script for Legal Dataset Preparation Pipeline
 """
 import os
 import sys
-import logging
 import argparse
 from pathlib import Path
 
 # Add components to path
 sys.path.append(str(Path(__file__).parent))
 
-from dataset_preparation.config.settings import LOGGING_CONFIG, RAW_DATA_DIR
+from dataset_preparation.config.settings import RAW_DATA_DIR
 from dataset_preparation.pipeline.dataset_pipeline import DatasetPipeline
 from dataset_preparation.utils.file_utils import get_law_name_from_path
-
-def setup_logging():
-    """Setup logging configuration"""
-    logging.basicConfig(
-        level=getattr(logging, LOGGING_CONFIG["level"]),
-        format=LOGGING_CONFIG["format"],
-        handlers=[
-            logging.FileHandler(LOGGING_CONFIG["file"]),
-            logging.StreamHandler(sys.stdout)
-        ]
-    )
 
 def get_law_files(data_dir: str = None) -> list:
     """Get all PDF law files from the data directory"""
@@ -80,30 +68,26 @@ def main():
     
     args = parser.parse_args()
     
-    # Setup logging
-    setup_logging()
-    logger = logging.getLogger(__name__)
-    
     # List available laws
     if args.list_laws:
         law_files = get_law_files(args.data_dir)
         if law_files:
-            logger.info("Available law files:")
+            print("Available law files:")
             for law_file in law_files:
                 law_name = get_law_name_from_path(law_file)
-                logger.info(f"  - {law_name}: {law_file}")
+                print(f"  - {law_name}: {law_file}")
         else:
-            logger.warning("No PDF files found in data directory")
+            print("No PDF files found in data directory")
         return
     
     # Check status
     if args.status:
         pipeline = DatasetPipeline(vector_db_path=args.vector_db_path)
         status = pipeline.get_pipeline_status(args.status)
-        logger.info(f"Processing status for {args.status}:")
+        print(f"Processing status for {args.status}:")
         for step, completed in status.items():
             if step != "law_name":
-                logger.info(f"  {step}: {'✅' if completed else '❌'}")
+                print(f"  {step}: {'✅' if completed else '❌'}")
         return
     
     # Get law files
@@ -113,21 +97,21 @@ def main():
         law_files = get_law_files(args.data_dir)
     
     if not law_files:
-        logger.error("No law files specified or found. Use --laws to specify files or --list-laws to see available files.")
+        print("No law files specified or found. Use --laws to specify files or --list-laws to see available files.")
         return
     
-    logger.info(f"Processing {len(law_files)} law files:")
+    print(f"Processing {len(law_files)} law files:")
     for law_file in law_files:
         law_name = get_law_name_from_path(law_file)
-        logger.info(f"  - {law_name}: {law_file}")
+        print(f"  - {law_name}: {law_file}")
     
     # Initialize and run pipeline
     try:
         pipeline = DatasetPipeline(vector_db_path=args.vector_db_path)
         
-        logger.info(f"Starting pipeline from: {args.start_from}")
+        print(f"Starting pipeline from: {args.start_from}")
         if args.reset_db:
-            logger.info("Resetting vector database")
+            print("Resetting vector database")
         
         result = pipeline.run(
             laws=law_files,
@@ -136,14 +120,14 @@ def main():
         )
         
         if result:
-            logger.info("✅ Pipeline completed successfully!")
-            logger.info(f"Processed {result['pipeline_info']['total_laws_processed']} laws")
-            logger.info(f"Extracted {result['pipeline_info']['total_sections']} sections")
+            print("✅ Pipeline completed successfully!")
+            print(f"Processed {result['pipeline_info']['total_laws_processed']} laws")
+            print(f"Extracted {result['pipeline_info']['total_sections']} sections")
         else:
-            logger.error("❌ Pipeline failed or no results generated")
+            print("❌ Pipeline failed or no results generated")
             
     except Exception as e:
-        logger.error(f"❌ Pipeline error: {e}")
+        print(f"❌ Pipeline error: {e}")
         raise
 
 if __name__ == "__main__":

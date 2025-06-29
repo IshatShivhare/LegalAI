@@ -1,7 +1,6 @@
 """
 Vector Database management for legal sections
 """
-import logging
 from typing import List, Dict, Optional
 import chromadb
 from chromadb.config import Settings
@@ -13,8 +12,6 @@ from vector_db_manager.utils.db_utils import (
     prepare_metadata,
     filter_sections_by_quality
 )
-
-logger = logging.getLogger(__name__)
 
 class VectorDatabase:
     """Enhanced ChromaDB wrapper for legal sections storage and retrieval"""
@@ -30,19 +27,19 @@ class VectorDatabase:
         
         try:
             self.collection = self.client.get_collection(name=self.collection_name)
-            logger.info(f"📂 Loaded existing collection: {self.collection_name}")
+            print(f"📂 Loaded existing collection: {self.collection_name}")
         except:
             self.collection = self.client.create_collection(
                 name=self.collection_name,
                 metadata={"description": "Legal sections for RAG retrieval"}
             )
-            logger.info(f"🆕 Created new collection: {self.collection_name}")
+            print(f"🆕 Created new collection: {self.collection_name}")
 
     def reset_collection(self) -> bool:
         """Reset the collection by deleting and recreating it"""
         try:
             self.client.delete_collection(name=self.collection_name)
-            logger.info("🗑️ Deleted existing collection")
+            print("🗑️ Deleted existing collection")
         except:
             pass
         
@@ -51,23 +48,23 @@ class VectorDatabase:
                 name=self.collection_name,
                 metadata={"description": "Legal sections for RAG retrieval"}
             )
-            logger.info("🆕 Created new collection")
+            print("🆕 Created new collection")
             return True
         except Exception as e:
-            logger.error(f"Error creating collection: {e}")
+            print(f"Error creating collection: {e}")
             return False
 
     def add_sections(self, sections: List[Dict]) -> bool:
         """Add sections to the vector database"""
         if not sections:
-            logger.warning("⚠️ No sections provided to store")
+            print("⚠️ No sections provided to store")
             return False
         
         # Filter sections by quality
         valid_sections = filter_sections_by_quality(sections)
         
         if not valid_sections:
-            logger.warning("⚠️ No valid sections to store after filtering")
+            print("⚠️ No valid sections to store after filtering")
             return False
         
         documents = []
@@ -97,13 +94,12 @@ class VectorDatabase:
                     ids=batch_ids
                 )
                 total_stored += len(batch_docs)
-                logger.debug(f"Stored batch: {total_stored}/{len(documents)} documents")
             
-            logger.info(f"✅ Successfully stored {total_stored} sections in vector database")
+            print(f"✅ Successfully stored {total_stored} sections in vector database")
             return True
             
         except Exception as e:
-            logger.error(f"⚠️ Error storing in vector DB: {e}")
+            print(f"⚠️ Error storing in vector DB: {e}")
             return False
 
     def query(self, query: str, n_results: int = None, filter_dict: Dict = None) -> List[Dict]:
@@ -136,7 +132,7 @@ class VectorDatabase:
             return retrieved_sections
             
         except Exception as e:
-            logger.error(f"⚠️ Error retrieving from vector DB: {e}")
+            print(f"⚠️ Error retrieving from vector DB: {e}")
             return []
     
     def get_collection_stats(self) -> Dict:
@@ -145,7 +141,7 @@ class VectorDatabase:
             count = self.collection.count()
             return {"total_documents": count}
         except Exception as e:
-            logger.error(f"Error getting stats: {e}")
+            print(f"Error getting stats: {e}")
             return {"total_documents": 0}
     
     def delete_sections_by_act(self, act_name: str) -> bool:
@@ -154,8 +150,8 @@ class VectorDatabase:
             # Note: This is a simplified implementation
             # ChromaDB doesn't have a direct delete by metadata filter
             # You might need to implement this differently based on your needs
-            logger.warning("Delete by act not implemented - would need to query first then delete by IDs")
+            print("Delete by act not implemented - would need to query first then delete by IDs")
             return False
         except Exception as e:
-            logger.error(f"Error deleting sections for act {act_name}: {e}")
+            print(f"Error deleting sections for act {act_name}: {e}")
             return False 

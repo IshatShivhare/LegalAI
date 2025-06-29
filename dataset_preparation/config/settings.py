@@ -26,7 +26,6 @@ RAW_DATA_DIR = DATA_DIR / "raw"
 PROCESSED_DATA_DIR = DATA_DIR / "processed"
 DATASET_DIR = DATA_DIR / "dataset"
 VECTOR_DB_DIR = DATA_DIR / "vector_db"
-LOGS_DIR = PROJECT_ROOT / "logs"
 
 # === Processing Configuration ===
 EXTRACTOR_CONFIG = {
@@ -54,13 +53,6 @@ PARAPHRASER_CONFIG = {
     "similarity_threshold": 0.85
 }
 
-# === Logging Configuration ===
-LOGGING_CONFIG = {
-    "level": "INFO",
-    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
-    "file": LOGS_DIR / "dataset_preparation.log"
-}
-
 # === LLM Configuration ===
 LLM_CONFIG = {
     "openrouter": {
@@ -78,5 +70,5 @@ LLM_CONFIG = {
 
 # Ensure directories exist
 for directory in [DATA_DIR, RAW_DATA_DIR, PROCESSED_DATA_DIR, DATASET_DIR, 
-                 VECTOR_DB_DIR, LOGS_DIR]:
+                 VECTOR_DB_DIR]:
     directory.mkdir(parents=True, exist_ok=True) 

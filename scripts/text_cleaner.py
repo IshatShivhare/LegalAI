@@ -95,15 +95,15 @@ def clean_and_categorize_sections(json_data_string):
 # --- How to use this code ---
 # 1. Read your JSON file content into a string.
 #    Example:
-with open('./data/processed/extractor/indian_contract_act_1872-pages-deleted.json', 'r', encoding='utf-8') as f:
+with open('./data/processed/extractor/Consumer Protection Act, 2019.json', 'r', encoding='utf-8') as f:
     json_content = f.read()
 
 # 2. Call the function:
 cleaned_json, extra_sections_json = clean_and_categorize_sections(json_content)
 
 # 3. Save the results to new JSON files:
-with open('indian_contract_act_1872_cleaned.json', 'w', encoding='utf-8') as f:
+with open('Consumer Protection Act, 2019_cleaned.json', 'w', encoding='utf-8') as f:
     json.dump(cleaned_json, f, indent=2, ensure_ascii=False)
 #
-with open('indian_contract_act_1872_extra_sections.json', 'w', encoding='utf-8') as f:
+with open('Consumer Protection Act, 2019_extra_sections.json', 'w', encoding='utf-8') as f:
     json.dump(extra_sections_json, f, indent=2, ensure_ascii=False)

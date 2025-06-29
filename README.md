@@ -229,14 +229,8 @@ training:
 python main.py --status "Indian Contract Act, 1872"
 ```
 
-### View Component Logs
-```bash
-# Dataset preparation logs
-tail -f logs/dataset_preparation.log
-
-# Vector database logs
-tail -f logs/vector_db.log
-```
+### View Console Output
+The pipeline provides detailed console output for monitoring progress and debugging issues.
 
 ### Manual Text Cleaning
 Use the helper script for manual cleaning:
@@ -260,15 +254,6 @@ python scripts/text_cleaner.py
 2. **Memory Issues**: Reduce chunk sizes in extractor config
 3. **File Not Found**: Ensure PDFs are in `data/raw/` directory
 4. **Vector DB Errors**: Use `--reset-db` to clear corrupted database
-
-### Debug Mode
-Enable debug logging in component configs:
-```python
-LOGGING_CONFIG = {
-    "level": "DEBUG",
-    # ...
-}
-```
 
 ## 🤝 Contributing
 

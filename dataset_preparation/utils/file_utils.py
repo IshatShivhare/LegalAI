@@ -4,11 +4,8 @@ Utility functions for file operations and data processing in Dataset Preparation
 import os
 import json
 import re
-import logging
 from pathlib import Path
 from typing import List, Dict, Optional
-
-logger = logging.getLogger(__name__)
 
 def save_jsonl(data: List[Dict], path: str) -> bool:
     """Save data in JSONL format"""
@@ -18,10 +15,8 @@ def save_jsonl(data: List[Dict], path: str) -> bool:
             for item in data:
                 json.dump(item, f, ensure_ascii=False)
                 f.write('\n')
-        logger.debug(f"Saved {len(data)} items to {path}")
         return True
     except Exception as e:
-        logger.error(f"Error saving JSONL to {path}: {e}")
         return False
 
 def load_jsonl(path: str) -> List[Dict]:
@@ -33,9 +28,8 @@ def load_jsonl(path: str) -> List[Dict]:
                 for line in f:
                     if line.strip():
                         data.append(json.loads(line.strip()))
-            logger.debug(f"Loaded {len(data)} items from {path}")
     except Exception as e:
-        logger.error(f"Error loading JSONL from {path}: {e}")
+        pass
     return data
 
 def save_json(data: Dict, path: str) -> bool:
@@ -44,10 +38,8 @@ def save_json(data: Dict, path: str) -> bool:
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
-        logger.debug(f"Saved JSON to {path}")
         return True
     except Exception as e:
-        logger.error(f"Error saving JSON to {path}: {e}")
         return False
 
 def load_json(path: str) -> Dict:
@@ -56,10 +48,9 @@ def load_json(path: str) -> Dict:
         if os.path.exists(path):
             with open(path, 'r', encoding='utf-8') as f:
                 data = json.load(f)
-            logger.debug(f"Loaded JSON from {path}")
             return data
     except Exception as e:
-        logger.error(f"Error loading JSON from {path}: {e}")
+        pass
     return {}
 
 def get_law_name_from_path(law_path: str) -> str:

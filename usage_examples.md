@@ -117,10 +117,7 @@ python main.py --laws "data/raw/Indian Contract Act, 1872.pdf" --start-from para
 
 ## 6. Troubleshooting
 
-### If an agent fails, check the logs:
-```bash
-tail -f logs/dataset_preparation.log
-```
+### If an agent fails, check the console output for error messages.
 
 ### If you need to restart from a specific point:
 ```bash

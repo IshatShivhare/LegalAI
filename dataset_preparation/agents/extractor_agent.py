@@ -5,7 +5,6 @@ import os
 import json
 import re
 import time
-import logging
 from typing import List, Dict, Optional
 import fitz  # PyMuPDF
 from google import genai
@@ -13,8 +12,6 @@ from google.genai import types
 
 from dataset_preparation.config.settings import EXTRACTOR_CONFIG, LLM_CONFIG
 from dataset_preparation.utils.file_utils import save_json, load_json, get_processed_path, extract_section_number
-
-logger = logging.getLogger(__name__)
 
 class ExtractorAgent:
     """Legal document processor with overlapping chunks to capture cut-off sections"""
@@ -29,31 +26,31 @@ class ExtractorAgent:
     
     def process(self, law_path: str, law_name: str) -> List[Dict]:
         """Process a law PDF and return all sections"""
-        logger.info(f"📖 Processing {law_name}...")
+        print(f"📖 Processing {law_name}...")
         
         # Check if already processed
         output_path = get_processed_path("extractor", law_name)
         if os.path.exists(output_path):
-            logger.info(f"📂 Loading existing extracted data for {law_name}")
+            print(f"📂 Loading existing extracted data for {law_name}")
             return self.load_extracted_data(law_name)
         
         try:
             # Extract text from PDF
             full_text = self._extract_text_from_pdf(law_path)
             if not full_text:
-                logger.warning(f"⚠️ No text extracted from {law_path}")
+                print(f"⚠️ No text extracted from {law_path}")
                 return []
             
-            logger.info(f"📄 Extracted {len(full_text)} characters from PDF")
+            print(f"📄 Extracted {len(full_text)} characters from PDF")
             
             # Create overlapping chunks
             chunks = self._create_overlapping_chunks(full_text)
-            logger.info(f"📦 Created {len(chunks)} overlapping chunks")
+            print(f"📦 Created {len(chunks)} overlapping chunks")
             
             # Process each chunk
             all_sections = []
             for i, chunk in enumerate(chunks):
-                logger.info(f"🔄 Processing chunk {i+1}/{len(chunks)}")
+                print(f"🔄 Processing chunk {i+1}/{len(chunks)}")
                 
                 sections = self._process_chunk(chunk, law_name, i+1)
                 if sections:
@@ -69,11 +66,11 @@ class ExtractorAgent:
             # Save extracted data
             self.save_extracted_data(law_name, merged_sections)
             
-            logger.info(f"✅ Extracted {len(merged_sections)} sections from {law_name}")
+            print(f"✅ Extracted {len(merged_sections)} sections from {law_name}")
             return merged_sections
             
         except Exception as e:
-            logger.error(f"❌ Error processing {law_name}: {e}")
+            print(f"❌ Error processing {law_name}: {e}")
             return []
     
     def save_extracted_data(self, law_name: str, sections: List[Dict]) -> bool:
@@ -94,10 +91,10 @@ class ExtractorAgent:
         data = load_json(output_path)
         
         if data and "sections" in data:
-            logger.info(f"📂 Loaded {len(data['sections'])} sections from {output_path}")
+            print(f"📂 Loaded {len(data['sections'])} sections from {output_path}")
             return data["sections"]
         else:
-            logger.warning(f"⚠️ No valid extracted data found at {output_path}")
+            print(f"⚠️ No valid extracted data found at {output_path}")
             return []
     
     def _extract_text_from_pdf(self, law_path: str) -> str:
@@ -111,7 +108,7 @@ class ExtractorAgent:
                         full_text += page_text + "\n"
                 return full_text.strip()
         except Exception as e:
-            logger.error(f"Error reading PDF {law_path}: {e}")
+            print(f"Error reading PDF {law_path}: {e}")
             return ""
     
     def _create_overlapping_chunks(self, text: str) -> List[str]:
@@ -182,7 +179,7 @@ class ExtractorAgent:
             return sections
             
         except Exception as e:
-            logger.error(f"❌ LLM processing failed for chunk {chunk_num}: {e}")
+            print(f"❌ LLM processing failed for chunk {chunk_num}: {e}")
             return []
     
     def _get_extraction_prompt(self, law_name: str, chunk_text: str, chunk_num: int) -> str:
@@ -264,12 +261,12 @@ Document chunk:
             
             # Validate structure
             if not isinstance(data, dict) or 'sections' not in data:
-                logger.warning("Invalid response structure")
+                print("Invalid response structure")
                 return []
             
             sections = data['sections']
             if not isinstance(sections, list):
-                logger.warning("Sections is not a list")
+                print("Sections is not a list")
                 return []
             
             # Validate each section
@@ -282,15 +279,15 @@ Document chunk:
                     section.setdefault('is_partial_end', False)
                     valid_sections.append(section)
                 else:
-                    logger.debug(f"Skipping invalid section: {section}")
+                    pass  # Skip invalid section silently
             
             return valid_sections
             
         except json.JSONDecodeError as e:
-            logger.error(f"JSON parsing failed: {e}")
+            print(f"JSON parsing failed: {e}")
             return []
         except Exception as e:
-            logger.error(f"Response parsing error: {e}")
+            print(f"Response parsing error: {e}")
             return []
     
     def _is_valid_section(self, section: Dict) -> bool:
@@ -337,7 +334,7 @@ Document chunk:
         # Sort by section number for better organization
         merged_sections.sort(key=lambda x: extract_section_number(x['section_id']))
         
-        logger.info(f"🔗 Merged {len(sections)} raw sections into {len(merged_sections)} unique sections")
+        print(f"🔗 Merged {len(sections)} raw sections into {len(merged_sections)} unique sections")
         return merged_sections
     
     def _merge_duplicate_sections(self, section_list: List[Dict]) -> Dict:
@@ -351,10 +348,8 @@ Document chunk:
         if complete_sections:
             # Use the first complete section
             best_section = complete_sections[0]
-            logger.debug(f"Using complete version of section {best_section['section_id']}")
         else:
             # Try to merge partial sections
-            logger.debug(f"Merging partial sections for {section_list[0]['section_id']}")
             best_section = self._merge_partial_sections(section_list)
         
         # Clean up the merged section
@@ -392,5 +387,4 @@ Document chunk:
         merged['is_partial_end'] = False
         merged['metadata'] = f"Merged from {len(section_list)} partial sections"
         
-        logger.debug(f"Merged {len(section_list)} partial sections for {merged['section_id']}")
         return merged 

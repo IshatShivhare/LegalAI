@@ -3,15 +3,12 @@ Paraphrase Agent for generating question variations
 """
 import os
 import json
-import logging
 from typing import List, Dict, Optional
 from openai import OpenAI
 from sentence_transformers import util
 
 from dataset_preparation.config.settings import PARAPHRASER_CONFIG, LLM_CONFIG, EMBEDDING_MODEL
 from dataset_preparation.utils.file_utils import save_jsonl, load_jsonl, get_processed_path, load_json
-
-logger = logging.getLogger(__name__)
 
 class ParaphraseAgent:
     """Generate paraphrases with better filtering"""
@@ -25,23 +22,23 @@ class ParaphraseAgent:
     
     def process(self, law_name: str) -> List[Dict]:
         """Process all verified Q&A pairs for a law and generate paraphrases"""
-        logger.info(f"🔄 Paraphrasing Q&A for {law_name}")
+        print(f"🔄 Paraphrasing Q&A for {law_name}")
         
         # Check if already processed
         output_path = get_processed_path("paraphraser", law_name, "jsonl")
         if os.path.exists(output_path):
-            logger.info(f"📂 Loading existing paraphrased data for {law_name}")
+            print(f"📂 Loading existing paraphrased data for {law_name}")
             return self.load_paraphrased_data(law_name)
         
         # Load verified Q&A data from verifier
         verifier_path = get_processed_path("verifier", law_name, "jsonl")
         if not os.path.exists(verifier_path):
-            logger.error(f"❌ No verified data found for {law_name}. Run verifier first.")
+            print(f"❌ No verified data found for {law_name}. Run verifier first.")
             return []
         
         validated_qnas = load_jsonl(verifier_path)
         if not validated_qnas:
-            logger.warning(f"⚠️ No verified Q&A pairs found for {law_name}")
+            print(f"⚠️ No verified Q&A pairs found for {law_name}")
             return []
         
         # Load sections for context
@@ -49,11 +46,11 @@ class ParaphraseAgent:
         extractor_data = load_json(extractor_path)
         sections = extractor_data.get("sections", [])
         
-        logger.info(f"🔄 Paraphrasing {len(validated_qnas)} Q&A pairs")
+        print(f"🔄 Paraphrasing {len(validated_qnas)} Q&A pairs")
         all_pairs = []
 
         for i, qna in enumerate(validated_qnas, 1):
-            logger.info(f"🔄 Paraphrasing Q&A {i}/{len(validated_qnas)}")
+            print(f"🔄 Paraphrasing Q&A {i}/{len(validated_qnas)}")
             
             original_question = qna["input"].split("Question:")[-1].strip()
             answer = qna["output"]
@@ -84,7 +81,7 @@ class ParaphraseAgent:
         # Save paraphrased data
         if filtered_pairs:
             self.save_paraphrased_data(law_name, filtered_pairs)
-            logger.info(f"✅ Generated {len(filtered_pairs)} unique Q&A pairs for {law_name}")
+            print(f"✅ Generated {len(filtered_pairs)} unique Q&A pairs for {law_name}")
         
         return filtered_pairs
     
@@ -112,7 +109,7 @@ class ParaphraseAgent:
             return paraphrases if isinstance(paraphrases, list) else []
 
         except Exception as e:
-            logger.warning(f"⚠️ Paraphrasing failed: {e}")
+            print(f"⚠️ Paraphrasing failed: {e}")
             return []
     
     def _filter_similar_questions(self, qna_list: List[Dict], threshold: float = 0.9) -> List[Dict]:
@@ -149,5 +146,5 @@ class ParaphraseAgent:
         """Load previously paraphrased Q&A data"""
         output_path = get_processed_path("paraphraser", law_name, "jsonl")
         data = load_jsonl(output_path)
-        logger.info(f"📂 Loaded {len(data)} paraphrased Q&A pairs from {output_path}")
+        print(f"📂 Loaded {len(data)} paraphrased Q&A pairs from {output_path}")
         return data 
