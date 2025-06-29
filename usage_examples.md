@@ -1,5 +1,125 @@
 # Legal Dataset Preparation Pipeline - Usage Examples
 
+## Basic Pipeline Usage
+
+### 1. Process all law files from the default data directory
+```bash
+python main.py
+```
+
+### 2. Process specific law files
+```bash
+python main.py --laws "data/raw/Indian Contract Act, 1872.pdf" "data/raw/Consumer Protection Act, 2019.pdf"
+```
+
+### 3. Start pipeline from a specific agent
+```bash
+python main.py --start-from qna_generator
+```
+
+### 4. Reset vector database before processing
+```bash
+python main.py --reset-db
+```
+
+## Vector Database Management
+
+### 1. List available extractor files
+```bash
+python main.py --list-extractor-files
+```
+
+### 2. Update vector database from all extractor files
+```bash
+python main.py --update-vector-db
+```
+
+### 3. Reset and update vector database
+```bash
+python main.py --update-vector-db --reset-vector-db
+```
+
+### 4. Update vector database with specific laws only
+```bash
+python main.py --update-vector-db --specific-laws "Indian Contract Act, 1872" "Consumer Protection Act, 2019"
+```
+
+### 5. Reset and update with specific laws
+```bash
+python main.py --update-vector-db --reset-vector-db --specific-laws "Indian Contract Act, 1872"
+```
+
+### 6. Selectively update specific laws (delete existing sections first)
+```bash
+python main.py --update-vector-db --selective-update --specific-laws "Indian Contract Act, 1872" "Consumer Protection Act, 2019"
+```
+
+### 7. Reset and selectively update specific laws
+```bash
+python main.py --update-vector-db --reset-vector-db --selective-update --specific-laws "Indian Contract Act, 1872"
+```
+
+## Information and Status
+
+### 1. List available law files
+```bash
+python main.py --list-laws
+```
+
+### 2. Check processing status for a specific law
+```bash
+python main.py --status "Indian Contract Act, 1872"
+```
+
+## Advanced Usage
+
+### 1. Use custom data directory
+```bash
+python main.py --data-dir "custom/data/path"
+```
+
+### 2. Use custom vector database path
+```bash
+python main.py --vector-db-path "custom/vector/db/path"
+```
+
+### 3. Combine multiple options
+```bash
+python main.py --laws "data/raw/Indian Contract Act, 1872.pdf" --start-from extractor --reset-db
+```
+
+## Workflow Examples
+
+### Complete workflow with manual vector database control:
+1. **Extract sections from laws:**
+   ```bash
+   python main.py --start-from extractor
+   ```
+
+2. **Update vector database (optional - can be done anytime):**
+   ```bash
+   python main.py --update-vector-db
+   ```
+
+3. **Continue with Q&A generation:**
+   ```bash
+   python main.py --start-from qna_generator
+   ```
+
+4. **Update vector database again if needed:**
+   ```bash
+   python main.py --update-vector-db --reset-vector-db
+   ```
+
+### Incremental updates:
+```bash
+# Add new law to vector database
+python main.py --update-vector-db --specific-laws "New Law Name"
+
+# Update specific laws after changes
+python main.py --update-vector-db --specific-laws "Law 1" "Law 2"
+```
+
 ## 1. Checking Status of Laws
 
 ### Check status of a specific law:

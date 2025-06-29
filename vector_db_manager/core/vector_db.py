@@ -147,11 +147,21 @@ class VectorDatabase:
     def delete_sections_by_act(self, act_name: str) -> bool:
         """Delete all sections for a specific act"""
         try:
-            # Note: This is a simplified implementation
-            # ChromaDB doesn't have a direct delete by metadata filter
-            # You might need to implement this differently based on your needs
-            print("Delete by act not implemented - would need to query first then delete by IDs")
-            return False
+            # Get all documents and filter by act
+            results = self.collection.get(
+                include=['metadatas'],
+                where={"act": act_name}
+            )
+            
+            if results['ids']:
+                # Delete by IDs
+                self.collection.delete(ids=results['ids'])
+                print(f"✅ Deleted {len(results['ids'])} sections for act: {act_name}")
+                return True
+            else:
+                print(f"ℹ️ No sections found for act: {act_name}")
+                return True
+                
         except Exception as e:
             print(f"Error deleting sections for act {act_name}: {e}")
             return False 

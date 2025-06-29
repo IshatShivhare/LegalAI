@@ -65,6 +65,31 @@ def main():
         "--status", 
         help="Check processing status for a specific law"
     )
+    parser.add_argument(
+        "--update-vector-db", 
+        action="store_true",
+        help="Update vector database from extractor files"
+    )
+    parser.add_argument(
+        "--reset-vector-db", 
+        action="store_true",
+        help="Reset vector database before updating (use with --update-vector-db)"
+    )
+    parser.add_argument(
+        "--specific-laws", 
+        nargs="+",
+        help="Specific laws to update in vector database (use with --update-vector-db)"
+    )
+    parser.add_argument(
+        "--selective-update", 
+        action="store_true",
+        help="Selectively update specific laws by deleting existing sections first (use with --specific-laws)"
+    )
+    parser.add_argument(
+        "--list-extractor-files", 
+        action="store_true",
+        help="List available extractor files for vector database updates"
+    )
     
     args = parser.parse_args()
     
@@ -80,6 +105,18 @@ def main():
             print("No PDF files found in data directory")
         return
     
+    # List available extractor files
+    if args.list_extractor_files:
+        pipeline = DatasetPipeline(vector_db_path=args.vector_db_path)
+        extractor_files = pipeline.list_extractor_files()
+        if extractor_files:
+            print("Available extractor files for vector database updates:")
+            for law_name in extractor_files:
+                print(f"  - {law_name}")
+        else:
+            print("No extractor files found")
+        return
+    
     # Check status
     if args.status:
         pipeline = DatasetPipeline(vector_db_path=args.vector_db_path)
@@ -88,6 +125,29 @@ def main():
         for step, completed in status.items():
             if step != "law_name":
                 print(f"  {step}: {'✅' if completed else '❌'}")
+        return
+    
+    # Update vector database
+    if args.update_vector_db:
+        pipeline = DatasetPipeline(vector_db_path=args.vector_db_path)
+        
+        if args.selective_update and args.specific_laws:
+            # Selective update - delete existing sections first
+            result = pipeline.update_specific_laws_in_vector_db(
+                law_names=args.specific_laws,
+                reset_db=args.reset_vector_db
+            )
+        else:
+            # Regular update
+            result = pipeline.update_vector_database(
+                reset_db=args.reset_vector_db,
+                specific_laws=args.specific_laws
+            )
+        
+        if "error" in result:
+            print(f"❌ Vector database update failed: {result['error']}")
+        else:
+            print("✅ Vector database update completed successfully!")
         return
     
     # Get law files
