@@ -162,21 +162,36 @@ class ExtractorAgent:
         prompt = self._get_extraction_prompt(law_name, chunk_text, chunk_num)
         
         try:
+            print(f"🤖 Sending chunk {chunk_num} to Gemini...")
+            
             response = self.client.models.generate_content(
-                model="gemini-2.0-flash",
+                model="gemini-2.5-flash",
                 contents=prompt,
                 config=types.GenerateContentConfig(temperature=0.1)
             )
             
-            response_text = response.text.strip()
-            sections = self._parse_response(response_text)
-            
-            # Add chunk metadata to each section
-            for section in sections:
-                section['chunk_number'] = chunk_num
-                section['chunk_position'] = self._determine_section_position(section, chunk_text)
-            
-            return sections
+            # Check if response was successful
+            if response and hasattr(response, 'text') and response.text:
+                response_text = response.text.strip()
+                print(f"✅ Gemini response successful for chunk {chunk_num} - Length: {len(response_text)} chars")
+                
+                # Parse the response
+                sections = self._parse_response(response_text)
+                
+                if sections:
+                    print(f"📋 Successfully parsed {len(sections)} sections from chunk {chunk_num}")
+                else:
+                    print(f"⚠️ No valid sections parsed from chunk {chunk_num} response")
+                
+                # Add chunk metadata to each section
+                for section in sections:
+                    section['chunk_number'] = chunk_num
+                    section['chunk_position'] = self._determine_section_position(section, chunk_text)
+                
+                return sections
+            else:
+                print(f"❌ Gemini returned empty or invalid response for chunk {chunk_num}")
+                return []
             
         except Exception as e:
             print(f"❌ LLM processing failed for chunk {chunk_num}: {e}")
@@ -251,27 +266,33 @@ Document chunk:
             # Extract JSON from code blocks if present
             if "```json" in json_text:
                 json_text = json_text.split("```json")[1].split("```")[0]
+                print("🔧 Extracted JSON from code block")
             elif "```" in json_text:
                 json_text = json_text.split("```")[1].split("```")[0]
+                print("🔧 Extracted content from code block")
             
             json_text = json_text.strip()
             
             # Parse JSON
             data = json.loads(json_text)
+            print("✅ JSON parsing successful")
             
             # Validate structure
             if not isinstance(data, dict) or 'sections' not in data:
-                print("Invalid response structure")
+                print("❌ Invalid response structure - missing 'sections' key or not a dict")
                 return []
             
             sections = data['sections']
             if not isinstance(sections, list):
-                print("Sections is not a list")
+                print("❌ Sections is not a list")
                 return []
+            
+            print(f"📊 Found {len(sections)} raw sections in response")
             
             # Validate each section
             valid_sections = []
-            for section in sections:
+            invalid_count = 0
+            for i, section in enumerate(sections):
                 if self._is_valid_section(section):
                     # Set default values for new fields
                     section.setdefault('is_complete', True)
@@ -279,15 +300,21 @@ Document chunk:
                     section.setdefault('is_partial_end', False)
                     valid_sections.append(section)
                 else:
-                    pass  # Skip invalid section silently
+                    invalid_count += 1
+                    print(f"⚠️ Invalid section {i+1}: missing required fields or empty content")
             
+            if invalid_count > 0:
+                print(f"⚠️ Skipped {invalid_count} invalid sections")
+            
+            print(f"✅ Successfully validated {len(valid_sections)} sections")
             return valid_sections
             
         except json.JSONDecodeError as e:
-            print(f"JSON parsing failed: {e}")
+            print(f"❌ JSON parsing failed: {e}")
+            print(f"📄 Response preview: {response_text[:200]}...")
             return []
         except Exception as e:
-            print(f"Response parsing error: {e}")
+            print(f"❌ Response parsing error: {e}")
             return []
     
     def _is_valid_section(self, section: Dict) -> bool:
