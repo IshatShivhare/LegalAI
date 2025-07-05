@@ -14,7 +14,7 @@ from dataset_preparation.config.settings import EXTRACTOR_CONFIG, LLM_CONFIG
 from dataset_preparation.utils.file_utils import save_json, load_json, get_processed_path, extract_section_number
 
 class ExtractorAgent:
-    """Legal document processor with overlapping chunks to capture cut-off sections"""
+    """Legal document processor with overlapping chunks to capture cut-off sections and schedules"""
     
     def __init__(self):
         self.max_chunk_size = EXTRACTOR_CONFIG["max_chunk_size"]
@@ -25,7 +25,7 @@ class ExtractorAgent:
         self.client = genai.Client(api_key=LLM_CONFIG["gemini"]["api_key"])
     
     def process(self, law_path: str, law_name: str) -> List[Dict]:
-        """Process a law PDF and return all sections"""
+        """Process a law PDF and return all sections and schedules"""
         print(f"📖 Processing {law_name}...")
         
         # Check if already processed
@@ -66,7 +66,7 @@ class ExtractorAgent:
             # Save extracted data
             self.save_extracted_data(law_name, merged_sections)
             
-            print(f"✅ Extracted {len(merged_sections)} sections from {law_name}")
+            print(f"✅ Extracted {len(merged_sections)} sections and schedules from {law_name}")
             return merged_sections
             
         except Exception as e:
@@ -112,7 +112,7 @@ class ExtractorAgent:
             return ""
     
     def _create_overlapping_chunks(self, text: str) -> List[str]:
-        """Create overlapping chunks to ensure no sections are lost"""
+        """Create overlapping chunks to ensure no sections or schedules are lost"""
         chunks = []
         start = 0
         
@@ -123,18 +123,27 @@ class ExtractorAgent:
             # Get chunk
             chunk = text[start:end]
             
-            # If not the last chunk, try to break at section boundary or sentence
+            # If not the last chunk, try to break at section/schedule boundary or sentence
             if end < len(text):
-                # Look for the last section start pattern in the chunk
+                # Look for the last section/schedule start pattern in the chunk
                 section_pattern = r'\n\s*\d+[A-Z]?\.\s+'
-                matches = list(re.finditer(section_pattern, chunk))
+                schedule_pattern = r'\n\s*(Schedule|SCHEDULE)\s*[IVX\dA-Z]+[:\.\s]+'
                 
-                if matches:
-                    # Break after the last complete section in this chunk
-                    last_section_start = matches[-1].start()
-                    if last_section_start > self.max_chunk_size * 0.6:  # Only if section is in latter part
-                        chunk = chunk[:last_section_start]
-                        end = start + last_section_start
+                # Find all matches for both patterns
+                section_matches = list(re.finditer(section_pattern, chunk))
+                schedule_matches = list(re.finditer(schedule_pattern, chunk))
+                
+                # Combine and sort matches by position
+                all_matches = [(m.start(), 'section') for m in section_matches] + \
+                             [(m.start(), 'schedule') for m in schedule_matches]
+                all_matches.sort()
+                
+                if all_matches:
+                    # Break after the last complete section/schedule in this chunk
+                    last_match_start = all_matches[-1][0]
+                    if last_match_start > self.max_chunk_size * 0.6:  # Only if section is in latter part
+                        chunk = chunk[:last_match_start]
+                        end = start + last_match_start
                 else:
                     # Fall back to breaking at last newline
                     last_newline = chunk.rfind('\n')
@@ -199,27 +208,28 @@ class ExtractorAgent:
     
     def _get_extraction_prompt(self, law_name: str, chunk_text: str, chunk_num: int) -> str:
         """Generate extraction prompt for LLM"""
-        return f"""Extract ALL legal sections from this document chunk, including partial sections.
+        return f"""You are an expert legal document extractor. Extract ALL legal sections AND schedules from this document chunk, including partial sections and schedules.
 
 Act Name: {law_name}
 Chunk Number: {chunk_num}
 
 INSTRUCTIONS:
 1. Find sections starting with numbers + dot (e.g., "1.", "2.", "15A.")
-2. Extract BOTH complete AND partial sections
-3. For partial sections, extract what you can see
-4. Mark each section as complete or partial
-5. Preserve exact text content
+2. Find schedules having "Schedule" or "SCHEDULE" in the heading (e.g.,"THE SCHDULE", "THE FIRST SCHEDULE", "THE SECOND SCHEDULE")
+3. Extract BOTH complete AND partial sections/schedules
+4. For partial sections/schedules, extract what you can see
+5. Mark each section/schedule as complete or partial
+6. Preserve exact text content
 
 Return valid JSON:
 {{
   "sections": [
     {{
       "act": "{law_name}",
-      "section_id": "section number",
-      "title": "section title/heading(usually the fist part of each section)", 
-      "text": "section text (complete or partial; do not include the section number again here)",
-      "metadata": "any additional information like illustrations, explanations or state-amendments",
+      "section_id": "section number OR schedule identifier (e.g., 'Schedule I', 'Schedule A')",
+      "title": "section title/heading OR schedule title", 
+      "text": "section/schedule text (complete or partial; do not include the section number or schedule identifier again here)",
+      "metadata": "any additional information like illustrations, explanations, state-amendments, OR 'schedule' for schedule entries",
       "is_complete": true/false,
       "is_partial_start": true/false,
       "is_partial_end": true/false
@@ -228,12 +238,15 @@ Return valid JSON:
 }}
 
 RULES:
-- Mark "is_complete": false for any section that appears cut off
-- Mark "is_partial_start": true if section starts mid-way through
-- Mark "is_partial_end": true if section ends abruptly  
+- For regular sections: Use section numbers like "1", "2A", "15" in section_id
+- For schedules: Use full schedule names like "Schedule I", "Schedule A", "First Schedule" in section_id
+- For schedules: Add "schedule" in the metadata field to identify them
+- Mark "is_complete": false for any section/schedule that appears cut off
+- Mark "is_partial_start": true if section/schedule starts mid-way through
+- Mark "is_partial_end": true if section/schedule ends abruptly  
 - Use empty string "" for missing fields
 - Extract exact text, don't summarize
-- Add metadata if there are any illustrations, state-amendments or explanations
+- Add metadata if there are any illustrations, state-amendments, explanations, or if it's a schedule
 - Do not add any special characters in the text
 
 Document chunk:
@@ -292,12 +305,19 @@ Document chunk:
             # Validate each section
             valid_sections = []
             invalid_count = 0
+            schedule_count = 0
+            
             for i, section in enumerate(sections):
                 if self._is_valid_section(section):
                     # Set default values for new fields
                     section.setdefault('is_complete', True)
                     section.setdefault('is_partial_start', False)
                     section.setdefault('is_partial_end', False)
+                    
+                    # Count schedules
+                    if 'schedule' in section.get('metadata', '').lower():
+                        schedule_count += 1
+                    
                     valid_sections.append(section)
                 else:
                     invalid_count += 1
@@ -306,7 +326,10 @@ Document chunk:
             if invalid_count > 0:
                 print(f"⚠️ Skipped {invalid_count} invalid sections")
             
-            print(f"✅ Successfully validated {len(valid_sections)} sections")
+            if schedule_count > 0:
+                print(f"📋 Found {schedule_count} schedule entries")
+            
+            print(f"✅ Successfully validated {len(valid_sections)} sections/schedules")
             return valid_sections
             
         except json.JSONDecodeError as e:
@@ -358,11 +381,23 @@ Document chunk:
                 if merged_section:
                     merged_sections.append(merged_section)
         
-        # Sort by section number for better organization
-        merged_sections.sort(key=lambda x: extract_section_number(x['section_id']))
+        # Sort sections and schedules separately, then combine
+        regular_sections = [s for s in merged_sections if 'schedule' not in s.get('metadata', '').lower()]
+        schedule_sections = [s for s in merged_sections if 'schedule' in s.get('metadata', '').lower()]
         
-        print(f"🔗 Merged {len(sections)} raw sections into {len(merged_sections)} unique sections")
-        return merged_sections
+        # Sort regular sections by section number
+        regular_sections.sort(key=lambda x: extract_section_number(x['section_id']))
+        
+        # Sort schedules by their identifier
+        schedule_sections.sort(key=lambda x: x['section_id'])
+        
+        # Combine: regular sections first, then schedules
+        final_sections = regular_sections + schedule_sections
+        
+        print(f"🔗 Merged {len(sections)} raw sections into {len(final_sections)} unique sections/schedules")
+        print(f"📋 Regular sections: {len(regular_sections)}, Schedules: {len(schedule_sections)}")
+        
+        return final_sections
     
     def _merge_duplicate_sections(self, section_list: List[Dict]) -> Dict:
         """Merge multiple versions of the same section"""
@@ -412,6 +447,12 @@ Document chunk:
         merged['is_complete'] = True
         merged['is_partial_start'] = False
         merged['is_partial_end'] = False
-        merged['metadata'] = f"Merged from {len(section_list)} partial sections"
         
-        return merged 
+        # Preserve schedule metadata if present
+        original_metadata = merged.get('metadata', '')
+        if 'schedule' in original_metadata.lower():
+            merged['metadata'] = f"{original_metadata} (Merged from {len(section_list)} partial sections)"
+        else:
+            merged['metadata'] = f"Merged from {len(section_list)} partial sections"
+        
+        return merged
