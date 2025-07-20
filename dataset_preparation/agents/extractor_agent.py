@@ -208,7 +208,7 @@ class ExtractorAgent:
     
     def _get_extraction_prompt(self, law_name: str, chunk_text: str, chunk_num: int) -> str:
         """Generate extraction prompt for LLM"""
-        return f"""You are an expert legal document extractor. Extract ALL legal sections AND schedules from this document chunk, including partial sections and schedules.
+        return f"""You are an expert legal document extractor. Extract ALL legal sections from this document chunk, including partial sections and schedules.
 
 Act Name: {law_name}
 Chunk Number: {chunk_num}
@@ -220,15 +220,16 @@ INSTRUCTIONS:
 4. For partial sections/schedules, extract what you can see
 5. Mark each section/schedule as complete or partial
 6. Preserve exact text content
+7. If there are any state amendments, do not add the whole amendment. Just mention the state names where the amendments are.
 
 Return valid JSON:
 {{
   "sections": [
     {{
       "act": "{law_name}",
-      "section_id": "section number OR schedule identifier (e.g., 'Schedule I', 'Schedule A')",
-      "title": "section title/heading OR schedule title", 
-      "text": "section/schedule text (complete or partial; do not include the section number or schedule identifier again here)",
+      "section_id": "section number",
+      "title": "section title/heading", 
+      "text": "section text (complete or partial; do not include the section number). Add names of state where there are amendments.",
       "metadata": "any additional information like illustrations, explanations, state-amendments, OR 'schedule' for schedule entries",
       "is_complete": true/false,
       "is_partial_start": true/false,
@@ -239,16 +240,16 @@ Return valid JSON:
 
 RULES:
 - For regular sections: Use section numbers like "1", "2A", "15" in section_id
-- For schedules: Use full schedule names like "Schedule I", "Schedule A", "First Schedule" in section_id
+- For schedules: Use full schedule names like "Schedule I", "First Schedule" in section_id
 - For schedules: Add "schedule" in the metadata field to identify them
 - Mark "is_complete": false for any section/schedule that appears cut off
 - Mark "is_partial_start": true if section/schedule starts mid-way through
 - Mark "is_partial_end": true if section/schedule ends abruptly  
 - Use empty string "" for missing fields
 - Extract exact text, don't summarize
-- Add metadata if there are any illustrations, state-amendments, explanations, or if it's a schedule
-- Do not add any special characters in the text
-
+- Add metadata if there are any illustrations, state-amendments, explanations, exceptions.
+- Do not add any special characters in the text and return a proper JSON format.
+- Do not add the footnotes
 Document chunk:
 {chunk_text}"""
     
