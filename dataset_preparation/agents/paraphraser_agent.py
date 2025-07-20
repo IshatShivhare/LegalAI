@@ -4,8 +4,9 @@ Paraphrase Agent for generating question variations
 import os
 import json
 from typing import List, Dict, Optional
-from openai import OpenAI
 from sentence_transformers import util
+from google import genai
+from google.genai import types
 
 from dataset_preparation.config.settings import PARAPHRASER_CONFIG, LLM_CONFIG, EMBEDDING_MODEL
 from dataset_preparation.utils.file_utils import save_jsonl, load_jsonl, get_processed_path, load_json
@@ -14,10 +15,7 @@ class ParaphraseAgent:
     """Generate paraphrases with better filtering"""
     
     def __init__(self):
-        self.client = OpenAI(
-            base_url=LLM_CONFIG["openrouter"]["base_url"],
-            api_key=LLM_CONFIG["openrouter"]["api_key"]
-        )
+        self.client = genai.Client(api_key=LLM_CONFIG["gemini"]["api_key"])
         self.embedder = EMBEDDING_MODEL
     
     def process(self, law_name: str) -> List[Dict]:
@@ -66,6 +64,21 @@ class ParaphraseAgent:
             for section in sections:
                 if section.get('section_id') in qna["input"]:
                     section_context = f"Act: {section['act']}\nSection: {section['section_id']} - {section['title']}\nContext:\n{section['text'][:4000]}\n\n"
+                    # Add related schedules if available
+                    from vector_db_manager.core.vector_db import VectorDatabase
+                    # Assume self.vector_db is available or create a temp one if not
+                    try:
+                        vector_db = getattr(self, 'vector_db', None)
+                        if vector_db is None:
+                            vector_db = VectorDatabase()
+                        related_sections = vector_db.query(section['title'], n_results=1)
+                        for rel_sec in related_sections:
+                            if 'related_schedules' in rel_sec and rel_sec['related_schedules']:
+                                section_context += "Related Schedules:\n"
+                                for sched in rel_sec['related_schedules']:
+                                    section_context += f"- {sched.get('title', 'N/A')}: {sched.get('text', '')[:500]}...\n"
+                    except Exception as e:
+                        pass
                     break
             
             for para_q in paraphrases:
@@ -86,28 +99,23 @@ class ParaphraseAgent:
         return filtered_pairs
     
     def _generate_paraphrases(self, question: str) -> List[str]:
-        """Generate paraphrases for a question"""
+        """Generate paraphrases for a question using Gemini"""
         prompt = (
             f"Generate 2-3 paraphrased versions of this legal question. Keep the same meaning and legal context.\n"
             f"Return ONLY a JSON array of strings: [\"question1\", \"question2\", \"question3\"]\n\n"
             f"Original Question: {question}"
         )
-
         try:
-            response = self.client.chat.completions.create(
-                model="mistralai/mistral-7b-instruct:free",
-                messages=[{"role": "user", "content": prompt}],
-                temperature=PARAPHRASER_CONFIG["temperature"],
-                max_tokens=PARAPHRASER_CONFIG["max_tokens"]
+            response = self.client.models.generate_content(
+                model="gemini-2.5-flash",
+                contents=prompt,
+                config=types.GenerateContentConfig(temperature=PARAPHRASER_CONFIG["temperature"])
             )
-
-            response_text = response.choices[0].message.content.strip()
+            response_text = response.text.strip() if hasattr(response, 'text') else ""
             if "```json" in response_text:
-                response_text = response_text.split("```json")[1].split("```")[0]
-                
+                response_text = response_text.split("```json")[1].split("```", 1)[0]
             paraphrases = json.loads(response_text)
             return paraphrases if isinstance(paraphrases, list) else []
-
         except Exception as e:
             print(f"⚠️ Paraphrasing failed: {e}")
             return []

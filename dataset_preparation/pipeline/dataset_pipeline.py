@@ -39,7 +39,7 @@ class DatasetPipeline:
             return None
         
         start_index = agents.index(start_from)
-        agents_to_run = agents[start_index:1] #currently only extraction
+        agents_to_run = agents[start_index:2]
         
         print(f"🔄 Running agents: {agents_to_run}")
         

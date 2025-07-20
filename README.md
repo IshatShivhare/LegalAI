@@ -43,28 +43,28 @@ Fine-Tuning/
 
 **Features**:
 - PDF text extraction with overlapping chunks
-- LLM-powered section identification
-- Q&A generation with RAG context
-- Verification and paraphrasing
+- LLM-powered section and schedule identification
+- Q&A generation with RAG context (automatically includes related schedules)
+- Verification and paraphrasing (automatically includes related schedules)
 - Automatic data validation
 
 **Key Files**:
-- `dataset_preparation/agents/extractor_agent.py` - PDF processing
+- `dataset_preparation/agents/extractor_agent.py` - PDF processing (extracts both sections and schedules)
 - `dataset_preparation/pipeline/dataset_pipeline.py` - Main pipeline
 - `dataset_preparation/config/settings.py` - Configuration
 
 ### 2. Vector Database Manager Component
-**Purpose**: Manage vector database operations for storing and retrieving legal sections
+**Purpose**: Manage vector database operations for storing and retrieving legal sections and schedules
 
 **Features**:
 - ChromaDB integration with persistent storage
-- Section indexing and retrieval
+- Section and schedule indexing and retrieval
 - Metadata management
 - Quality filtering
 - Shared access for both dataset preparation and fine-tuning
 
 **Key Files**:
-- `vector_db_manager/core/vector_db.py` - Main database class
+- `vector_db_manager/core/vector_db.py` - Main database class (handles both sections and schedules)
 - `vector_db_manager/utils/db_utils.py` - Database utilities
 - `vector_db_manager/config/settings.py` - Database configuration
 
@@ -164,8 +164,8 @@ PDF Documents → Dataset Preparation → Vector Database
 ## 🔍 Component Interaction
 
 ### Dataset Preparation ↔ Vector Database
-- **Dataset Preparation** stores extracted sections in the vector database
-- **Vector Database** provides RAG context for Q&A generation
+- **Dataset Preparation** stores extracted sections and schedules in the vector database
+- **Vector Database** provides RAG context for Q&A generation, including related schedules
 - Both components share the same database configuration
 
 ### Fine-tuning ↔ Vector Database

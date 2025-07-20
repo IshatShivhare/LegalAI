@@ -10,7 +10,6 @@ from sentence_transformers import SentenceTransformer
 load_dotenv()
 
 # === API Keys ===
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 YOUR_SITE_URL = os.getenv("YOUR_SITE_URL", "<YOUR_SITE_URL>")
 YOUR_SITE_NAME = os.getenv("YOUR_SITE_NAME", "<YOUR_SITE_NAME>")
@@ -55,14 +54,6 @@ PARAPHRASER_CONFIG = {
 
 # === LLM Configuration ===
 LLM_CONFIG = {
-    "openrouter": {
-        "base_url": "https://openrouter.ai/api/v1",
-        "api_key": OPENROUTER_API_KEY,
-        "headers": {
-            "HTTP-Referer": YOUR_SITE_URL,
-            "X-Title": YOUR_SITE_NAME
-        }
-    },
     "gemini": {
         "api_key": GEMINI_API_KEY
     }

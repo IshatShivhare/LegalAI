@@ -96,7 +96,7 @@ python main.py --laws "data/raw/Indian Contract Act, 1872.pdf" --start-from extr
    python main.py --start-from extractor
    ```
 
-2. **Update vector database (optional - can be done anytime):**
+2. **Update vector database (optional):**
    ```bash
    python main.py --update-vector-db
    ```
@@ -197,10 +197,12 @@ python main.py --data-dir "./my_laws" --start-from extractor
 
 **Important:** Each agent depends on the previous ones:
 
-1. **extractor** → Extracts sections from PDF (no dependencies)
-2. **qna_generator** → Requires extractor to have run first
-3. **verifier** → Requires extractor and qna_generator to have run first  
-4. **paraphraser** → Requires all previous agents to have run first
+1. **extractor** → Extracts sections and schedules from PDF (no dependencies)
+2. **qna_generator** → Requires extractor to have run first. Automatically uses related schedules as context for Q&A generation.
+3. **verifier** → Requires extractor and qna_generator to have run first. Automatically uses related schedules as context for verification.
+4. **paraphraser** → Requires all previous agents to have run first. Automatically uses related schedules as context for paraphrasing.
+
+> **Note:** Schedules are now automatically included and used as context whenever a section is processed by Q&A generation, verification, or paraphrasing. No extra user action is required.
 
 ## 5. Common Workflow
 

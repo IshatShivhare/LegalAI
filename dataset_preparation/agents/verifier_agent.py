@@ -4,7 +4,8 @@ Verifier Agent for validating Q&A accuracy
 import os
 import json
 from typing import List, Dict, Optional
-from openai import OpenAI
+from google import genai
+from google.genai import types
 
 from dataset_preparation.config.settings import VERIFIER_CONFIG, LLM_CONFIG
 from dataset_preparation.utils.file_utils import save_jsonl, load_jsonl, get_processed_path, load_json
@@ -15,10 +16,7 @@ class VerifierAgent:
     
     def __init__(self, vector_db: VectorDatabase):
         self.vector_db = vector_db
-        self.client = OpenAI(
-            base_url=LLM_CONFIG["openrouter"]["base_url"],
-            api_key=LLM_CONFIG["openrouter"]["api_key"]
-        )
+        self.client = genai.Client(api_key=LLM_CONFIG["gemini"]["api_key"])
     
     def process(self, law_name: str) -> List[Dict]:
         """Process all Q&A pairs for a law and verify them"""
@@ -65,6 +63,14 @@ class VerifierAgent:
                     verification_context = section['text'][:3000]
                     break
             
+            # Add related schedules if available
+            if related_sections:
+                for rel_sec in related_sections:
+                    if 'related_schedules' in rel_sec and rel_sec['related_schedules']:
+                        verification_context += "\n\nRelated Schedules:\n"
+                        for sched in rel_sec['related_schedules']:
+                            verification_context += f"- {sched.get('title', 'N/A')}: {sched.get('text', '')[:500]}...\n"
+            
             if related_sections:
                 verification_context += "\n\nAdditional Context:\n"
                 for rel_sec in related_sections[:1]:
@@ -82,7 +88,7 @@ class VerifierAgent:
         return verified_pairs
     
     def _verify_with_llm(self, question: str, answer: str, context: str, original_input: str) -> Optional[Dict]:
-        """Verify single Q&A with LLM"""
+        """Verify single Q&A with Gemini LLM"""
         prompt = (
             f"Verify this legal Q&A for accuracy. If incorrect, provide the corrected answer.\n"
             f"Return ONLY a JSON object: {{\"is_valid\": true/false, \"corrected_answer\": \"...\", \"explanation\": \"...\"}}\n\n"
@@ -90,29 +96,22 @@ class VerifierAgent:
             f"Answer: {answer}\n\n"
             f"Legal Context:\n{context}"
         )
-
         try:
-            response = self.client.chat.completions.create(
-                model="mistralai/mistral-7b-instruct:free",
-                messages=[{"role": "user", "content": prompt}],
-                temperature=VERIFIER_CONFIG["temperature"],
-                max_tokens=VERIFIER_CONFIG["max_tokens"]
+            response = self.client.models.generate_content(
+                model="gemini-2.5-flash",
+                contents=prompt,
+                config=types.GenerateContentConfig(temperature=VERIFIER_CONFIG["temperature"])
             )
-
-            response_text = response.choices[0].message.content.strip()
+            response_text = response.text.strip() if hasattr(response, 'text') else ""
             if "```json" in response_text:
-                response_text = response_text.split("```json")[1].split("```")[0]
-                
+                response_text = response_text.split("```json")[1].split("```", 1)[0]
             result = json.loads(response_text)
-            
             final_answer = result.get("corrected_answer", answer) if not result.get("is_valid", True) else answer
-            
             if final_answer and len(final_answer.strip()) > 10:
                 return {
                     "input": original_input,
                     "output": final_answer
                 }
-
         except Exception as e:
             print(f"⚠️ Verification failed for question: {question[:50]}... Error: {e}")
             # Keep original if verification fails
@@ -120,7 +119,6 @@ class VerifierAgent:
                 "input": original_input,
                 "output": answer
             }
-        
         return None
     
     def save_verified_data(self, law_name: str, verified_qnas: List[Dict]) -> bool:

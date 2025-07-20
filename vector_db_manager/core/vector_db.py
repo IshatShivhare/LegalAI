@@ -4,6 +4,7 @@ Vector Database management for legal sections
 from typing import List, Dict, Optional
 import chromadb
 from chromadb.config import Settings
+import re
 
 from vector_db_manager.config.settings import VECTOR_DB_CONFIG, VECTOR_DB_DIR
 from vector_db_manager.utils.db_utils import (
@@ -102,10 +103,33 @@ class VectorDatabase:
             print(f"⚠️ Error storing in vector DB: {e}")
             return False
 
+    def get_schedules_for_act(self, act_name: str) -> List[Dict]:
+        """Retrieve all schedules for a given act (schedules have 'schedule' in metadata)"""
+        try:
+            results = self.collection.get(
+                include=['documents', 'metadatas'],
+                where={"act": act_name}
+            )
+            schedules = []
+            if results and 'documents' in results and results['documents']:
+                for i, doc in enumerate(results['documents']):
+                    metadata = results['metadatas'][i]
+                    if 'schedule' in str(metadata.get('metadata', '')).lower():
+                        schedules.append({
+                            'text': doc,
+                            'act': metadata.get('act', ''),
+                            'section_id': metadata.get('section_id', ''),
+                            'title': metadata.get('title', ''),
+                            'metadata': metadata.get('metadata', {}),
+                        })
+            return schedules
+        except Exception as e:
+            print(f"⚠️ Error retrieving schedules for act {act_name}: {e}")
+            return []
+
     def query(self, query: str, n_results: int = None, filter_dict: Dict = None) -> List[Dict]:
-        """Query the vector database for similar sections"""
+        """Query the vector database for similar sections, including related schedules if present"""
         n_results = n_results or VECTOR_DB_CONFIG["n_results"]
-        
         try:
             results = self.collection.query(
                 query_texts=[query],
@@ -113,24 +137,26 @@ class VectorDatabase:
                 include=['documents', 'metadatas', 'distances'],
                 where=filter_dict
             )
-            
             retrieved_sections = []
             if results['documents'] and results['documents'][0]:
                 for i, doc in enumerate(results['documents'][0]):
                     metadata = results['metadatas'][0][i]
                     distance = results['distances'][0][i]
-                    
-                    retrieved_sections.append({
+                    section_dict = {
                         'text': doc,
                         'act': metadata.get('act', ''),
                         'section_id': metadata.get('section_id', ''),
                         'title': metadata.get('title', ''),
                         'metadata': metadata.get('metadata', {}),
                         'similarity_score': 1 - distance
-                    })
-            
+                    }
+                    # Attach related schedules if any
+                    act_name = section_dict['act']
+                    schedules = self.get_schedules_for_act(act_name)
+                    if schedules:
+                        section_dict['related_schedules'] = schedules
+                    retrieved_sections.append(section_dict)
             return retrieved_sections
-            
         except Exception as e:
             print(f"⚠️ Error retrieving from vector DB: {e}")
             return []
