@@ -231,6 +231,8 @@ class QnAGeneratorAgent:
             elif "```" in response_text:
                 response_text = response_text.split("```", 1)[1].split("```", 1)[0]
             response_text = response_text.strip() if isinstance(response_text, str) else ""
+            # Clean control characters before parsing JSON
+            response_text = self._clean_control_characters(response_text)
             # Attempt to repair malformed JSON (trim to last complete bracket)
             import re
             match = re.search(r'\]\s*$', response_text)
@@ -325,3 +327,9 @@ class QnAGeneratorAgent:
             })
         
         return stats
+
+    def _clean_control_characters(self, s: str) -> str:
+        """Remove invalid control characters from a string (except \n, \r, \t)"""
+        import re
+        # Remove all control chars except \n, \r, \t
+        return re.sub(r'[\x00-\x09\x0b\x0c\x0e-\x1f]', '', s)
