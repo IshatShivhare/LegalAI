@@ -249,7 +249,7 @@ RULES:
 - Extract exact text, don't summarize
 - Add metadata if there are any illustrations, state-amendments, explanations, exceptions.
 - Do not add any special characters in the text and return a proper JSON format.
-- Do not add the footnotes
+- Do not add the footnotes or the numbers related to it.
 Document chunk:
 {chunk_text}"""
     

@@ -34,7 +34,6 @@ EXTRACTOR_CONFIG = {
 }
 
 QNA_GENERATOR_CONFIG = {
-    "questions_per_section": 5,
     "max_context_length": 4000,
     "temperature": 0.3,
     "max_tokens": 5000

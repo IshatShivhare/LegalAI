@@ -14,7 +14,7 @@ from vector_db_manager.core.vector_db import VectorDatabase
 class QnAGeneratorAgent:
     """Generate Q&A with RAG context using word-count-based chunking"""
     
-    def __init__(self, vector_db: VectorDatabase, max_words_per_chunk: int = 8000):
+    def __init__(self, vector_db: VectorDatabase, max_words_per_chunk: int = QNA_GENERATOR_CONFIG["max_context_length"]):
         self.vector_db = vector_db
         self.client = genai.Client(api_key=LLM_CONFIG["gemini"]["api_key"])
         self.max_words_per_chunk = max_words_per_chunk
@@ -196,7 +196,7 @@ class QnAGeneratorAgent:
             f"'{law_name}' generate comprehensive question-answer pairs for each section"
             f"that cover all important concepts, legal principles, practical applications, and edge cases across ALL sections provided.\n\n"
             f"For each section, create multiple varied questions that could be asked by legal practitioners, "
-            f"students, or laypeople. Include:\n"
+            f"students, or laypeople to cover the entire section thoroughly. Include:\n"
             f"- Definitional questions about key terms and concepts\n"
             f"- Practical application questions with realistic scenarios\n"
             f"- Comparative questions between different sections\n"
@@ -205,7 +205,6 @@ class QnAGeneratorAgent:
             f"- Procedural questions about how provisions work in practice\n\n"
             f"IMPORTANT: Return ONLY a valid JSON array with this exact structure:\n"
             f'[{{"question": "specific question text", "answer": "comprehensive answer"}}, ...]\n\n'
-            f"Generate as many questions as required to cover each section thoroughly"
             f"Each answer should be detailed, accurate, and reference the specific section(s) it comes from.\n\n"
             f"Context:\n{full_context}"
         )
