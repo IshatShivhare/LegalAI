@@ -75,8 +75,15 @@ class VectorDatabase:
         for section in valid_sections:
             doc_id = generate_document_id(section.get('act', 'unknown'), section.get('section_id', 'unknown'))
             metadata = prepare_metadata(section)
-            
-            documents.append(section['text'])
+            # Combine section text with schedules if present
+            doc_text = section['text']
+            if 'schedule' in section and section['schedule']:
+                doc_text += "\n\nSchedules:\n"
+                for sched in section['schedule']:
+                    sched_title = sched.get('title', 'N/A')
+                    sched_text = sched.get('text', '')
+                    doc_text += f"- {sched_title}: {sched_text[:1000]}...\n"
+            documents.append(doc_text)
             metadatas.append(metadata)
             ids.append(doc_id)
         

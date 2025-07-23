@@ -24,11 +24,17 @@ class QnAGeneratorAgent:
         return len(text.split()) if text else 0
     
     def _get_section_word_count(self, section: Dict) -> int:
-        """Calculate total word count for a section including all text fields"""
+        """Calculate total word count for a section including all text fields and schedules if present"""
         word_count = 0
         word_count += self._count_words(section.get('title', ''))
         word_count += self._count_words(section.get('text', ''))
         word_count += self._count_words(section.get('metadata', ''))
+        # Add schedule word count if present
+        if 'schedule' in section and section['schedule']:
+            # schedule can be a list of dicts
+            for sched in section['schedule']:
+                word_count += self._count_words(sched.get('title', ''))
+                word_count += self._count_words(sched.get('text', ''))
         return word_count
     
     def _create_chunks_by_word_count(self, sections: List[Dict]) -> List[List[Dict]]:
@@ -155,6 +161,13 @@ class QnAGeneratorAgent:
             
             if section.get('metadata'):
                 section_context += f"Metadata: {section['metadata']}\n"
+            # Add schedule if present
+            if section.get('schedule'):
+                section_context += "Schedules:\n"
+                for sched in section['schedule']:
+                    sched_title = sched.get('title', 'N/A')
+                    sched_text = sched.get('text', '')
+                    section_context += f"- {sched_title}: {sched_text[:1000]}...\n"
             
             # Use full text for smaller sections, truncate larger ones
             section_text = section['text']
