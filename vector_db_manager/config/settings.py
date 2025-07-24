@@ -23,6 +23,9 @@ VECTOR_DB_CONFIG = {
     "n_results": 3
 }
 
+# Maximum document length for vector DB chunking
+MAX_DOC_LENGTH = 2000
+
 # Ensure directories exist
 for directory in [DATA_DIR, VECTOR_DB_DIR]:
     directory.mkdir(parents=True, exist_ok=True) 

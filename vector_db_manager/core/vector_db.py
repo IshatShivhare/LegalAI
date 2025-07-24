@@ -6,7 +6,7 @@ import chromadb
 from chromadb.config import Settings
 import re
 
-from vector_db_manager.config.settings import VECTOR_DB_CONFIG, VECTOR_DB_DIR
+from vector_db_manager.config.settings import VECTOR_DB_CONFIG, VECTOR_DB_DIR, MAX_DOC_LENGTH
 from vector_db_manager.utils.db_utils import (
     generate_document_id, 
     validate_section_data, 
@@ -56,7 +56,7 @@ class VectorDatabase:
             return False
 
     def add_sections(self, sections: List[Dict]) -> bool:
-        """Add sections to the vector database"""
+        """Add sections to the vector database, chunking if too large"""
         if not sections:
             print("⚠️ No sections provided to store")
             return False
@@ -73,7 +73,7 @@ class VectorDatabase:
         ids = []
         
         for section in valid_sections:
-            doc_id = generate_document_id(section.get('act', 'unknown'), section.get('section_id', 'unknown'))
+            doc_id_base = generate_document_id(section.get('act', 'unknown'), section.get('section_id', 'unknown'))
             metadata = prepare_metadata(section)
             # Combine section text with schedules if present
             doc_text = section['text']
@@ -83,9 +83,34 @@ class VectorDatabase:
                     sched_title = sched.get('title', 'N/A')
                     sched_text = sched.get('text', '')
                     doc_text += f"- {sched_title}: {sched_text[:1000]}...\n"
-            documents.append(doc_text)
-            metadatas.append(metadata)
-            ids.append(doc_id)
+            # Chunk if too large
+            if len(doc_text) > MAX_DOC_LENGTH:
+                # Split into chunks, preserving important info
+                chunks = []
+                start = 0
+                while start < len(doc_text):
+                    end = min(start + MAX_DOC_LENGTH, len(doc_text))
+                    chunk_text = doc_text[start:end]
+                    # Try to break at a sentence boundary if possible
+                    if end < len(doc_text):
+                        last_period = chunk_text.rfind('.')
+                        if last_period != -1 and last_period > MAX_DOC_LENGTH // 2:
+                            end = start + last_period + 1
+                            chunk_text = doc_text[start:end]
+                    chunks.append(chunk_text)
+                    start = end
+                for idx, chunk in enumerate(chunks):
+                    chunk_meta = metadata.copy()
+                    chunk_meta['chunk_number'] = idx + 1
+                    chunk_meta['is_chunked'] = True
+                    chunk_meta['total_chunks'] = len(chunks)
+                    documents.append(chunk)
+                    metadatas.append(chunk_meta)
+                    ids.append(f"{doc_id_base}_chunk{idx+1}")
+            else:
+                documents.append(doc_text)
+                metadatas.append(metadata)
+                ids.append(doc_id_base)
         
         try:
             batch_size = VECTOR_DB_CONFIG["batch_size"]
