@@ -39,44 +39,32 @@ class VerifierAgent:
             print(f"⚠️ No Q&A pairs found for {law_name}")
             return []
         
-        # Load sections for context
-        extractor_path = get_processed_path("extractor", law_name)
-        extractor_data = load_json(extractor_path)
-        sections = extractor_data.get("sections", [])
-        
         print(f"🔍 Verifying {len(qna_list)} Q&A pairs")
         verified_pairs = []
 
         for i, qna in enumerate(qna_list, 1):
             print(f"🔄 Verifying Q&A {i}/{len(qna_list)}")
             
-            question = qna["input"].split("Question:")[-1].strip()
-            answer = qna["output"]
+            question = qna["question"].split("Question:")[-1].strip()
+            answer = qna["answer"]
 
-            # Get additional context for verification
-            related_sections = self.vector_db.query(question, n_results=2)
+            # Combine question and answer for a single query
+            combined_query = f"{question} {answer}"
+            related_sections = self.vector_db.query(combined_query, n_results=3)
+
+            # Build context only from retrieved vector DB chunks
             verification_context = ""
-            
-            # Find relevant section for context
-            for section in sections:
-                if section.get('section_id') in qna["input"]:
-                    verification_context = section['text'][:3000]
-                    break
-            
-            # Add related schedules if available
+            for rel_sec in related_sections:
+                if 'related_schedules' in rel_sec and rel_sec['related_schedules']:
+                    verification_context += "\n\nRelated Schedules:\n"
+                    for sched in rel_sec['related_schedules']:
+                        verification_context += f"- {sched.get('title', 'N/A')}: {sched.get('text', '')[:500]}...\n"
             if related_sections:
+                verification_context += "\n\nAdditional Context (from vector DB):\n"
                 for rel_sec in related_sections:
-                    if 'related_schedules' in rel_sec and rel_sec['related_schedules']:
-                        verification_context += "\n\nRelated Schedules:\n"
-                        for sched in rel_sec['related_schedules']:
-                            verification_context += f"- {sched.get('title', 'N/A')}: {sched.get('text', '')[:500]}...\n"
-            
-            if related_sections:
-                verification_context += "\n\nAdditional Context:\n"
-                for rel_sec in related_sections[:1]:
                     verification_context += f"{rel_sec['text'][:1000]}\n"
 
-            verified_qna = self._verify_with_llm(question, answer, verification_context, qna["input"])
+            verified_qna = self._verify_with_llm(question, answer, verification_context, qna.get("input", question))
             if verified_qna:
                 verified_pairs.append(verified_qna)
 
@@ -90,8 +78,9 @@ class VerifierAgent:
     def _verify_with_llm(self, question: str, answer: str, context: str, original_input: str) -> Optional[Dict]:
         """Verify single Q&A with Gemini LLM"""
         prompt = (
-            f"Verify this legal Q&A for accuracy. If incorrect, provide the corrected answer.\n"
-            f"Return ONLY a JSON object: {{\"is_valid\": true/false, \"corrected_answer\": \"...\", \"explanation\": \"...\"}}\n\n"
+            f"Verify this legal Q&A for accuracy. If the answer is not correct according to the provided context, provide the corrected answer.\n"
+            f"Use ONLY the provided legal context below. If the answer cannot be verified or justified from the context, set 'verifiable' to false. Do NOT hallucinate or make up information.\n"
+            f"Return ONLY a JSON object: {{\"is_valid\": true/false, \"verifiable\": true/false, \"corrected_answer\": \"...\"}}.\n"
             f"Question: {question}\n"
             f"Answer: {answer}\n\n"
             f"Legal Context:\n{context}"
@@ -107,17 +96,20 @@ class VerifierAgent:
                 response_text = response_text.split("```json")[1].split("```", 1)[0]
             result = json.loads(response_text)
             final_answer = result.get("corrected_answer", answer) if not result.get("is_valid", True) else answer
+            verifiable = result.get("verifiable", None)
             if final_answer and len(final_answer.strip()) > 10:
                 return {
-                    "input": original_input,
-                    "output": final_answer
+                    "question": question,
+                    "corrected_answer": final_answer,
+                    "verifiable": verifiable
                 }
         except Exception as e:
             print(f"⚠️ Verification failed for question: {question[:50]}... Error: {e}")
             # Keep original if verification fails
             return {
-                "input": original_input,
-                "output": answer
+                "question": question,
+                "corrected_answer": answer,
+                "verifiable": None
             }
         return None
     

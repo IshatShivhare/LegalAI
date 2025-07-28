@@ -1,5 +1,4 @@
 .env
-__pycache__
+__pycache__/
 backup
 # data/vector_db
-vector_db_manager/__pycache__
