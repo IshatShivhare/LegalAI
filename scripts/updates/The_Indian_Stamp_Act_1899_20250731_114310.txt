@@ -1,0 +1,308 @@
+UPDATE FILE FOR: The Indian Stamp Act, 1899
+Generated on: 2025-07-31 11:43:10
+================================================================================
+
+SECTION 1: MISSING QUESTIONS (Need to be added to verifier)
+------------------------------------------------------------
+These questions are needed to be verified. Check each question and its answer thoroughly and verify if the answers are accurate.
+ACTION: Give the question numbers which needs an update to their answers 
+
+1. QUESTION: Can the Collector remit the entire penalty when dealing with an impounded instrument under Section 40? If so, under what condition?
+   ANSWER: Yes, the Collector can remit the entire penalty when dealing with an impounded instrument under Section 40 of The Indian Stamp Act, 1899. The proviso to Section 40(1)(b) states that when such an instrument has been impounded *only* because it has been written in contravention of Section 13 (manner of writing on impressed stamps) or Section 14 (only one instrument on same stamp), the Collector may, if they think fit, remit the whole penalty prescribed by this section. This discretion is typically exercised when the contravention is procedural rather than an attempt to evade duty.
+----------------------------------------
+
+2. QUESTION: When is an instrument considered 'duly stamped' according to the Act?
+   ANSWER: According to Section 2(11) of The Indian Stamp Act, 1899, an instrument is 'duly stamped' if it bears an adhesive or impressed stamp of not less than the proper amount, and such stamp has been affixed or used in accordance with the law for the time being in force in India. This implies two key conditions: correct value of stamp and correct method of application/usage.
+----------------------------------------
+
+3. QUESTION: How does Section 41 differ from Section 40 in terms of the circumstances under which an instrument is dealt with by the Collector?
+   ANSWER: Section 41 of The Indian Stamp Act, 1899, deals with instruments that are brought to the Collector *voluntarily* by a person who discovers the stamping omission, provided the omission was due to 'accident, mistake or urgent necessity', and within one year of execution. In this scenario, the Collector may receive the duty and proceed without necessarily impounding the instrument under Section 33 or applying the full penalty provisions of Section 40. Section 40, on the other hand, deals with instruments that have been *impounded* under Section 33 (either by a court or other officer) and then sent to the Collector. In Section 40 cases, the Collector *must* follow a specific procedure of assessment and penalty imposition, which can be up to ten times the duty, unless the impounding was solely for contravention of Section 13 or 14.
+----------------------------------------
+
+4. QUESTION: A company deposits its shares (marketable securities) with a bank as security for a loan, and an instrument is executed for this purpose. How will this instrument be stamped?
+   ANSWER: This scenario is covered by Section 23A(1)(a) of The Indian Stamp Act, 1899. It states that where an instrument (not being a promissory note or bill of exchange) is given upon the occasion of the deposit of any marketable security by way of security for money advanced or to be advanced by way of loan, or for an existing or future debt, it shall be chargeable with duty as if it were an agreement or memorandum of an agreement chargeable with duty under Article No. 5(c) of Schedule I. This means it will attract the duty applicable to an agreement, which is typically lower than a full mortgage deed.
+----------------------------------------
+
+5. QUESTION: An instrument combines a lease agreement for immovable property and a separate agreement for the sale of movable fixtures within that property. How would stamp duty be calculated for this single instrument?
+   ANSWER: This scenario falls under Section 5 of The Indian Stamp Act, 1899, which states that 'Any instrument comprising or relating to several distinct matters shall be chargeable with the aggregate amount of the duties with which separate instruments, each comprising or relating to one of such matters, would be chargeable under this Act.' Therefore, the stamp duty for this single instrument would be the sum of the duty chargeable on a separate lease agreement for the immovable property and the duty chargeable on a separate agreement for the sale of movable fixtures.
+----------------------------------------
+
+6. QUESTION: A Sub-Registrar impounds a document and sends it to the Collector. After the Collector deals with it under Section 40, what happens to the original instrument?
+   ANSWER: Under Section 40(3) of The Indian Stamp Act, 1899, where an instrument has been sent to the Collector under Section 38, sub-section (2) (i.e., by an impounding officer without authority to receive evidence, like a Sub-Registrar), the Collector shall, after dealing with it as provided by Section 40 (either certifying it or requiring duty/penalty), return the original instrument to the impounding officer.
+----------------------------------------
+
+7. QUESTION: What is the meaning of 'duly stamped' in the context of Section 35, and how does it relate to the 'Admission of improperly stamped instruments' mentioned in the related sections?
+   ANSWER: 'Duly stamped' means that an instrument bears a stamp of the proper amount and description, and that such stamp has been affixed or impressed in accordance with the law. Section 35 generally bars instruments not 'duly stamped'. However, the related section 'Admission of improperly stamped instruments' (which is Section 37 in the provided context) allows the State Government to make rules for instruments bearing a stamp of sufficient amount but of 'improper description' to be certified as duly stamped upon payment of the correct duty. This means that while Section 35 sets the general rule, Section 37 provides a mechanism to rectify certain types of stamping defects, allowing the instrument to then be considered 'duly stamped' from the date of its execution for legal purposes.
+----------------------------------------
+
+8. QUESTION: Define 'improper description' of a stamp as per Section 37.
+   ANSWER: Section 37 of The Indian Stamp Act, 1899, refers to an instrument bearing 'a stamp of sufficient amount but of improper description'. This means that the monetary value of the stamp affixed is correct or sufficient for the duty chargeable on the instrument, but the type or nature of the stamp itself is not the one prescribed by the rules for that particular instrument. For example, using a general revenue stamp where a non-judicial stamp is specifically required, even if the value is correct.
+----------------------------------------
+
+9. QUESTION: What is the purpose and content of the endorsement required under Section 42(1) of The Indian Stamp Act, 1899?
+   ANSWER: The purpose of the endorsement under Section 42(1) of The Indian Stamp Act, 1899, is to officially certify that the proper stamp duty and any applicable penalty have been levied on an instrument. This endorsement is made when duty and penalty (if any) have been paid under Section 35 (admission in evidence), Section 40 (Collector's power on impounded instruments), or Section 41 (instruments unduly stamped by accident). The endorsement must state the amount of proper duty and penalty levied, and the name and residence of the person who paid them. This certification is crucial for the instrument's subsequent legal validity.
+----------------------------------------
+
+10. QUESTION: What does the term 'Instrument' encompass under the Indian Stamp Act, 1899?
+   ANSWER: Section 2(14) of The Indian Stamp Act, 1899, provides a very broad definition for 'instrument', stating that it includes every document by which any right or liability is, or purports to be, created, transferred, limited, extended, extinguished or recorded. This wide scope ensures that almost any document that legally affects rights or liabilities can be subject to stamp duty if specified in the Schedule.
+----------------------------------------
+
+11. QUESTION: What does 'executed' and 'execution' mean with reference to instruments in the context of this Act?
+   ANSWER: As per Section 2(12) of The Indian Stamp Act, 1899, 'executed' and 'execution', when used with reference to instruments, mean 'signed' and 'signature' respectively. This clarifies that the act of signing an instrument is considered its execution for the purposes of stamp duty.
+----------------------------------------
+
+12. QUESTION: A single document is drafted to serve as both a mortgage deed and a bond for the repayment of the loan. How would the stamp duty be assessed on this instrument, given that both 'Mortgage-deed' and 'Bond' are distinct descriptions in Schedule I with potentially different duties?
+   ANSWER: This situation is governed by Section 6 of The Indian Stamp Act, 1899. It states that if an instrument is framed to come within two or more descriptions in Schedule I, and the duties chargeable thereunder are different, it shall be chargeable only with the highest of such duties. Therefore, the stamp duty on this single document would be the higher of the duty prescribed for a 'Mortgage-deed' and the duty prescribed for a 'Bond' in Schedule I.
+----------------------------------------
+
+13. QUESTION: In the absence of a specific agreement, who is generally responsible for bearing the expense of providing the proper stamp for a conveyance deed and a lease agreement?
+   ANSWER: As per Section 29 of The Indian Stamp Act, 1899, in the absence of an agreement to the contrary:
+
+*   **For a conveyance (including a re-conveyance of mortgaged property):** The expense of providing the proper stamp shall be borne by the **grantee** (Section 29(c)).
+*   **For a lease or agreement to lease:** The expense shall be borne by the **lessee or intended lessee** (Section 29(c)).
+
+It's important to note the phrase 'in the absence of an agreement to the contrary', as parties are free to contractually agree on who bears the stamp duty expense, overriding these default provisions.
+----------------------------------------
+
+14. QUESTION: What is a 'Power-of-attorney' for the purposes of this Act, and what is a key exclusion?
+   ANSWER: Section 2(21) of The Indian Stamp Act, 1899, defines 'power-of-attorney' to include any instrument (not chargeable with a fee under the law relating to Court-fees for the time being in force) empowering a specified person to act for and in the name of the person executing it. The key exclusion is that it must not be an instrument chargeable with a fee under the Court-fees Act, distinguishing it from certain court-related authorizations.
+----------------------------------------
+
+15. QUESTION: What is the purpose of Section 36 in the context of judicial proceedings and stamp duty?
+   ANSWER: The purpose of Section 36 of The Indian Stamp Act, 1899, is to ensure finality and prevent unnecessary delays in judicial proceedings. Once a court has made a decision to admit an instrument into evidence, whether it was initially duly stamped or admitted after payment of duty and penalty, its admissibility on stamp grounds should not be re-litigated at subsequent stages of the same suit or proceeding. This prevents parties from raising stamp objections repeatedly and streamlines the judicial process, subject only to the specific revisionary powers under Section 61.
+----------------------------------------
+
+16. QUESTION: What is the conclusive effect of a certificate issued by the Collector under Section 40(1)(a)?
+   ANSWER: Under Section 40(2) of The Indian Stamp Act, 1899, every certificate issued by the Collector under clause (a) of sub-section (1) (i.e., certifying that the instrument is duly stamped or not chargeable with duty) shall, for the purposes of this Act, be conclusive evidence of the matters stated therein. This means that once the Collector certifies an instrument as duly stamped or not chargeable, that determination is final and cannot be challenged under the Stamp Act.
+----------------------------------------
+
+SECTION 2: UNVERIFIABLE QUESTIONS (Need to be updated)
+------------------------------------------------------------
+Now, these questions are going to be updated back to the original answers. Check if the original answer is correct or if the updated answer is more accurate or the question requires a new answer.ACTION: Give the question numbers which needs an update to their answers or a new answer.
+ACTION: Give the question numbers which should stay as it is or need a completely new answers.
+
+1. QUESTION: Provide examples of instruments that are considered a 'Bill of exchange payable on demand' under the Act.
+   ORIGINAL ANSWER: Section 2(3) of The Indian Stamp Act, 1899, provides several inclusions for 'bill of exchange payable on demand':
+(a) An order for the payment of any sum of money by a bill of exchange or promissory note, or for the delivery of any bill of exchange or promissory note in satisfaction of any sum of money, or for the payment of any sum of money out of any particular fund (whether available or not), or upon any condition or contingency (whether performed or not).
+(b) An order for the payment of any sum of money weekly, monthly, or at any other stated period.
+(c) A letter of credit, which is an instrument authorizing another to give credit to the person in whose favour it is drawn.
+   UPDATED ANSWER: Section 2(3) of The Indian Stamp Act, 1899, provides that 'bill of exchange payable on demand' includes: (a) an order for the payment of any sum of money by a bill of exchange or promissory note, or for the delivery of any bill of exchange or promissory note in satisfaction of any sum of money, or for the payment of any sum of money out of any particular fund which may or may not be available, or upon any condition or contingency which may or may not be performed or happen; (b) an order for the payment.
+----------------------------------------
+
+2. QUESTION: What is the definition of 'Bond' under the Indian Stamp Act, 1899, and illustrate each type?
+   ORIGINAL ANSWER: Section 2(5) of The Indian Stamp Act, 1899, defines 'bond' to include:
+(a) Any instrument whereby a person obliges himself to pay money to another, on condition that the obligation shall be void if a specified act is performed, or is not performed. (Example: A bond where X promises to pay Y Rs. 10,000, but the obligation becomes void if X completes a specific project by a certain date).
+(b) Any instrument attested by a witness and not payable to order or bearer, whereby a person obliges himself to pay money to another. (Example: A simple debt acknowledgment document, attested by a witness, where the debtor promises to pay a sum to the creditor, but it's not a negotiable instrument).
+(c) Any instrument so attested (by a witness), whereby a person obliges himself to deliver grain or other agricultural produce to another. (Example: A contract, attested by a witness, where a farmer promises to deliver 100 quintals of wheat to a trader).
+   UPDATED ANSWER: The provided context does not contain the definition of 'Bond' as per Section 2(5) of The Indian Stamp Act, 1899.
+----------------------------------------
+
+3. QUESTION: Explain the concept of 'chargeable' as defined in the Act, distinguishing between instruments executed before and after its commencement.
+   ORIGINAL ANSWER: As per Section 2(6) of The Indian Stamp Act, 1899, 'chargeable' means:
+- For an instrument executed or first executed *after* the commencement of this Act (July 1, 1899), it means chargeable under *this Act*.
+- For any other instrument (i.e., executed *before* the commencement of this Act), it means chargeable under the law in force in India when such instrument was executed or, if executed by several persons at different times, when it was first executed.
+This distinction ensures that instruments are assessed for stamp duty based on the law applicable at their time of execution, preventing retrospective application of the 1899 Act's duties to older documents.
+   UPDATED ANSWER: The provided context does not contain the definition of 'chargeable' as per Section 2(6) of The Indian Stamp Act, 1899.
+----------------------------------------
+
+4. QUESTION: What is the definition of 'Conveyance' under the Act, and what is its significance for stamp duty?
+   ORIGINAL ANSWER: Section 2(10) of The Indian Stamp Act, 1899, defines 'conveyance' to include a conveyance on sale and every instrument by which property, whether moveable or immovable, is transferred inter vivos (between living persons) and which is not otherwise specifically provided for by Schedule I. The significance is that conveyances are generally subject to ad valorem stamp duty, meaning the duty amount depends on the value of the property transferred. This broad definition ensures that various forms of property transfer, unless explicitly categorized elsewhere in the Schedule, fall under the 'conveyance' head for duty assessment.
+   UPDATED ANSWER: Section 2(10) defines 'conveyance' to include a conveyance on sale and every instrument by which property, whether moveable or immovable, is transferred.
+----------------------------------------
+
+5. QUESTION: How is 'Marketable security' defined, and what is its practical implication for stamp duty?
+   ORIGINAL ANSWER: Section 2(16A) of The Indian Stamp Act, 1899, defines 'marketable security' as a security of such a description as to be capable of being sold in any stock market in India or in the United Kingdom. The practical implication is that instruments related to such securities (e.g., their transfer or mortgage) are often subject to specific stamp duty rates, and in some cases, exemptions, as seen in Sections 8A and 23A, due to their liquid and tradable nature.
+   UPDATED ANSWER: Section 2(16A) defines 'marketable security' as a security of such a description as to be capable of being sold in any stock market in India or in the United Kingdom.
+----------------------------------------
+
+6. QUESTION: What is a 'Mortgage-deed' according to the Act, and what elements must it contain?
+   ORIGINAL ANSWER: As per Section 2(17) of The Indian Stamp Act, 1899, a 'mortgage-deed' includes every instrument whereby, for the purpose of securing money advanced, or to be advanced, by way of loan, or an existing or future debt, or the performance of an engagement, one person transfers, or creates, to, or in favour of, another, a right over or in respect of specified property. Key elements are: securing a debt/loan/engagement, transfer or creation of a right, and specified property.
+   UPDATED ANSWER: A 'mortgage-deed' is the instrument by which the transfer of an interest in specific immoveable property is effected for the purpose of securing the payment of money advanced or to be advanced by way of loan, an existing or future debt, or the performance of an engagement which may give rise to a pecuniary liability.
+----------------------------------------
+
+7. QUESTION: Explain the scope of 'Policy of insurance' and 'Policy of group insurance' as defined in the Act.
+   ORIGINAL ANSWER: Section 2(19) defines 'Policy of insurance' broadly to include:
+(a) Any instrument by which one person, in consideration of a premium, engages to indemnify another against loss, damage or liability arising from an unknown or contingent event.
+(b) A life-policy, and any policy insuring any person against accident or sickness, and any other personal insurance.
+
+Section 2(19A) further defines 'Policy of group insurance' as any instrument covering not less than fifty (or a smaller approved number) persons, where an insurer, for a premium paid by an employer (or jointly with employees), engages to cover the lives of all employees or a class of them, for the sole benefit of persons other than the employer, based on a plan that precludes individual selection, with or without medical examination. This specific definition caters to the unique nature of group insurance schemes for stamp duty purposes.
+   UPDATED ANSWER: Section 2(19A) defines 'Policy of group insurance' as any instrument covering not less than fifty or such smaller number as the Central Government may approve, either generally or with reference to any particular case, by which an insurer, in consideration of a premium paid by an employer or by an employer and his employees jointly, engages to cover, with or without medical examination and for the sole benefit of persons other than the employer, the lives of all the employees or of any class of them, determined by conditions pertaining to the employment, for amounts of insurance based upon a plan which precludes individual selection.
+----------------------------------------
+
+8. QUESTION: What are the various scenarios that qualify a document as a 'Receipt' under the Act?
+   ORIGINAL ANSWER: Section 2(23) of The Indian Stamp Act, 1899, defines 'receipt' broadly to include any note, memorandum or writing:
+(a) whereby any money, or any bill of exchange, cheque or promissory note is acknowledged to have been received; or
+(b) whereby any other moveable property is acknowledged to have been received in satisfaction of a debt; or
+(c) whereby any debt or demand, or any part of debt or demand, is acknowledged to have been satisfied or discharged; or
+(d) which signifies or imports any such acknowledgment, whether or not signed with the name of any person.
+This comprehensive definition covers various forms of acknowledgment of receipt or satisfaction, regardless of formal signature.
+   UPDATED ANSWER: 'Receipt' includes any note, memorandum or writing:
+(a) whereby any money, or any bill of exchange, cheque or promissory note is acknowledged to have been received; or
+(b) whereby any other moveable property is acknowledged to have been received in satisfaction of a debt; or
+(c) whereby any debt or demand, or any part of debt or demand, is acknowledged to have been satisfied or discharged; or
+(d) which signifi
+----------------------------------------
+
+9. QUESTION: Define 'Settlement' under the Act and list the purposes for which such a disposition may be made.
+   ORIGINAL ANSWER: Section 2(24) of The Indian Stamp Act, 1899, defines 'settlement' as any non-testamentary disposition, in writing, of moveable or immovable property made for the following purposes:
+(a) in consideration of marriage;
+(b) for the purpose of distributing property of the settler among his family or those for whom he desires to provide, or for the purpose of providing for some person dependent on him; or
+(c) for any religious or charitable purpose.
+It also includes an agreement in writing to make such a disposition and, if not made in writing, any instrument recording the terms of such disposition (e.g., by way of declaration of trust or otherwise).
+   UPDATED ANSWER: The provided legal context does not contain the definition of 'Settlement' under The Indian Stamp Act, 1899, nor does it list the purposes for which such a disposition may be made.
+----------------------------------------
+
+10. QUESTION: What are the general conditions under which instruments become chargeable with stamp duty under the Act?
+   ORIGINAL ANSWER: As per Section 3 of The Indian Stamp Act, 1899, subject to the Act's provisions and Schedule I exemptions, instruments are chargeable with duty if:
+(a) They are mentioned in Schedule I, not previously executed, and executed in India on or after July 1, 1899.
+(b) They are bills of exchange (other than payable on demand) or promissory notes drawn or made out of India on or after July 1, 1899, and accepted, paid, presented for acceptance/payment, endorsed, transferred, or otherwise negotiated in India.
+(c) They are instruments (other than bills of exchange or promissory notes) mentioned in Schedule I, not previously executed, executed out of India on or after July 1, 1899, relate to property situate or matters to be done in India, and are received in India.
+   UPDATED ANSWER: Subject to the provisions of this Act and the exemptions contained in Schedule I, the following instruments shall be chargeable with duty of the amount indicated in that Schedule as the proper duty therefore respectively, that is to say:
+(a) every instrument mentioned in that Schedule which, not having been previously executed by any person, is executed in India on or after the first day of July, 1899;
+(b) every bill of exchange payable otherwise than on demand or promissory note drawn or made out of India on or after that day and accepted or paid, or presented for acceptance or payment, or endorsed, transferred or otherwise negotiated, in India; and
+(c) every instrument (other than a bill of exchange, or promissory note) mentioned in that Schedule, which, not having been previously executed by any person, is executed out of India on or after that day, relates to any property situate, or to any matter or thing done or to be done, in India and is received in I
+----------------------------------------
+
+11. QUESTION: Are there any general exemptions from stamp duty provided in Section 3 of the Act?
+   ORIGINAL ANSWER: Yes, Section 3 of The Indian Stamp Act, 1899, provides two general exemptions:
+(1) Any instrument executed by, or on behalf of, or in favour of, the Government, in cases where, but for this exemption, the Government would be liable to pay the duty chargeable in respect of such instrument.
+(2) Any instrument for the sale, transfer or other disposition (absolutely, by mortgage, or otherwise) of any ship or vessel, or any part, interest, share or property of or in any ship or vessel registered under specific Acts like the Merchant Shipping Act 1894, Act XIX of 1838, or the Indian Registration of Ships Act, 1841 (as amended).
+   UPDATED ANSWER: The provided legal context does not contain the general exemptions from stamp duty provided in Section 3 of The Indian Stamp Act, 1899.
+----------------------------------------
+
+12. QUESTION: A company executes a contract for sale of goods in London, which is then received in India for performance. Is this contract chargeable with stamp duty under the Indian Stamp Act, 1899?
+   ORIGINAL ANSWER: Assuming the contract for sale of goods is an 'instrument' mentioned in Schedule I and not a bill of exchange or promissory note, then yes, it would be chargeable with duty. As per Section 3(c) of The Indian Stamp Act, 1899, an instrument (other than a bill of exchange or promissory note) executed out of India on or after July 1, 1899, which relates to any property situate, or to any matter or thing done or to be done, in India, and is received in India, is chargeable with duty. Since the contract relates to goods (property) and is received in India, it would attract stamp duty.
+   UPDATED ANSWER: The provided legal context does not contain Section 3(c) of The Indian Stamp Act, 1899, which defines the conditions under which instruments executed out of India become chargeable with stamp duty upon receipt in India.
+----------------------------------------
+
+13. QUESTION: A State Government enters into a lease agreement for office premises. Is this lease agreement subject to stamp duty under the Indian Stamp Act, 1899?
+   ORIGINAL ANSWER: No, generally it would not be subject to stamp duty. Section 3, proviso (1) of The Indian Stamp Act, 1899, exempts 'any instrument executed by, or on behalf of, or in favour of, the Government in cases where, but for this exemption, the Government would be liable to pay the duty chargeable in respect of such instrument.' Since the State Government is a party to the lease and would ordinarily be liable for the duty (as a lessee, per Section 29(c)), this instrument would be exempt.
+   UPDATED ANSWER: The provided legal context does not contain the general exemptions from stamp duty under Section 3 of The Indian Stamp Act, 1899, nor does it contain Section 29(c) regarding liability for duty.
+----------------------------------------
+
+14. QUESTION: Can the Central Government reduce stamp duty on a conveyance deed for immovable property?
+   ORIGINAL ANSWER: No, the Central Government generally cannot reduce stamp duty on a conveyance deed for immovable property. As per Section 9(2)(b) of The Indian Stamp Act, 1899, the power to reduce or remit stamp duty, save for specific instruments listed in Section 9(2)(a) (which primarily relate to financial instruments falling under the Union List, Entry 96), rests with the 'State Government'. Stamp duty on conveyance of immovable property typically falls under the State List (Entry 63 of List II, Seventh Schedule), making it a matter for the respective State Government to regulate.
+   UPDATED ANSWER: No, the Central Government generally cannot reduce stamp duty on a conveyance deed for immovable property. As per Section 9(2)(b) of The Indian Stamp Act, 1899, the power to reduce or remit stamp duty, save for specific instruments listed in Section 9(2)(a) (which primarily relate to financial instruments falling under the Union List, Entry 96), rests with the 'State Government'. Stamp duty on conveyance of immovable property typically falls under the State List (Entry 63 of List II, Seventh Schedule), making it a matter for the respective State Government to regulate.
+----------------------------------------
+
+15. QUESTION: A person executes a document on paper bearing an impressed stamp, but the writing is done in such a way that the stamp is partially covered and could potentially be used for another instrument. What is the legal implication of this action?
+   ORIGINAL ANSWER: This action contravenes Section 13 of The Indian Stamp Act, 1899, which requires that 'Every instrument written upon paper stamped with an impressed stamp shall be written in such manner that the stamp may appear on the face of the instrument and cannot be used for or applied to any other instrument.'
+
+As per Section 15 of the Act, 'Every instrument written in contravention of section 13 or section 14 shall be deemed to be unstamped.' Therefore, the document would be legally considered unstamped, which can lead to it being inadmissible in evidence and subject to penalties under the Act.
+   UPDATED ANSWER: This action contravenes Section 13 of The Indian Stamp Act, 1899, which requires that 'Every instrument written upon paper stamped with an impressed stamp shall be written in such manner that the stamp may appear on the face of the instrument and cannot be used for or applied to any other instrument.'
+----------------------------------------
+
+16. QUESTION: A mortgage deed is executed, and subsequently, a release deed for that mortgage is prepared. The stamp duty on the release deed depends on whether the original mortgage deed was duly stamped. How can the payment of duty on the mortgage deed be officially recorded on the release deed?
+   ORIGINAL ANSWER: This situation is covered by Section 16 of The Indian Stamp Act, 1899, which deals with 'Denoting duty'. Where the duty with which an instrument (like the release deed) is chargeable, or its exemption from duty, depends on the duty actually paid in respect of another instrument (the mortgage deed), the payment of such last-mentioned duty can be denoted upon the first-mentioned instrument (the release deed). This is done by making a written application to the Collector for that purpose, and upon production of both instruments. The Collector will then denote the payment by endorsement under his hand or in any other manner prescribed by the State Government rules.
+   UPDATED ANSWER: This situation is covered by Section 16 of The Indian Stamp Act, 1899, which deals with 'Denoting duty'. Where the duty with which an instrument (like the release deed) is chargeable, or its exemption from duty, depends on the duty actually paid in respect of another instrument (the mortgage deed), the payment of such last-mentioned duty can be denoted upon the first-mentioned instrument (the release deed). This is done by making a written application to the Collector for that purpose, and upon production of both instruments. The Collector will then denote the payment by endorsement under his hand or in any other manner prescribed by the State Government rules.
+----------------------------------------
+
+17. QUESTION: A property sale deed was executed in India two months ago but was not stamped. Can the Collector now certify it as duly stamped under Section 32 after adjudication?
+   ORIGINAL ANSWER: No, the Collector cannot certify this instrument as duly stamped under Section 32. The proviso (a) to Section 32(3) of The Indian Stamp Act, 1899, explicitly states that nothing in this section shall authorize the Collector to endorse 'any instrument executed or first executed in India and brought to him after the expiration of one month from the date of its execution or first execution, as the case may be.' Since the deed was executed two months ago, it falls outside this one-month window for adjudication and certification for instruments executed in India.
+   UPDATED ANSWER: No, the Collector cannot certify this instrument as duly stamped under Section 32. The proviso (a) to Section 32(3) of The Indian Stamp Act, 1899, explicitly states that nothing in this section shall authorize the Collector to endorse 'any instrument executed or first executed in India and brought to him after the expiration of one month from the date of its execution or first execution, as the case may be.' Since the deed was executed two months ago, it falls outside this one-month window for adjudication and certification for instruments executed in India.
+----------------------------------------
+
+18. QUESTION: A contract is formed through a series of letters. If only one of these letters bears the proper stamp, is the entire contract considered duly stamped? Reference the relevant provision.
+   ORIGINAL ANSWER: Yes, under Section 35(c) of The Indian Stamp Act, 1899, where a contract or agreement of any kind is effected by correspondence consisting of two or more letters, and any one of the letters bears the proper stamp, the entire contract or agreement shall be deemed to be duly stamped. This provision simplifies the stamping requirement for contracts formed through fragmented correspondence.
+   UPDATED ANSWER: Yes, under Section 35(c) of The Indian Stamp Act, 1899, where a contract or agreement of any kind is effected by correspondence consisting of two or more letters, and any one of the letters bears the proper stamp, the entire contract or agreement shall be deemed to be duly stamped. This provision simplifies the stamping requirement for contracts formed through fragmented correspondence.
+----------------------------------------
+
+19. QUESTION: Under what specific circumstances can an unstamped instrument be admitted in a Criminal Court, and what are the exceptions?
+   ORIGINAL ANSWER: Section 35(d) of The Indian Stamp Act, 1899, provides that nothing contained in the section shall prevent the admission of any instrument in evidence in proceedings in a Criminal Court. However, there are specific exceptions: this allowance does not apply to proceedings under Chapter XII (Disputes as to Immovable Property) or Chapter XXXVI (Maintenance of Wives, Children and Parents) of the Code of Criminal Procedure, 1898. For all other criminal proceedings, an unstamped instrument can be admitted.
+   UPDATED ANSWER: Section 35(d) of The Indian Stamp Act, 1899, provides that nothing contained in the section shall prevent the admission of any instrument in evidence in proceedings in a Criminal Court. However, there are specific exceptions: this allowance does not apply to proceedings under Chapter XII (Disputes as to Immovable Property) or Chapter XXXVI (Maintenance of Wives, Children and Parents) of the Code of Criminal Procedure, 1898. For all other criminal proceedings, an unstamped instrument can be admitted.
+----------------------------------------
+
+20. QUESTION: Can an instrument executed by or on behalf of the Government, or one bearing a Collector's certificate under Section 32, be admitted in evidence even if it appears to be unstamped or improperly stamped?
+   ORIGINAL ANSWER: Yes, Section 35(e) of The Indian Stamp Act, 1899, explicitly states that nothing in the section shall prevent the admission of any instrument in any Court when such instrument has been executed by or on behalf of the Government. Additionally, instruments bearing the certificate of the Collector as provided by Section 32 (Certificate by Collector) or any other provision of the Act are also admissible. This provides an exemption for government instruments and those already certified by the Collector as duly stamped.
+   UPDATED ANSWER: Yes, Section 35(e) of The Indian Stamp Act, 1899, explicitly states that nothing in the section shall prevent the admission of any instrument in any Court when such instrument has been executed by or on behalf of the Government. Additionally, instruments bearing the certificate of the Collector as provided by Section 32 (Certificate by Collector) or any other provision of the Act are also admissible. This provides an exemption for government instruments and those already certified by the Collector as duly stamped.
+----------------------------------------
+
+21. QUESTION: Does Section 47 absolve the original person liable for stamping a bill or promissory note from any penalties if the recipient stamps it?
+   ORIGINAL ANSWER: No, Section 47 of The Indian Stamp Act, 1899, explicitly states in its proviso that 'nothing herein contained shall relieve any person from any penalty or proceeding to which he may be liable in relation to such bill, or note.' While the section allows the recipient to validate the instrument for payment by affixing and cancelling the stamp, it does not absolve the original party who was responsible for stamping from any penalties or legal proceedings for their initial failure to duly stamp the instrument.
+   UPDATED ANSWER: The provided context does not contain Section 47, which is necessary to verify whether it absolves the original person liable for stamping from any penalties.
+----------------------------------------
+
+22. QUESTION: Under Section 49(d), what are some reasons an allowance can be claimed for a stamp on an *executed* instrument?
+   ORIGINAL ANSWER: Under Section 49(d) of The Indian Stamp Act, 1899, an allowance can be claimed for a stamp on an *executed* instrument for various reasons, including:
+1.  It was later found to be absolutely void in law from the beginning.
+2.  It was found unfit, due to error or mistake, for its originally intended purpose.
+3.  It could not be completed as intended due to the death or refusal of a necessary party to execute it.
+4.  It is incomplete and insufficient for its purpose due to the want of execution by a material party and their inability or refusal to sign.
+5.  It totally fails its intended purpose due to the refusal of any person to act under it, or to advance money secured by it, or non-acceptance of an office granted by it.
+6.  It becomes useless because the transaction was effected by another duly stamped instrument between the same parties of not less value.
+7.  It was deficient in value, and the transaction was effected by another duly stamped instrument between the same parties of not less value.
+8.  It was inadvertently and undesignedly spoiled, and another instrument for the same purpose between the same parties is executed and duly stamped. 
+In all these cases, for an executed instrument, no legal proceeding must have commenced where the instrument could have been given in evidence, and the instrument must be given up for cancellation.
+   UPDATED ANSWER: Under Section 49(d) of The Indian Stamp Act, 1899, an allowance can be claimed for a stamp on an executed instrument which:
+1. has been afterwards found to be absolutely void in law from the beginning:
+2. has been afterwards found unfit, by reason of any error or mistake therein, for the purpose originally intended:
+3. by reason of the death of any person by whom it is necessary that it should be executed, without having executed the same, or of the refusal of any such person to execute the same, cannot be completed so as to effect the intended transaction in the form proposed:
+4. for want of the execution thereof by some material party, and his inability or refusal to sign the same, is in fact incomplete and insufficient for the purpose for which it was intended:
+5. by reason of the refusal of any person to act under the same, or to advance any money intended to be thereby secured, or by the refusal or non-acceptance of any office thereby granted, totally fails of the intended purpose:
+6. becomes useless in consequence of the transaction intended to be t
+----------------------------------------
+
+23. QUESTION: What is the significance of the 'Explanation' in Section 49 regarding the Collector's certificate under Section 32?
+   ORIGINAL ANSWER: The 'Explanation' in Section 49 of The Indian Stamp Act, 1899, clarifies that 'The certificate of the Collector under section 32 that the full duty with which an instrument is chargeable, has been paid is an impressed stamp within the meaning of this section.' This means that if an instrument has been certified by the Collector under Section 32 as having paid the full duty, that certification itself is treated as equivalent to an impressed stamp for the purpose of claiming allowances under Section 49. This ensures that instruments whose duty has been adjudicated and paid, even if not through a physical impressed stamp, are eligible for allowance if they meet the 'spoiled' criteria.
+   UPDATED ANSWER: The provided context does not contain the 'Explanation' in Section 49 regarding the Collector's certificate under Section 32.
+----------------------------------------
+
+24. QUESTION: An instrument was executed on a duly stamped paper, but it was later found to be legally void from the beginning. What is the time limit for applying for an allowance for the spoiled stamp?
+   ORIGINAL ANSWER: This scenario falls under Section 49(d)(1) (executed instrument found absolutely void in law). According to Section 50(3) of The Indian Stamp Act, 1899, the application for relief must be made within six months after the date of the instrument, or, if it is not dated, within six months after the execution thereof by the person by whom it was first or alone executed. Additionally, for an executed instrument, the proviso to Section 49(d) requires that no legal proceeding has been commenced in which the instrument could or would have been given or offered in evidence, and that the instrument is given up to be cancelled.
+   UPDATED ANSWER: This scenario falls under Section 49(d)(1) (executed instrument found absolutely void in law). According to Section 50(3) of The Indian Stamp Act, 1899, the application for relief must be made within six months after the date of the instrument, or, if it is not dated, within six months after the execution thereof by the person by whom it was first or alone executed.
+----------------------------------------
+
+25. QUESTION: What is the unique aspect of the time limit for claiming allowance for printed forms no longer required by corporations under Section 51, compared to other allowance provisions?
+   ORIGINAL ANSWER: The unique aspect of Section 51 of The Indian Stamp Act, 1899, is that the Chief Controlling Revenue-authority or the Collector (if empowered) may make allowance for stamped papers used for printed forms by bankers or incorporated companies *without limit of time*. This is a significant departure from other allowance provisions like Section 50 (which specifies 2 or 6 months) and Section 52 (6 months), recognizing the specific needs of large organizations that may hold significant stocks of pre-stamped forms that become obsolete due to business or legal changes.
+   UPDATED ANSWER: The unique aspect of Section 51 of The Indian Stamp Act, 1899, is that the Chief Controlling Revenue-authority or the Collector (if empowered) may make allowance for stamped papers used for printed forms by bankers or incorporated companies without limit of time. This is a significant departure from other allowance provisions like Section 50 (which specifies 2 or 6 months), recognizing the specific needs of large organizations that may hold significant stocks of pre-stamped forms that become obsolete due to business or legal changes.
+----------------------------------------
+
+26. QUESTION: How many judges of the High Court are required to decide a case referred under Section 57, and what happens in case of a difference of opinion?
+   ORIGINAL ANSWER: Under Section 57(2) of The Indian Stamp Act, 1899, every such case referred to the High Court shall be decided by not less than three Judges of the High Court to which it is referred. In case of a difference of opinion among these judges, the opinion of the majority shall prevail. This ensures that complex or doubtful stamp duty matters receive a thorough and authoritative judicial determination.
+   UPDATED ANSWER: Every such case shall be decided by not less than three Judges of the High Court to which it is.
+----------------------------------------
+
+27. QUESTION: What is the purpose of Section 60, and how does it ensure consistency in stamp duty adjudication across different levels of courts?
+   ORIGINAL ANSWER: The purpose of Section 60 of The Indian Stamp Act, 1899, is to provide a mechanism for subordinate courts to seek clarification from the High Court on complex stamp duty issues, particularly regarding the application of Section 35(a) (admissibility upon payment of duty and penalty). By requiring references to be made through superior courts (e.g., District Court), it ensures that doubtful points are properly framed and filtered, and that the High Court's decision on a specific point of law or duty assessment is then binding on the referring court and, by extension, other subordinate courts. This promotes consistency and uniformity in the application of stamp law across the judicial hierarchy, preventing disparate interpretations at lower levels.
+   UPDATED ANSWER: The provided context does not contain information about the purpose of Section 60 or how it ensures consistency in stamp duty adjudication across different levels of courts.
+----------------------------------------
+
+28. QUESTION: A company issues a share-warrant without it being duly stamped. Who is liable for the penalty, and what is the maximum fine?
+   ORIGINAL ANSWER: Under Section 62(2) of The Indian Stamp Act, 1899, if a share-warrant is issued without being duly stamped, the company issuing the same is punishable with a fine. Additionally, every person who, at the time when it is issued, is the managing director or secretary or other principal officer of the company, is also punishable with a fine. The maximum fine for this offense is five hundred rupees.
+   UPDATED ANSWER: The provided context does not contain sufficient information to answer this question regarding Section 62(2).
+----------------------------------------
+
+29. QUESTION: When do rules made under The Indian Stamp Act, 1899, become effective, and what is their legal status upon publication?
+   ORIGINAL ANSWER: Under Section 76(1) of The Indian Stamp Act, 1899, all rules made under this Act shall be published in the Official Gazette. Section 76(2) then clarifies their legal status: all rules published as required by this section shall, upon such publication, have effect as if enacted by this Act. This means that once published in the Official Gazette, these rules carry the same legal force and authority as if they were part of the Act itself. Additionally, Section 76(3) requires every rule made by the State Government to be laid, as soon as may be after it is made, before the State Legislature.
+   UPDATED ANSWER: All rules made under this Act shall be published in the Official Gazette. All rules published as required by this section shall, upon such publication, have effect as if enacted by this Act. Every rule made by the State Government under this Act shall be laid, as soon as may be after it is made, before the State Legislature.
+----------------------------------------
+
+30. QUESTION: What is the purpose of Section 76A, and what specific powers can be delegated by the State Government and the Chief Controlling Revenue-authority?
+   ORIGINAL ANSWER: The purpose of Section 76A of The Indian Stamp Act, 1899, is to allow for the delegation of certain powers to facilitate administrative efficiency. The State Government may, by notification in the Official Gazette, delegate:
+(a) All or any of the powers conferred on it by sections 2(9) (definition of 'Collector'), 33(3)(b) (impounding by certain officers), 70(1) (sanction for prosecution), 74 (rules for stamp sale), and 78 (translation of Act) to the Chief Controlling Revenue-authority.
+(b) All or any of the powers conferred on the Chief Controlling Revenue-authority by sections 45(1) & (2) (refund of penalty/excess duty), 56(1) (control over Collector), and 70(2) (stay/compound prosecution) to such subordinate Revenue-authority as may be specified in the notification. This allows for a tiered delegation of authority within the revenue administration.
+   UPDATED ANSWER: The State Government may, by notification in the Official Gazette, delegate–– (a) all or any of the powers conferred on it by sections 2(9), 33(3), (b), 70(1), 74 and 78 to the Chief Controlling Revenue-authority; and (b) all or any of the powers conferred on the Chief Controlling Revenue-authority by sections 45 (1), (2), 56 (1) and 70 (2) to such subordinate Revenue-authority as may be specified in the notification.
+----------------------------------------
+
+31. QUESTION: Does The Indian Stamp Act, 1899, affect the duties chargeable under any enactment relating to court-fees? Reference the relevant section.
+   ORIGINAL ANSWER: No, The Indian Stamp Act, 1899, does not affect the duties chargeable under any enactment relating to court-fees. Section 77 of the Act explicitly states: 'Nothing in this Act contained shall be deemed to affect the duties chargeable under any enactment for the time being in force relating to court-fee.' This is a saving clause that clarifies that the Stamp Act deals with duties on instruments for transactions, while court-fees are separate charges for initiating or continuing legal proceedings, and the two are distinct and operate independently.
+   UPDATED ANSWER: No, The Indian Stamp Act, 1899, does not affect the duties chargeable under any enactment relating to court-fees. 'Nothing in this Act contained shall be deemed to affect the duties chargeable under any enactment for the time being in force relating to court-fee.'
+----------------------------------------
+
+32. QUESTION: What is the legal implication of Section 77A regarding stamps in denominations of annas?
+   ORIGINAL ANSWER: Section 77A of The Indian Stamp Act, 1899, is a saving provision that addresses the transition to decimal currency. It states that 'All stamps in denominations of annas four or multiples thereof shall be deemed to be stamps of the value of twenty-five naye paise or, as the case may be, multiples thereof and shall, accordingly, be valid for all the purposes of this Act.' The legal implication is that even after the introduction of naye paise, older stamps denominated in annas (like 4 annas, 8 annas, 12 annas, 16 annas/1 rupee) remained legally valid for stamp duty purposes, with their value converted to the new decimal currency (e.g., 4 annas became 25 naye paise, 8 annas became 50 naye paise, etc.). This ensured a smooth transition without rendering existing stamps obsolete.
+   UPDATED ANSWER: All stamps in denominations of annas four or multiples thereof shall be deemed to be stamps of the value of twenty-five naye paise or, as the case may be, multiples thereof and shall, accordingly, be valid for all the purposes of this Act.
+----------------------------------------
+
+33. QUESTION: What is the obligation of every State Government regarding the translation and sale of The Indian Stamp Act, 1899?
+   ORIGINAL ANSWER: Section 78 of The Indian Stamp Act, 1899, places an obligation on every State Government to make provision for the sale of translations of this Act in the principal vernacular languages of the territories administered by it. The section also specifies a maximum price for these translations: 'a price not exceeding twenty-five naye paise per copy.' The purpose of this provision is to ensure that the public, particularly those who may not be proficient in English, can access and understand the provisions of the Stamp Act, which directly impacts their transactions and legal documents.
+   UPDATED ANSWER: Every State Government shall make provision for the sale of translations of this Act in the principal vernacular languages of the territories administered by it at a price not exceeding twenty-five naye paise per copy.
+----------------------------------------
+
+SUMMARY
+------------------------------------------------------------
+Total missing questions: 16
+Total unverifiable questions: 33
+Total actions needed: 49
+
+📝 Please review the above sections and update the verifier file accordingly.

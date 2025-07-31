@@ -1,0 +1,161 @@
+UPDATE FILE FOR: Sales of Goods Act, 1930
+Generated on: 2025-07-31 01:27:41
+================================================================================
+
+SECTION 1: MISSING QUESTIONS (Need to be added to verifier)
+------------------------------------------------------------
+These questions are needed to be verified. Check each question and its answer thoroughly and verify if the answers are accurate.
+ACTION: Give the question numbers which needs an update to their answers 
+
+1. QUESTION: What constitutes 'goods' under the Sales of Goods Act, 1930? Provide examples of what is included and excluded.
+   ANSWER: Section 2(7) defines 'goods' as every kind of moveable property other than actionable claims and money. It specifically includes stock and shares, growing crops, grass, and things attached to or forming part of the land which are agreed to be severed before sale or under the contract of sale.
+
+Examples of included goods: a car, furniture, shares in a company, a standing timber agreed to be cut and removed before sale, harvested crops.
+Examples of excluded items: a debt (actionable claim), currency notes (money), immovable property (unless parts are agreed to be severed).
+----------------------------------------
+
+2. QUESTION: Explain the 'buyer in possession' rule under Section 30(2).
+   ANSWER: Section 30(2) addresses the scenario where a person, having bought or agreed to buy goods, obtains, with the consent of the seller, possession of the goods or the documents of title to the goods. If this person (or a mercantile agent acting for them) delivers or transfers the goods or documents of title under any sale, pledge, or other disposition to a person who receives them in good faith and without notice of any lien or other right of the original seller, such delivery or transfer shall have effect as if the original seller's lien or right did not exist. This protects the subsequent bona fide transferee, even if the original buyer had not yet paid the full price.
+----------------------------------------
+
+3. QUESTION: Can implied warranties or conditions as to quality or fitness be established by trade usage or be overridden by express terms?
+   ANSWER: Yes, Section 16(3) states that an implied warranty or condition as to quality or fitness for a particular purpose may be annexed by the usage of trade. Furthermore, Section 16(4) clarifies that an express warranty or condition does not negative a warranty or condition implied by this Act unless inconsistent therewith. This means express terms can override implied ones if there's a conflict, but otherwise, implied terms still apply.
+----------------------------------------
+
+4. QUESTION: What is the impact of a buyer's examination of goods on the implied condition of merchantable quality?
+   ANSWER: The proviso to Section 16(2) states that if the buyer has examined the goods, there shall be no implied condition as regards defects which such examination ought to have revealed. This means the buyer cannot claim a breach of merchantable quality for defects that a reasonable examination would have uncovered.
+----------------------------------------
+
+5. QUESTION: Who is considered an 'insolvent' person under the Act?
+   ANSWER: Section 2(8) defines an 'insolvent' person as someone who has ceased to pay his debts in the ordinary course of business, or cannot pay his debts as they become due, whether he has committed an act of insolvency or not. This definition is crucial for the unpaid seller's rights, such as the right of stoppage in transit (Section 50).
+----------------------------------------
+
+6. QUESTION: What does 'price' and 'property' mean in the context of the Sale of Goods Act?
+   ANSWER: As per Section 2 of the Act:
+(10) 'price' means the money consideration for a sale of goods.
+(11) 'property' means the general property in goods, and not merely a special property. 'General property' refers to the absolute ownership of the goods, while 'special property' might refer to a limited interest, such as that of a bailee or pledgee. The transfer of general property is the essence of a sale (Section 4).
+----------------------------------------
+
+SECTION 2: UNVERIFIABLE QUESTIONS (Need to be updated)
+------------------------------------------------------------
+Now, these questions couldn't be verified. Check if the original answer is correct or if the updated answer is more accurate or the question requires a new answer.
+ACTION: Give the question numbers which needs an update to their answers or a new answer.
+
+1. QUESTION: Why is the commencement date of the Sale of Goods Act, 1930, important for legal practitioners?
+   ORIGINAL ANSWER: The commencement date (July 1, 1930) is crucial for legal practitioners because it determines the applicability of the Act to contracts. Any contract for the sale of goods entered into before this date would be governed by the previous laws in force (e.g., relevant sections of the Indian Contract Act, 1872), while contracts made on or after this date fall under the provisions of the Sale of Goods Act, 1930. This is reinforced by Section 66(1)(a) which saves rights, titles, interests, obligations, or liabilities acquired, accrued, or incurred before the commencement of the Act.
+   UPDATED ANSWER: The commencement date (July 1, 1930) is crucial for legal practitioners because it determines the applicability of the Act to contracts. Any contract for the sale of goods entered into before this date would be governed by the previous laws in force (e.g., relevant sections of the Indian Contract Act, 1872), while contracts made on or after this date fall under the provisions of the Sale of Goods Act, 1930. This is reinforced by Section 66(1)(a) which saves rights, titles, interests, obligations, or liabilities acquired, accrued, or incurred before the commencement of the Act.
+----------------------------------------
+
+2. QUESTION: Explain the terms 'future goods' and 'specific goods' with examples.
+   ORIGINAL ANSWER: As per Section 2 of the Act:
+(6) 'future goods' means goods to be manufactured or produced or acquired by the seller after the making of the contract of sale. For example, a contract to sell the wheat crop from a farmer's field that is yet to be harvested is a contract for future goods.
+(14) 'specific goods' means goods identified and agreed upon at the time a contract of sale is made. For example, a contract to sell a particular painting by a famous artist, identified by its title and artist, is a contract for specific goods. (Also referenced in Section 6).
+   UPDATED ANSWER: 'specific goods' means goods identified and agreed upon at the time a contract of sale is made.
+----------------------------------------
+
+3. QUESTION: What is a 'mercantile agent', and why is this definition important in the context of sales?
+   ORIGINAL ANSWER: Section 2(9) defines a 'mercantile agent' as a mercantile agent having in the customary course of business as such agent authority either to sell goods, or to consign goods for the purposes of sale, or to buy goods, or to raise money on the security of goods.
+
+This definition is important because, under certain circumstances, a sale by a mercantile agent who is not the owner can pass a valid title to a buyer, even if the agent was not expressly authorized by the owner to sell. This is an exception to the general rule of *nemo dat quod non habet* (no one can give what they don't have), as seen in Section 27 and Section 30.
+   UPDATED ANSWER: The definition of a mercantile agent is important because, under certain circumstances, a sale by a mercantile agent who is not the owner can pass a valid title to a buyer, even if the agent was not expressly authorized by the owner to sell. This is an exception to the general rule of title transfer, as seen in Section 27 and Section 30.
+----------------------------------------
+
+4. QUESTION: Provide an example where a provision of the Indian Contract Act, 1872, would apply to a contract of sale, and an example where it would not due to inconsistency with the Sale of Goods Act.
+   ORIGINAL ANSWER: Example of application: If a contract for the sale of goods is entered into under undue influence or misrepresentation, the provisions of the Indian Contract Act, 1872, relating to voidable contracts (e.g., Section 19 or 19A) would apply, allowing the aggrieved party to rescind the contract. This is consistent with the Sale of Goods Act, which does not specifically deal with these aspects of contract formation.
+
+Example of non-application due to inconsistency: The Indian Contract Act, 1872, generally deals with contracts for goods, but it does not have specific provisions for the transfer of property in goods or the rights of an unpaid seller (like lien or stoppage in transit). These specific aspects are exclusively governed by the Sale of Goods Act (e.g., Sections 18-26 for property transfer, Sections 45-54 for unpaid seller's rights). In such cases, the express provisions of the Sale of Goods Act prevail over any general principles that might be inferred from the Contract Act.
+   UPDATED ANSWER: Example of application: When the seller of goods has obtained possession thereof under a contract voidable under section 19 or section 19A of the Indian Contract Act, 1872, but the contract has not been rescinded at the time of the sale, the buyer acquires a good title to the goods, provided he buys them in good faith and without notice of the seller's defect of title. The context does not provide an example where a provision of the Indian Contract Act, 1872, would not apply due to inconsistency with the Sale of Goods Act.
+----------------------------------------
+
+5. QUESTION: A farmer agrees to sell his entire harvest of apples, which are still growing on the trees, to a buyer. Is this a 'sale' or an 'agreement to sell'? When would it convert?
+   ORIGINAL ANSWER: This would initially be an 'agreement to sell'. The apples are 'future goods' (Section 2(6)) and are not yet in a 'deliverable state' (Section 2(3)) or 'ascertained' (Section 18). The transfer of property is contingent on the apples being harvested, possibly graded, and made ready for delivery. It would convert into a 'sale' when the apples are harvested, ascertained, put into a deliverable state, and the conditions for transfer of property are fulfilled, typically when they are unconditionally appropriated to the contract with the buyer's assent (Section 23) or when the parties intend the property to pass (Section 19). Until then, it remains an agreement to sell as per Section 4(3) and Section 6(3).
+   UPDATED ANSWER: This would initially be an 'agreement to sell'. The apples are 'future goods' (Section 6(1)). Where the transfer of the property in the goods is to take place at a future time or subject to some condition thereafter to be fulfilled, the contract is called an agreement to sell (Section 4(3)). Also, where a contract of sale purports to effect a present sale of future goods, the contract operates as an agreement to sell the goods (Section 6(3)). It would convert into a 'sale' when the time elapses or the conditions are fulfilled subject to which the property in the goods is to be transferred (Section 4(4)), and when the parties intend the property to pass (Section 19).
+----------------------------------------
+
+6. QUESTION: What are the legal implications of a contract being classified as a 'sale' versus an 'agreement to sell'?
+   ORIGINAL ANSWER: The classification has significant legal implications, primarily concerning risk and remedies:
+
+1.  **Risk of Loss (Section 26):** In a 'sale', the risk of loss generally passes with the property to the buyer, even if delivery hasn't occurred. In an 'agreement to sell', the goods remain at the seller's risk until property passes.
+2.  **Insolvency:** If the seller becomes insolvent in a 'sale', the buyer can claim the goods from the seller's official receiver/assignee. In an 'agreement to sell', the buyer can only claim damages, not the goods themselves, as property has not passed.
+3.  **Remedies for Breach (Sections 55, 56, 57):** In a 'sale', if the buyer wrongfully refuses to pay, the seller can sue for the price (Section 55(1)). In an 'agreement to sell', the seller can generally only sue for damages for non-acceptance (Section 56), unless the price is payable on a day certain irrespective of delivery (Section 55(2)). Conversely, if the seller defaults in a 'sale', the buyer can sue for damages for non-delivery (Section 57) or specific performance for specific goods (Section 58). In an 'agreement to sell', the buyer's remedies are similar for non-delivery, but specific performance is less likely unless the goods are unique.
+   UPDATED ANSWER: The classification has legal implications concerning remedies for breach. In a 'sale', where the property in the goods has passed to the buyer and the buyer wrongfully neglects or refuses to pay for the goods, the seller may sue him for the price of the goods (Section 55(1)). Where the price is payable on a day certain irrespective of delivery, the seller may sue for the price even if the property in the goods has not passed and the goods have not been appropriated to the contract (Section 55(2)). Additionally, in the case of a sale, the seller has a right to sell the goods, and in the case of an agreement to sell, the seller will have a right to sell the goods at the time when the property is to pass.
+----------------------------------------
+
+7. QUESTION: Can a contract of sale be formed purely through the conduct of the parties without any explicit verbal or written agreement? Provide an example.
+   ORIGINAL ANSWER: Yes, Section 5(2) explicitly states that a contract of sale 'may be implied from the conduct of the parties'. For example, if a customer picks up an item in a self-service store, takes it to the cashier, and the cashier scans it and accepts payment, a contract of sale is implied by their actions, even without any verbal negotiation or written agreement. The act of picking up the item is an implied offer to buy, and the cashier's action of scanning and accepting payment is an implied acceptance.
+   UPDATED ANSWER: Yes, a contract of sale may be implied from the conduct of the parties (Section 5(2)).
+----------------------------------------
+
+8. QUESTION: When is there an implied condition that goods shall be of 'merchantable quality'?
+   ORIGINAL ANSWER: Section 16(2) states that there is an implied condition that the goods shall be of merchantable quality where goods are bought by description from a seller who deals in goods of that description (whether he is the manufacturer or producer or not).
+   UPDATED ANSWER: The provided context does not fully state the conditions under which there is an implied condition that goods shall be of 'merchantable quality', as the relevant sentence is incomplete.
+----------------------------------------
+
+9. QUESTION: What is 'appropriation' in the context of unascertained or future goods, and when does property pass through it?
+   ORIGINAL ANSWER: Section 23(1) defines 'appropriation' as the unconditional setting aside or earmarking of goods of the contracted description and in a deliverable state to the contract. Property in unascertained or future goods passes to the buyer when such goods are unconditionally appropriated to the contract, either by the seller with the assent of the buyer or by the buyer with the assent of the seller. This assent may be express or implied, and can be given either before or after the appropriation is made.
+   UPDATED ANSWER: The context states that where there is a contract for the sale of unascertained or future goods by description and goods of that description and in a deliverable state are unconditionally appropriated to the contract, either by the seller with the assent of the buyer or by the buyer with the assent of the seller, the property in the goods thereupon passes to the buyer. Such assent may be express or implied, and may be given either before or after the appropriation is made.
+----------------------------------------
+
+10. QUESTION: What happens if a seller transmits a bill of exchange along with a bill of lading to the buyer, and the buyer wrongfully retains the bill of lading without honoring the bill of exchange?
+   ORIGINAL ANSWER: Section 25(3) states that if the seller draws on the buyer for the price and transmits to the buyer the bill of exchange together with the bill of lading (or railway receipt) to secure acceptance or payment, the buyer is bound to return the bill of lading if they do not honour the bill of exchange. If the buyer wrongfully retains the bill of lading or railway receipt, the property in the goods does not pass to him. This reinforces the seller's reservation of the right of disposal until payment or acceptance.
+   UPDATED ANSWER: The provided context is incomplete and does not fully support the answer regarding the consequences of a buyer wrongfully retaining a bill of lading without honoring the bill of exchange.
+----------------------------------------
+
+11. QUESTION: Who bears the expenses of putting goods into a deliverable state, unless otherwise agreed?
+   ORIGINAL ANSWER: Section 36(5) states that unless otherwise agreed, the expenses of and incidental to putting the goods into a deliverable state shall be borne by the seller.
+   UPDATED ANSWER: The provided legal context does not specify who bears the expenses of putting goods into a deliverable state.
+----------------------------------------
+
+12. QUESTION: What is the seller's obligation regarding insurance notice when goods are sent by sea transit?
+   ORIGINAL ANSWER: Section 39(3) requires that unless otherwise agreed, where goods are sent by the seller to the buyer by a route involving sea transit, in circumstances where it is usual to insure, the seller shall give such notice to the buyer as may enable him to insure them during their sea transit. If the seller fails to do so, the goods shall be deemed to be at his risk during such sea transit.
+   UPDATED ANSWER: The provided context does not contain sufficient information to answer this question.
+----------------------------------------
+
+13. QUESTION: Provide three scenarios where the transit of goods is deemed to be at an end, as per Section 51.
+   ORIGINAL ANSWER: Section 51 provides several scenarios where transit ends:
+1.  **Buyer takes delivery early:** If the buyer or his agent obtains delivery of the goods before their arrival at the appointed destination (Section 51(2)).
+2.  **Carrier acknowledges holding for buyer:** If, after the goods arrive at the appointed destination, the carrier or bailee acknowledges to the buyer or his agent that he holds the goods on his behalf and continues in possession of them as bailee for the buyer (Section 51(3)).
+3.  **Wrongful refusal by carrier:** Where the carrier or other bailee wrongfully refuses to deliver the goods to the buyer or his agent (Section 51(6)).
+   UPDATED ANSWER: Section 51 provides scenarios where transit ends:
+1.  **Buyer takes delivery early:** If the buyer or his agent obtains delivery of the goods before their arrival at the appointed destination (Section 51(2)).
+2.  **Carrier acknowledges holding for buyer:** If, after the goods arrive at the appointed destination, the carrier or other bailee acknowledges to the buyer or his agent that he holds the goods on his behalf and continues in possession of them as bailee for the buyer or his agent (Section 51(3)).
+----------------------------------------
+
+14. QUESTION: When does a re-sale by the seller actually rescind the original contract of sale?
+   ORIGINAL ANSWER: Section 54(4) states that where the seller expressly reserves a right of re-sale in case the buyer should make default, and, on the buyer making default, re-sells the goods, the original contract of sale is thereby rescinded. This is without prejudice to any claim which the seller may have for damages.
+   UPDATED ANSWER: The provided context does not contain information about Section 54(4) or the specific conditions under which a re-sale by the seller rescinds the original contract of sale due to an express reservation of a right of re-sale.
+----------------------------------------
+
+15. QUESTION: A buyer contracts to purchase a rare, antique manuscript. The seller later refuses to deliver it. Can the buyer compel the seller to deliver that specific manuscript, or are they limited to damages?
+   ORIGINAL ANSWER: Given that the manuscript is a rare, antique item, it would likely be considered 'specific or ascertained goods' for which damages would not be an adequate remedy. Therefore, the buyer can apply to the court for specific performance under Section 58. The court, at its discretion, may direct the seller to deliver the specific manuscript, compelling performance of the contract rather than merely awarding damages.
+   UPDATED ANSWER: Given that the manuscript is a rare, antique item, it would likely be considered 'specific or ascertained goods' for which damages would not be an adequate remedy. Therefore, the buyer can apply to the court for specific performance under Section 58. The court, at its discretion, may direct the seller to deliver the specific manuscript, compelling performance of the contract rather than merely awarding damages.
+----------------------------------------
+
+16. QUESTION: A buyer purchases goods under a contract that states, 'All implied warranties and conditions are hereby excluded.' Is this clause valid and enforceable?
+   ORIGINAL ANSWER: Yes, generally such a clause would be valid and enforceable under Section 62, as it constitutes an 'express agreement' to negative implied terms. However, its enforceability might still be subject to other laws, such as the Indian Contract Act (e.g., unconscionable contracts, fraud) or consumer protection laws, which may impose limitations on such exclusion clauses, especially in consumer transactions.
+   UPDATED ANSWER: The provided legal context does not contain information regarding the validity and enforceability of a clause excluding all implied warranties and conditions, nor does it refer to Section 62 or other laws like the Indian Contract Act or consumer protection laws in this regard.
+----------------------------------------
+
+17. QUESTION: What is the effect of 'pretended bidding' by the seller at an auction?
+   ORIGINAL ANSWER: Section 64(6) states that if the seller makes use of pretended bidding to raise the price, the sale is voidable at the option of the buyer. This means the buyer can choose to cancel the contract.
+   UPDATED ANSWER: The provided context does not contain information about the effect of 'pretended bidding' by the seller at an auction or a Section 64(6).
+----------------------------------------
+
+18. QUESTION: How does the Sales of Goods Act address changes in taxes (increase or decrease) after a contract of sale is made?
+   ORIGINAL ANSWER: Section 65 (formerly 64A) addresses this. Unless a different intention appears from the contract:
+(a) **Tax Imposed/Increased:** If a tax (customs, excise, sales/purchase tax) is imposed or increased after the contract, and the seller pays or is liable to pay it, the seller may add the equivalent amount to the contract price and recover it from the buyer.
+(b) **Tax Decreased/Remitted:** If a tax is decreased or remitted after the contract, and the buyer pays or is liable to pay only the decreased tax or no tax, the buyer may deduct the equivalent amount from the contract price and shall not be liable to pay that deduction.
+This applies whether tax was not chargeable at the time of contract or was chargeable (tax-paid goods).
+   UPDATED ANSWER: Section 64A addresses this. Unless a different intention appears from the contract:
+(a) **Tax Imposed/Increased:** If a tax (customs, excise, sales/purchase tax) is imposed or increased after the contract, and the seller pays or is liable to pay it, the seller may add the equivalent amount to the contract price and recover it from the buyer.
+(b) **Tax Decreased/Remitted:** If a tax is decreased or remitted after the contract, and the buyer pays or is liable to pay only the decreased tax or no tax, the buyer may deduct the equivalent amount from the contract price and shall not be liable to pay that deduction.
+This applies whether tax was not chargeable at the time of contract or was chargeable (tax-paid goods).
+----------------------------------------
+
+SUMMARY
+------------------------------------------------------------
+Total missing questions: 6
+Total unverifiable questions: 18
+Total actions needed: 24
+
+📝 Please review the above sections and update the verifier file accordingly.

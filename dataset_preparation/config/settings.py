@@ -11,6 +11,8 @@ load_dotenv()
 
 # === API Keys ===
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+GEMINI_API_KEY2 = os.getenv("GEMINI_API_KEY2")
+GEMINI_API_KEY3 = os.getenv("GEMINI_API_KEY3")
 YOUR_SITE_URL = os.getenv("YOUR_SITE_URL", "<YOUR_SITE_URL>")
 YOUR_SITE_NAME = os.getenv("YOUR_SITE_NAME", "<YOUR_SITE_NAME>")
 
@@ -40,8 +42,10 @@ QNA_GENERATOR_CONFIG = {
 }
 
 VERIFIER_CONFIG = {
+    "max_batch_size": 250000,
     "temperature": 0.1,
-    "max_tokens": 1500
+    "max_tokens": 1500,
+    "max_qna_per_batch": 10
 }
 
 PARAPHRASER_CONFIG = {
@@ -54,7 +58,9 @@ PARAPHRASER_CONFIG = {
 # === LLM Configuration ===
 LLM_CONFIG = {
     "gemini": {
-        "api_key": GEMINI_API_KEY
+        "api_key": GEMINI_API_KEY,
+        "api_key2": GEMINI_API_KEY2,
+        "api_key3": GEMINI_API_KEY3
     }
 }
 
