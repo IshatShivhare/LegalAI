@@ -1,10 +1,11 @@
 """
-Vector Database management for legal sections
+Vector Database management for legal sections with Cross-Encoder Reranking
 """
 from typing import List, Dict, Optional
 import chromadb
 from chromadb.config import Settings
 import re
+from sentence_transformers import CrossEncoder
 
 from vector_db_manager.config.settings import VECTOR_DB_CONFIG, VECTOR_DB_DIR, MAX_DOC_LENGTH
 from vector_db_manager.utils.db_utils import (
@@ -15,11 +16,25 @@ from vector_db_manager.utils.db_utils import (
 )
 
 class VectorDatabase:
-    """Enhanced ChromaDB wrapper for legal sections storage and retrieval"""
+    """Enhanced ChromaDB wrapper for legal sections storage and retrieval with Cross-Encoder reranking"""
     
-    def __init__(self, persist_directory: str = None, collection_name: str = None):
+    def __init__(self, persist_directory: str = None, collection_name: str = None, 
+                 use_reranking: bool = True, cross_encoder_model: str = None):
         self.persist_directory = persist_directory or str(VECTOR_DB_DIR)
         self.collection_name = collection_name or VECTOR_DB_CONFIG["collection_name"]
+        self.use_reranking = use_reranking
+        
+        # Initialize cross-encoder for reranking if enabled
+        self.cross_encoder = None
+        if self.use_reranking:
+            try:
+                cross_encoder_model = cross_encoder_model or VECTOR_DB_CONFIG.get("cross_encoder_model", "cross-encoder/ms-marco-MiniLM-L-6-v2")
+                self.cross_encoder = CrossEncoder(cross_encoder_model)
+                print(f"🔄 Loaded cross-encoder: {cross_encoder_model}")
+            except Exception as e:
+                print(f"⚠️ Failed to load cross-encoder: {e}")
+                print("📋 Falling back to standard retrieval without reranking")
+                self.use_reranking = False
         
         self.client = chromadb.PersistentClient(
             path=self.persist_directory,
@@ -159,16 +174,61 @@ class VectorDatabase:
             print(f"⚠️ Error retrieving schedules for act {act_name}: {e}")
             return []
 
-    def query(self, query: str, n_results: int = None, filter_dict: Dict = None) -> List[Dict]:
-        """Query the vector database for similar sections, including related schedules if present"""
-        n_results = n_results or VECTOR_DB_CONFIG["n_results"]
+    def _rerank_sections(self, query: str, sections: List[Dict]) -> List[Dict]:
+        """Rerank sections using cross-encoder"""
+        if not self.cross_encoder or not sections:
+            return sections
+        
+        try:
+            # Prepare query-document pairs for cross-encoder
+            query_doc_pairs = []
+            for section in sections:
+                # Use title + text for better reranking context
+                doc_text = f"{section.get('title', '')} {section.get('text', '')}"
+                query_doc_pairs.append([query, doc_text])
+            
+            # Get reranking scores
+            scores = self.cross_encoder.predict(query_doc_pairs)
+            
+            # Add reranking scores to sections and sort
+            for i, section in enumerate(sections):
+                section['rerank_score'] = float(scores[i])
+            
+            # Sort by reranking score (higher is better)
+            reranked_sections = sorted(sections, key=lambda x: x['rerank_score'], reverse=True)
+            
+            print(f"🔄 Reranked {len(sections)} sections using cross-encoder")
+            return reranked_sections
+            
+        except Exception as e:
+            print(f"⚠️ Error during reranking: {e}")
+            return sections
+
+    def query(self, query: str, n_results: int = None, filter_dict: Dict = None, 
+              use_reranking: bool = None) -> List[Dict]:
+        """Query the vector database for similar sections, with optional cross-encoder reranking"""
+        # Override instance setting if explicitly provided
+        if use_reranking is None:
+            use_reranking = self.use_reranking
+            
+        # Determine retrieval count based on whether we're using reranking
+        final_n_results = n_results or VECTOR_DB_CONFIG["n_results"]
+        
+        if use_reranking and self.cross_encoder:
+            # Retrieve more documents for reranking
+            retrieval_n_results = VECTOR_DB_CONFIG.get("rerank_retrieval_count", 10)
+        else:
+            # Direct retrieval without reranking
+            retrieval_n_results = final_n_results
+            
         try:
             results = self.collection.query(
                 query_texts=[query],
-                n_results=n_results,
+                n_results=retrieval_n_results,
                 include=['documents', 'metadatas', 'distances'],
                 where=filter_dict
             )
+            
             retrieved_sections = []
             if results['documents'] and results['documents'][0]:
                 for i, doc in enumerate(results['documents'][0]):
@@ -182,13 +242,26 @@ class VectorDatabase:
                         'metadata': metadata.get('metadata', {}),
                         'similarity_score': 1 - distance
                     }
+                    
                     # Attach related schedules if any
                     act_name = section_dict['act']
                     schedules = self.get_schedules_for_act(act_name)
                     if schedules:
                         section_dict['related_schedules'] = schedules
+                    
                     retrieved_sections.append(section_dict)
-            return retrieved_sections
+            
+            # Apply reranking if enabled
+            if use_reranking and self.cross_encoder and retrieved_sections:
+                retrieved_sections = self._rerank_sections(query, retrieved_sections)
+                print(f"🎯 Applied cross-encoder reranking")
+            
+            # Return top n_results after reranking (if applicable)
+            final_sections = retrieved_sections[:final_n_results]
+            
+            print(f"📤 Returning {len(final_sections)} sections (reranking: {'✅' if use_reranking and self.cross_encoder else '❌'})")
+            return final_sections
+            
         except Exception as e:
             print(f"⚠️ Error retrieving from vector DB: {e}")
             return []
@@ -197,10 +270,15 @@ class VectorDatabase:
         """Get collection statistics"""
         try:
             count = self.collection.count()
-            return {"total_documents": count}
+            stats = {
+                "total_documents": count,
+                "reranking_enabled": self.use_reranking,
+                "cross_encoder_model": getattr(self.cross_encoder, 'model_name', None) if self.cross_encoder else None
+            }
+            return stats
         except Exception as e:
             print(f"Error getting stats: {e}")
-            return {"total_documents": 0}
+            return {"total_documents": 0, "reranking_enabled": False, "cross_encoder_model": None}
     
     def delete_sections_by_act(self, act_name: str) -> bool:
         """Delete all sections for a specific act"""
@@ -222,4 +300,21 @@ class VectorDatabase:
                 
         except Exception as e:
             print(f"Error deleting sections for act {act_name}: {e}")
-            return False 
+            return False
+    
+    def toggle_reranking(self, enable: bool) -> bool:
+        """Toggle reranking on/off dynamically"""
+        if enable and not self.cross_encoder:
+            try:
+                cross_encoder_model = VECTOR_DB_CONFIG.get("cross_encoder_model", "cross-encoder/ms-marco-MiniLM-L-6-v2")
+                self.cross_encoder = CrossEncoder(cross_encoder_model)
+                self.use_reranking = True
+                print(f"🔄 Enabled reranking with model: {cross_encoder_model}")
+                return True
+            except Exception as e:
+                print(f"⚠️ Failed to enable reranking: {e}")
+                return False
+        else:
+            self.use_reranking = enable
+            print(f"🔄 Reranking {'enabled' if enable else 'disabled'}")
+            return True

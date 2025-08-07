@@ -230,7 +230,7 @@ Return valid JSON:
       "section_id": "section number",
       "title": "section title/heading", 
       "text": "section text (complete or partial; do not include the section number). Add names of state where there are amendments.",
-      "metadata": "any additional information like illustrations, explanations, state-amendments, OR 'schedule' for schedule entries",
+      "metadata": "any additional information like illustrations, explanations, state-amendments, OR 'Schedule I referred'(or whatever is the schedule number is) if a schedule is mentioned.",
       "is_complete": true/false,
       "is_partial_start": true/false,
       "is_partial_end": true/false
@@ -249,7 +249,7 @@ RULES:
 - Extract exact text, don't summarize
 - Add metadata if there are any illustrations, state-amendments, explanations, exceptions.
 - Do not add any special characters in the text and return a proper JSON format.
-- Do not add the footnotes or the numbers related to it.
+- Strictly do not add the footnotes or the prefix numbers related to it and ignore them.
 Document chunk:
 {chunk_text}"""
     
