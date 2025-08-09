@@ -50,10 +50,17 @@ VERIFIER_CONFIG = {
 
 PARAPHRASER_CONFIG = {
     "paraphrases_per_question": 3,
-    "temperature": 0.4,
-    "max_tokens": 1000,
-    "similarity_threshold": 0.85
+    "temperature": 0.5,
+    "max_tokens": 7500,
+    "similarity_threshold": 0.9,
+    "batch_token_limit": 100000,
+    "max_questions_per_batch": 12,
+    "retry_delay": 2.0,
+    "retry_attempts": 3,              
+    "chunk_size": 50,              
+    "max_tokens_per_chunk": 30000
 }
+
 
 # === LLM Configuration ===
 LLM_CONFIG = {
