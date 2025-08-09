@@ -1,0 +1,198 @@
+[
+    {
+        "question": "Ramesh, a machine operator in a textile factory in Surat, was laid off for three consecutive weeks due to a shortage of raw materials. He claims he is entitled to lay-off compensation. Is he correct under the Industrial Disputes Act, 1947?",
+        "answer": "Yes. Under Section 2(kkk) of the Industrial Disputes Act, 1947, 'lay-off' includes failure to provide employment due to shortage of raw materials, provided the workman's name is on the muster rolls and he reports for work. Ramesh would be entitled to compensation as per Section 25C."
+    },
+    {
+        "question": "A group of 120 workers at a steel plant in Jharkhand went on strike without giving the statutory notice required for a public utility service. The management claims the strike is illegal. Is this correct?",
+        "answer": "Yes. Under Section 22, strikes in public utility services require prior notice within six weeks before striking. Failure to comply makes the strike illegal."
+    },
+    {
+        "question": "A chemical factory in Maharashtra intends to change its shift timings and weekly off days for workers. Can it do so immediately without any prior notice?",
+        "answer": "No. Under Section 9A, changes in service conditions relating to matters in the Fourth Schedule require a 21-day prior notice to the affected workmen."
+    },
+    {
+        "question": "Priya, employed in a packaging company, was terminated without any misconduct charge after working for 3 years. She argues it is retrenchment. Is she right?",
+        "answer": "Yes. As per Section 2(oo), termination for any reason other than misconduct, voluntary retirement, superannuation, non-renewal of contract, or ill-health is retrenchment. Priya's case falls under retrenchment."
+    },
+    {
+        "question": "A union in a cement plant demanded wage revision. The employer refused, and the union approached the conciliation officer. What is the officer's role?",
+        "answer": "Under Section 4, the conciliation officer is appointed to mediate and promote settlement of industrial disputes between employers and workmen."
+    },
+    {
+        "question": "An IT hardware company in Noida closed one of its production units permanently due to losses. Is this considered 'closure' under the Act?",
+        "answer": "Yes. As per Section 2(cc), 'closure' means permanent closing down of a place of employment or part thereof."
+    },
+    {
+        "question": "A public transport corporation suspended a bus driver after repeated misconduct. He filed a dispute individually without union support. Is it an industrial dispute?",
+        "answer": "Yes. Under Section 2A, dismissal, discharge, retrenchment, or termination of an individual workman is deemed to be an industrial dispute even without union involvement."
+    },
+    {
+        "question": "A coal mine's machinery broke down for 5 days, and miners were not given work despite reporting on time. Can miners claim lay-off compensation?",
+        "answer": "Yes. Section 2(kkk) includes machinery breakdown as a valid reason for lay-off, entitling affected workmen to compensation."
+    },
+    {
+        "question": "In a shipyard declared as a public utility service, workers gave notice of strike but began the strike after 10 days. Is this strike legal?",
+        "answer": "No. Section 22 requires that the strike should not commence within 14 days of giving notice in public utility services."
+    },
+    {
+        "question": "An automobile plant with 150 workers does not have a Works Committee. Can the government direct it to constitute one?",
+        "answer": "Yes. Under Section 3, establishments with 100 or more workmen can be required by the appropriate government to form a Works Committee."
+    },
+    {
+        "question": "A garment factory worker was dismissed for alleged theft without conducting any domestic inquiry. Can she challenge it?",
+        "answer": "Yes. The dismissal without due process can be raised as an industrial dispute under Section 2A, and the Labour Court can adjudicate."
+    },
+    {
+        "question": "An engineering company intends to transfer a large number of workers to another branch in another state. Can this be done without notice?",
+        "answer": "No. Transfer of workmen to different locations, if it changes conditions of service listed in the Fourth Schedule, requires 21-day prior notice under Section 9A."
+    },
+    {
+        "question": "A tea estate in Assam declared closure without paying compensation to workers. Are workers entitled to compensation?",
+        "answer": "Yes. Under Chapter V-B and Section 25FFF, workers are entitled to closure compensation as per retrenchment provisions."
+    },
+    {
+        "question": "A telecom service classified as a public utility service wants to change bonus payment dates. Can it implement immediately?",
+        "answer": "No. Any change in conditions of service under the Fourth Schedule requires a 21-day notice under Section 9A."
+    },
+    {
+        "question": "A group of port workers refused to unload ships as a protest without prior notice. Is it an illegal strike?",
+        "answer": "Yes. Ports are public utility services under Section 2(n), requiring notice before a strike as per Section 22."
+    },
+    {
+        "question": "A contractor supplying labour to a refinery had a wage dispute with workers. Who is the 'appropriate government'?",
+        "answer": "If the refinery is under Central Government control, the Central Government is the appropriate government as per Section 2(a)."
+    },
+    {
+        "question": "An employer reduced paid holidays without discussion. Workers claim violation of the Act. Are they correct?",
+        "answer": "Yes. Paid holidays fall under the Fourth Schedule, and changes require prior notice under Section 9A."
+    },
+    {
+        "question": "A lock-out was declared in a fertilizer plant without prior notice in a public utility service. Is it legal?",
+        "answer": "No. Section 22 prohibits lock-outs in public utility services without giving the required notice."
+    },
+    {
+        "question": "A dismissed railway employee filed a case in Labour Court without going through conciliation. Is it valid?",
+        "answer": "No. Under Section 2A(2), an application to Labour Court can be made only after 45 days from filing with the Conciliation Officer."
+    },
+    {
+        "question": "A bank employee was retrenched due to surplus staff without paying retrenchment compensation. Is this valid?",
+        "answer": "No. Section 25F requires payment of retrenchment compensation before effecting retrenchment."
+    },
+    {
+        "question": "A steel factory refused to reinstate workers after a legal strike. Can workers seek redressal?",
+        "answer": "Yes. This constitutes an industrial dispute under Section 2(k) and can be referred to adjudication."
+    },
+    {
+        "question": "A private airline suspended operations for 2 months citing financial crisis. Is this a closure under the Act?",
+        "answer": "No. Closure refers to permanent shutdown. Temporary suspension may amount to lay-off or lock-out depending on circumstances."
+    },
+    {
+        "question": "A cement factory introduced a new incentive scheme without consulting workers. Can they object?",
+        "answer": "Yes. Changes in service conditions, including incentive schemes, require notice under Section 9A."
+    },
+    {
+        "question": "An IT services company terminated an employee for redundancy without following retrenchment procedure. Is it legal?",
+        "answer": "No. Even in IT companies that qualify as industries under Section 2(j), retrenchment procedures under Section 25F must be followed."
+    },
+    {
+        "question": "A dispute arises at 'Bharat PetroCorp Ltd.', a company where the Central Government holds 55% of the paid-up share capital. The workers' union approaches the State Labour Department for conciliation. The company argues that the State Government is not the correct authority. Who is the 'appropriate Government' to handle this dispute?",
+        "answer": "According to Section 2(a)(i) of the Industrial Disputes Act, 1947, for any industrial dispute concerning a company in which not less than fifty-one per cent of the paid-up share capital is held by the Central Government, the 'appropriate Government' is the Central Government. Therefore, the company's argument is correct, and the union should approach the authorities under the Central Government."
+    },
+    {
+        "question": "A textile mill, 'Surat Weavers', lays off a daily wage workman, Ramesh, due to a power shortage. Ramesh worked for the last 15 full working days. The management calculates his 'average pay' for compensation based on the wages of the last 7 days. Ramesh objects. How should his 'average pay' be calculated?",
+        "answer": "As per Section 2(aaa)(iii), for a daily paid workman, 'average pay' means the average of the wages payable to him for the twelve full working days preceding the date on which the average pay becomes payable. Therefore, the management's calculation is incorrect. It should be based on the average of the last twelve full working days, not seven."
+    },
+    {
+        "question": "An employer, 'Pioneer Logistics', changes the shift timings for its workers without any prior intimation. The workers' union objects, stating that the employer must issue a notice of change. The employer argues that this is not a change in a condition of service requiring notice. Is the union correct?",
+        "answer": "Yes, the union is correct. According to Section 9A of the Act, an employer cannot effect any change in the conditions of service specified in the Fourth Schedule without giving a notice. Item 6 of the Fourth Schedule explicitly lists 'Starting, alteration or discontinuance of shift working otherwise than in accordance with standing orders' as a condition for which notice is required. Therefore, the employer's action is a violation of Section 9A."
+    },
+    {
+        "question": "A single software engineer, Priya, is dismissed from 'Tech Solutions Pvt. Ltd.' She wants to challenge her dismissal. The company's HR department tells her that since it's an individual case and not a collective action by a union, it cannot be considered an 'industrial dispute' under the Act. Is this correct?",
+        "answer": "No, the company's HR department is incorrect. Section 2A of the Act explicitly states that where an employer discharges, dismisses, retrenches, or otherwise terminates the services of an individual workman, any dispute or difference between that workman and his employer connected with such dismissal shall be deemed to be an industrial dispute, notwithstanding that no other workman or union is a party to the dispute."
+    },
+    {
+        "question": "An automobile parts factory, 'Dynamic Gears', retrenches 50 workmen. It gives them one month's notice and pays their notice period wages. However, the retrenchment compensation, calculated as per the Act, is paid to them 15 days after their services are terminated. The workmen challenge the validity of the retrenchment. Is their challenge valid?",
+        "answer": "Yes, their challenge is valid. Section 25F(b) mandates that the workman must be paid compensation 'at the time of retrenchment'. The payment of compensation is a condition precedent to retrenchment. Since 'Dynamic Gears' failed to pay the compensation at the time of termination, the retrenchment is invalid and illegal."
+    },
+    {
+        "question": "Workers at 'City Clean Corp', a private sanitation company, go on strike demanding better safety equipment. They do not provide any notice to the employer. The management declares the strike illegal under Section 22. The company is not listed in the First Schedule. Is the management's declaration correct?",
+        "answer": "The management's declaration is likely incorrect. Section 22, which mandates a notice period before a strike, applies only to a 'public utility service'. According to Section 2(n), a sanitation service is a public utility service. However, if 'City Clean Corp' has not been declared a public utility service by a government notification under Section 2(n)(vi), the notice requirements of Section 22 do not apply. The general prohibition on strikes under Section 23 would apply, which depends on whether any conciliation or other proceedings are pending."
+    },
+    {
+        "question": "During a wage dispute pending before a Labour Court, the management of 'Himalayan Hotels' dismisses a chef, who is a party to the dispute, for alleged misconduct unrelated to the wage issue. The management does so without seeking the Court's permission, though they pay him one month's wages. Is the management's action permissible?",
+        "answer": "Yes, the management's action is permissible, provided they follow the complete procedure. Under Section 33(2)(b), an employer can, during the pendency of proceedings, discharge or dismiss a workman for any misconduct not connected with the dispute. However, this is subject to a crucial proviso: the workman must be paid wages for one month, AND an application must be made by the employer to the authority (in this case, the Labour Court) for approval of the action taken. If they did not file for approval, the dismissal is not valid."
+    },
+    {
+        "question": "The management of 'Kolkata Jute Mills' temporarily suspends operations in one of its four weaving units due to a lack of export orders and calls it a 'temporary halt'. The workers claim this is a 'lock-out' intended to pressure them in ongoing bonus negotiations. How is 'lock-out' defined in the Act?",
+        "answer": "According to Section 2(l), a 'lock-out' means the temporary closing of a place of employment, the suspension of work, or the refusal by an employer to continue to employ any number of persons employed by him. The workers' claim could be valid if they can prove the employer's action is not a genuine halt due to business reasons but a coercive measure. The definition focuses on the act of closing the workplace or suspending work, and the motive behind it determines its legality."
+    },
+    {
+        "question": "An employer, 'Quick-Build Constructions', shuts down its project site after completing the construction of a bridge within 18 months of starting. The company refuses to pay retrenchment compensation to the workmen, arguing that the project was for a fixed duration. Are the workmen entitled to compensation?",
+        "answer": "No, the workmen are not entitled to compensation under Section 25F. As per Section 25FFF(2), if an undertaking set up for construction work is closed down on account of the completion of the work within two years from its establishment, no workman is entitled to compensation under clause (b) of section 25F. Since the project was completed in 18 months, this provision applies."
+    },
+    {
+        "question": "A settlement is reached during conciliation proceedings between 'Jaipur Gems Ltd.' and its recognized union. A group of 20 workmen, who are not members of this union, refuse to accept the terms of the settlement, claiming it is not binding on them. Is their claim correct?",
+        "answer": "No, their claim is incorrect. According to Section 18(3) of the Act, a settlement arrived at in the course of conciliation proceedings is binding on all parties to the industrial dispute. This includes not only the members of the union that signed the settlement but also all persons who were employed in the establishment on the date of the dispute and all persons who subsequently become employed in that establishment."
+    },
+    {
+        "question": "A Labour Court orders the reinstatement of a workman, Sunita. The employer, 'PharmaCare Ltd.', challenges the award in the High Court. Sunita files an affidavit in the High Court stating she has been unemployed since her dismissal. What is the employer's financial obligation towards Sunita during the pendency of the High Court case?",
+        "answer": "Under Section 17B of the Act, the employer, 'PharmaCare Ltd.', is liable to pay Sunita her full wages last drawn by her, including any maintenance allowance. This payment is for the entire period the proceedings are pending in the High Court, contingent on her having filed an affidavit stating she is not employed elsewhere."
+    },
+    {
+        "question": "An employee's two-year fixed-term contract at 'Future Tech R&D' expires, and the company informs him that it will not be renewed. The employee claims this is 'retrenchment' and he is entitled to compensation. The company argues it is simply a non-renewal of a contract. What does the Act say?",
+        "answer": "The company's argument is correct. Section 2(oo) defines 'retrenchment' as the termination of service for any reason whatsoever, but it provides specific exclusions. Sub-clause (bb) of Section 2(oo) excludes 'termination of the service of the workman as a result of the non-renewal of the contract of employment between the employer and the workman concerned on its expiry' from the definition of retrenchment."
+    },
+    {
+        "question": "A factory employing 150 workmen is required by the appropriate Government to form a Works Committee under Section 3. What is the primary duty of this Works Committee?",
+        "answer": "According to Section 3(2) of the Act, the primary duty of the Works Committee is to promote measures for securing and preserving amity and good relations between the employer and workmen. To this end, it is tasked to comment upon matters of common interest or concern and endeavor to compose any material difference of opinion in respect of such matters."
+    },
+    {
+        "question": "A supervisor at 'Deccan Cements', Mr. Rao, earns a monthly salary of ₹12,000. He is dismissed and he challenges it under the Act. The company claims he is not a 'workman' as his wages exceed the prescribed limit for a supervisor. Is the company correct?",
+        "answer": "Yes, the company is correct. As per Section 2(s)(iv), a person employed in a supervisory capacity who draws wages exceeding ten thousand rupees per mensem is excluded from the definition of a 'workman'. Since Mr. Rao's salary is ₹12,000, he does not fall under the definition of a workman."
+    },
+    {
+        "question": "A factory faces an acute shortage of raw materials. The employer asks the workmen not to report for duty for 15 days but does not issue a formal lay-off notice. A workman, Ajay, comes to the factory every morning at the appointed time but is not given any work. Is Ajay deemed to be laid-off?",
+        "answer": "Yes, Ajay is deemed to have been laid-off. The Explanation to Section 2(kkk) clarifies that a workman who presents himself for work at the establishment at the appointed time during normal working hours and is not given employment within two hours shall be deemed to have been laid-off for that day. He would be entitled to compensation as per Section 25C."
+    },
+    {
+        "question": "A Labour Court finds that a workman was dismissed unfairly. However, instead of ordering reinstatement, the court awards a lump-sum compensation, considering the strained relationship between the workman and management. Does the court have the power to do this?",
+        "answer": "Yes, the Labour Court has this power. Section 11A grants the Labour Court wide-ranging powers. If it is satisfied that the order of dismissal was not justified, it may set aside the order and direct reinstatement on such terms as it thinks fit, or 'give such other relief to the workman including the award of any lesser punishment in lieu of discharge or dismissal as the circumstances of the case may require'."
+    },
+    {
+        "question": "The management of 'Goa Port Services' and the workers' union mutually agree to refer a dispute about overtime pay to a private arbitrator, Mr. D'Souza, instead of going to a Labour Court. They sign a written agreement. What is the next step they must take to formalize this arbitration?",
+        "answer": "According to Section 10A(3), a copy of the arbitration agreement must be forwarded to the appropriate Government and the conciliation officer. The appropriate Government shall then, within one month from the receipt of the copy, publish the same in the Official Gazette. This publication formalizes the voluntary arbitration process."
+    },
+    {
+        "question": "While a conciliation proceeding is ongoing, the management of 'Punjab Agro-Tech' gives an unmerited promotion to a specific workman who is opposing the union, with the clear intent to create a rift among the workers. The union claims this is an Unfair Labour Practice. Is the union correct?",
+        "answer": "Yes, the union is correct. According to the Fifth Schedule, Part I, item 4(e), 'giving unmerited promotions to certain workmen with a view to creating discord amongst other workmen, or to undermine the strength of their trade union' is listed as an unfair labour practice on the part of employers."
+    },
+    {
+        "question": "A worker, Alok, is entitled to receive ₹50,000 from his employer under a settlement. The employer fails to pay. Alok is unsure of the legal process to recover this specific amount. What procedure can he follow under the Act?",
+        "answer": "Under Section 33C(1), Alok can make an application to the appropriate Government for the recovery of the money due to him. If the Government is satisfied that the money is due, it will issue a certificate for that amount to the Collector, who will then proceed to recover the amount in the same manner as an arrear of land revenue."
+    },
+    {
+        "question": "A leather goods company, 'Kanpur Tannery', closes down due to severe financial losses. It offers its workmen compensation equivalent to three months' average pay, claiming the closure is due to 'unavoidable circumstances beyond their control'. The workmen demand full retrenchment compensation. Are they entitled to it?",
+        "answer": "Yes, the workmen are likely entitled to full retrenchment compensation. The Explanation to Section 25FFF(1) clarifies that an undertaking closed down merely due to 'financial difficulties (including financial losses)' shall not be deemed to be closed down on account of unavoidable circumstances beyond the control of the employer. Therefore, the proviso limiting compensation to three months' pay does not apply, and the workmen are entitled to full compensation as if they had been retrenched under Section 25F."
+    },
+    {
+        "question": "A bank with branches in multiple states has a dispute with its employees. The employees' union is confused about whether to approach the State or Central government. What defines a 'banking company' for the purposes of this Act to determine jurisdiction?",
+        "answer": "According to Section 2(bb), a 'banking company' is defined as a banking company under the Banking Companies Act, 1949, which has branches or other establishments in more than one State. For such multi-state banking companies, the 'appropriate Government' as per Section 2(a)(i) would be the Central Government."
+    },
+    {
+        "question": "An employer, 'Hindustan Engineering', wants to retrench a junior engineer from a team of ten. Instead of retrenching the last person who joined ('last come, first go'), the employer retrenches someone with three years of service, recording in writing that the junior-most person has critical skills for an upcoming project. Is this action permissible?",
+        "answer": "Yes, this action is permissible. Section 25G establishes the 'last come, first go' principle for retrenchment. However, it also states that the employer can depart from this rule 'for reasons to be recorded'. By recording a valid reason (the junior's critical skills), the employer has complied with the procedural requirement for deviating from the standard rule."
+    },
+    {
+        "question": "A worker is dismissed. He makes an application to the Conciliation Officer. After 50 days, the conciliation fails. The worker wants to approach the Labour Court directly. Can he do so?",
+        "answer": "Yes, he can. Under Section 2A(2), if a dispute is not settled in conciliation, the workman can make an application directly to the Labour Court or Tribunal for adjudication 'after the expiry of forty-five days from the date he has made the application to the Conciliation Officer'. Since 50 days have passed, he is entitled to approach the Labour Court directly."
+    },
+    {
+        "question": "The management of 'Nilgiri Plantations' transfers its ownership to a new company. The new management assures the workmen that their service conditions will not change and that their past service will be counted for any future retrenchment. However, the workmen's service is interrupted for a week during the handover. Are they entitled to compensation from the old employer?",
+        "answer": "Yes, they are entitled to compensation. Section 25FF states that workmen are entitled to notice and compensation as if retrenched upon transfer of an undertaking. The proviso, which exempts the employer from this liability, applies only if three conditions are met. One of the conditions, as per 25FF(a), is that the service of the workman has not been interrupted by such transfer. Since their service was interrupted for a week, the condition is not met, and the old employer is liable to pay compensation."
+    },
+    {
+        "question": "The workers' union at 'Bombay Docks' instigates a strike that is deemed illegal under the Act because it was commenced during pending conciliation proceedings. The management wants to know what penalty the instigators face.",
+        "answer": "According to Section 27 of the Act, any person who instigates or incites others to take part in, or otherwise acts in furtherance of, a strike which is illegal under the Act, shall be punishable with imprisonment for a term which may extend to six months, or with a fine which may extend to one thousand rupees, or with both."
+    }
+]

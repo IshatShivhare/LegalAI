@@ -1,0 +1,294 @@
+[
+    {
+        "question": "Ravi sells his farmland to Meera, but the sale deed is not registered. Later, Ravi claims the land still belongs to him because the agreement was only oral. Can Meera legally enforce her ownership?",
+        "answer": "No. Under Section 54, transfer of immovable property of value ₹100 or more must be by a registered instrument. Without registration, Meera cannot claim legal ownership."
+    },
+    {
+        "question": "Arjun mortgages his shop to Nikhil with possession. Nikhil starts subletting the shop without Arjun's permission. Is Nikhil allowed to do so?",
+        "answer": "No. Under Section 76, a mortgagee in possession must manage the property prudently but cannot lease it contrary to the terms of the mortgage without the mortgagor's consent."
+    },
+    {
+        "question": "Sonia gifts her apartment to her nephew by a written deed, but the deed is never registered. The nephew takes possession and later sells it. Is the sale valid?",
+        "answer": "No. Under Section 123, a gift of immovable property must be effected by a registered instrument. Without registration, the gift is void, and the nephew had no valid title to sell."
+    },
+    {
+        "question": "Vikram enters into an agreement to sell his house to Priya but sells it to another buyer before the transfer. Priya claims her right based on their earlier contract. Can she stop the transfer?",
+        "answer": "Yes. Under Section 40, a contractual obligation annexed to ownership of property is enforceable against subsequent transferees who have notice of the obligation."
+    },
+    {
+        "question": "Anita mortgages her land to a bank. Later, she leases it to a farmer without informing the bank. Is the lease binding on the bank?",
+        "answer": "No. Under Section 65A, the mortgagor in possession can lease only in conformity with mortgage terms. If done without consent and contrary to terms, it is not binding."
+    },
+    {
+        "question": "Rajiv transfers a house to his brother for life, and after his brother's death, to his brother's son. The son claims ownership before his father's death. Is he entitled?",
+        "answer": "No. Under Section 19, the vested interest to the son arises only upon the termination of the prior interest, i.e., after the brother's death."
+    },
+    {
+        "question": "Farhan leases a shop for 5 years without a registered lease deed. The tenant refuses to vacate after 5 years. Can Farhan evict him easily?",
+        "answer": "Yes. Under Section 107, leases over one year must be registered. An unregistered lease is not valid beyond month-to-month tenancy, allowing easier eviction."
+    },
+    {
+        "question": "A builder sells an under-construction flat to Neha and later mortgages the whole building to a bank. Who has a better claim on the flat?",
+        "answer": "If Neha's purchase agreement was prior and the bank had notice, under Section 48, Neha's earlier transfer takes priority over subsequent transfers."
+    },
+    {
+        "question": "Karan sells his land to Suresh but continues living there without Suresh's permission. Can Suresh remove him?",
+        "answer": "Yes. Under Section 55, upon sale, the seller is bound to deliver possession to the buyer; continued occupation without consent amounts to trespass."
+    },
+    {
+        "question": "Rahul gifts a plot to his friend but reserves the right to take it back anytime. Is the gift valid?",
+        "answer": "No. Under Section 126, a gift cannot be revoked at the donor's will; any condition allowing such revocation is void."
+    },
+    {
+        "question": "Manoj agrees to sell his land to Divya, who pays full price, but Manoj delays execution of the sale deed. Divya starts farming on the land. Can Manoj stop her?",
+        "answer": "Yes. Until legal transfer through a registered deed under Section 54, ownership remains with Manoj, and possession without consent is unlawful."
+    },
+    {
+        "question": "Pooja transfers her land to her minor son. Is the transfer valid?",
+        "answer": "Yes, but under Section 7, the transferee can be any person, including a minor, but the transfer must be accepted on his behalf by a competent guardian."
+    },
+    {
+        "question": "Sameer mortgages his house to two different lenders without telling the second lender about the first mortgage. Which lender has priority?",
+        "answer": "Under Section 48, the earlier mortgage takes priority unless otherwise agreed."
+    },
+    {
+        "question": "A lease agreement for 8 months is made orally. Is it valid?",
+        "answer": "Yes. Under Section 107, leases up to one year can be oral if accompanied by delivery of possession."
+    },
+    {
+        "question": "Ramesh promises to transfer his land to his cousin without consideration. The cousin insists on enforcement. Is he entitled?",
+        "answer": "No. Under Section 25 of the Indian Contract Act (applied through Section 5 here), transfers without consideration are not enforceable unless by way of gift executed as per Section 123."
+    },
+    {
+        "question": "Prakash sells land to two buyers by different deeds on the same day. Both claim ownership. Who wins?",
+        "answer": "Under Section 48, the first registered deed prevails if both are for consideration and in good faith."
+    },
+    {
+        "question": "A gift deed states that the property will pass to the donee only after the donor's death. Is it a valid gift?",
+        "answer": "No. Under Section 5, such a transfer to take effect after the donor's death is not a gift but a testamentary disposition, requiring a will."
+    },
+    {
+        "question": "Alok mortgages his shop to a lender. The lender makes improvements to the property without Alok's consent and demands payment. Is Alok bound to pay?",
+        "answer": "Under Section 72, a mortgagor is bound to reimburse only for necessary expenses for preservation, not unauthorized improvements."
+    },
+    {
+        "question": "A lease deed says the tenant can occupy until the landlord needs the property. Is this valid?",
+        "answer": "Under Section 105, a lease must have a certain term; an indefinite period is not a valid fixed-term lease."
+    },
+    {
+        "question": "Nina sells her house to Arun but continues to collect rent from tenants without informing Arun. Can Arun recover the rent?",
+        "answer": "Yes. Under Section 55(6), after the sale, the buyer is entitled to rents and profits from the property."
+    },
+    {
+        "question": "Harish agrees to sell his land to a company if it obtains certain government approval. The company fails to get it. Can Harish cancel the deal?",
+        "answer": "Yes. Under Section 31, a conditional transfer fails if the condition precedent is not fulfilled."
+    },
+    {
+        "question": "Priya mortgages her field to a bank and then plants trees on it. Later, she demands payment from the bank for the trees. Is she entitled?",
+        "answer": "No. Under Section 70, the mortgagee's interest includes accessions to the property unless agreed otherwise."
+    },
+    {
+        "question": "Shyam agrees to gift his property but dies before executing the gift deed. Can the donee claim it?",
+        "answer": "No. Under Section 123, a gift is complete only when executed and registered during the donor's lifetime."
+    },
+    {
+        "question": "A buyer pays for a flat under construction but dies before possession is given. Can his heirs claim the flat?",
+        "answer": "Yes. Under Section 6, property of any kind can be transferred, and rights of a buyer under a valid contract pass to legal heirs."
+    },
+    {
+        "question": "Arun mortgages his shop to a bank under an English mortgage. Before the repayment date, he sells the shop to a third party without informing the bank. Is the sale valid against the bank?",
+        "answer": "No. Under Section 58(e), in an English mortgage the property is transferred absolutely to the mortgagee until repayment. Arun had no transferable interest until redemption."
+    },
+    {
+        "question": "Seema mortgages her land by deposit of title deeds in Mumbai. Later, she denies having created any mortgage. Is this valid mortgage enforceable?",
+        "answer": "Yes. Under Section 58(f), delivery of title deeds with intent to create security in notified towns constitutes a valid mortgage without registration."
+    },
+    {
+        "question": "A usufructuary mortgage gives the mortgagee possession of a house. The mortgagee starts living there but refuses to maintain it. Can the mortgagor take action?",
+        "answer": "Yes. Under Section 76, a mortgagee in possession must manage the property prudently, including its maintenance."
+    },
+    {
+        "question": "Ravi mortgages his farm to Mohan for ₹5 lakh. After repaying the loan, Mohan refuses to return the property. What is Ravi's remedy?",
+        "answer": "Under Section 60, Ravi has the right to redeem the property and recover possession once the mortgage money is paid."
+    },
+    {
+        "question": "Neha takes a simple mortgage on her flat and defaults on payment. Can the mortgagee take possession of the flat without court action?",
+        "answer": "No. Under Section 58(b), in a simple mortgage the mortgagee's remedy is to cause the property to be sold through court, not take possession directly."
+    },
+    {
+        "question": "Sameer gifts his farmland to his cousin but states orally that if the cousin sells it, the gift will be revoked. Is the condition valid?",
+        "answer": "No. Under Section 126, a gift cannot be revoked by a condition dependent on the donor's will unless mutual agreement or legal grounds exist."
+    },
+    {
+        "question": "A tenant has a 4-year lease with a registered deed. After 2 years, the landlord sells the property. Can the buyer terminate the lease immediately?",
+        "answer": "No. Under Section 109, the transferee of leased property takes it subject to existing lease rights."
+    },
+    {
+        "question": "Manish leases a shop for 11 months orally. The tenant claims the lease is for 3 years. Is the tenant correct?",
+        "answer": "No. Under Section 107, leases exceeding one year must be in writing and registered; oral agreements beyond one year are invalid."
+    },
+    {
+        "question": "A mortgagee in possession plants valuable trees on mortgaged land. On redemption, can he demand payment for the trees?",
+        "answer": "Yes, if they are necessary improvements. Under Section 72, a mortgagee can claim expenses for improvements required to preserve the property."
+    },
+    {
+        "question": "Karan gifts a house to his daughter but retains possession for life. Is the gift valid?",
+        "answer": "Yes. Under Section 122, a gift is valid if accepted during the donor's lifetime, even if possession is postponed."
+    },
+    {
+        "question": "A lease contains a clause that the tenant cannot sublet. The tenant sublets without consent. Can the landlord terminate?",
+        "answer": "Yes. Under Section 111(g), breach of an express condition like prohibition on subletting gives the landlord a right of forfeiture."
+    },
+    {
+        "question": "An English mortgage fixes repayment on 1st Jan 2025. The mortgagor tries to redeem in 2024. Can the mortgagee refuse?",
+        "answer": "Yes. Under Section 60, redemption is available only after the principal money has become due, unless otherwise agreed."
+    },
+    {
+        "question": "Suresh gifts his land to a trust for charitable purposes. Can he revoke the gift later?",
+        "answer": "No. Under Section 126, a gift can only be revoked on agreed terms or for legal causes; charitable gifts are generally irrevocable."
+    },
+    {
+        "question": "A 5-year lease is made by an unregistered written deed. Is it enforceable for the full term?",
+        "answer": "No. Under Section 107, leases over one year must be registered; otherwise, it operates as a month-to-month tenancy."
+    },
+    {
+        "question": "Rajiv mortgages his shop to a bank. The bank leases it to a tenant for 5 years. Can Rajiv terminate the lease after redemption?",
+        "answer": "Yes. Under Section 76(a), a mortgagee can lease only as per prudent management; leases beyond redemption without consent are not binding."
+    },
+    {
+        "question": "A donor gifts property to a donee but dies before the donee accepts it. Is the gift valid?",
+        "answer": "No. Under Section 122, a gift is complete only when accepted during the donor's lifetime."
+    },
+    {
+        "question": "A mortgage deed provides that the mortgagee will own the property if the debt is unpaid for 5 years. Is this valid?",
+        "answer": "No. Under Section 60, such a 'clog on redemption' is void; the mortgagor always retains the right to redeem."
+    },
+    {
+        "question": "Priya leases land for farming for 3 years. The landlord dies, and his heir sells the land. Can the buyer evict Priya?",
+        "answer": "No. Under Section 109, lease rights continue against the transferee."
+    },
+    {
+        "question": "A gift deed is executed but not registered. The donee takes possession. Is the gift valid?",
+        "answer": "No. Under Section 123, registration is mandatory for gifts of immovable property, regardless of possession."
+    },
+    {
+        "question": "A tenant defaults on rent. The landlord issues a notice under Section 111(h) to terminate. The tenant refuses to vacate. Can the landlord sue?",
+        "answer": "Yes. Failure to vacate after valid notice allows eviction under Section 111(h)."
+    },
+    {
+        "question": "A usufructuary mortgagee leases the property to a tenant for 10 years. The mortgagor redeems after 5 years. Is the lease binding?",
+        "answer": "No. Under Section 76, leases beyond redemption without mortgagor's consent are not binding."
+    },
+    {
+        "question": "A gift deed states that the donee will get the property only if he marries within a year. He marries after two years. Can he claim the property?",
+        "answer": "No. Under Section 25, conditions precedent must be fulfilled as specified; failure voids the transfer."
+    },
+    {
+        "question": "A tenant's lease expires, but he continues to pay rent monthly, which the landlord accepts. What is the tenancy type?",
+        "answer": "Under Section 116, this is 'holding over,' creating a month-to-month tenancy."
+    },
+    {
+        "question": "Rohan mortgages his flat to a bank, then tries to gift it to his friend. Is the gift valid?",
+        "answer": "Only subject to the mortgagee's rights. Under Section 48, earlier rights created take priority."
+    },
+    {
+        "question": "Rohan's father, while alive, promised to sell his ancestral home to Karan. Believing he is the certain heir, Rohan enters into a written agreement with Karan to transfer the home, taking a significant advance. A year later, Rohan's father dies, leaving the house to Rohan in his will. Is the transfer agreement between Rohan and Karan valid and enforceable?",
+        "answer": "No, the transfer agreement is not valid. According to Section 6(a) of the Transfer of Property Act, the chance of an heir-apparent succeeding to an estate is a mere possibility of a like nature and cannot be transferred. Rohan only had a 'spes successionis' (hope of succession) when he made the agreement, which is not a transferable property right."
+    },
+    {
+        "question": "Aamir gifts a house to his son, Salman, through a registered gift deed. The deed contains a clause stating that Salman is 'absolutely prohibited from selling, mortgaging, or in any way alienating the property to anyone'. Salman later needs a loan for his business and wants to mortgage the house. Is the restrictive clause in the deed legally binding on Salman?",
+        "answer": "No, the clause is not legally binding. As per Section 10 of the Act, any condition or limitation that absolutely restrains the transferee (Salman) from parting with or disposing of his interest in the property is void. Therefore, Salman can mortgage the house as the condition is void."
+    },
+    {
+        "question": "Priya owns a farm. In her will, she transfers the farm to a trust for the benefit of her friend, Rina, for her lifetime. After Rina's death, the farm is to go to Rina's eldest son (who is not yet born) for his lifetime, and then to Priya's nephew. Is the interest created for Rina's unborn son valid?",
+        "answer": "No, the interest created for the benefit of Rina's eldest son is not valid. According to Section 13, an interest created for the benefit of an unborn person must extend to the whole of the remaining interest of the transferor in the property. Here, only a life interest is given to the unborn son, not the entire remaining interest, making the transfer to him ineffective."
+    },
+    {
+        "question": "Mr. Sharma sells his commercial building to Mr. Gupta. Mr. Sharma was aware of a severe termite infestation in the wooden beams of the building, a fact not easily discoverable by ordinary inspection. He does not disclose this to Mr. Gupta. After the purchase, Mr. Gupta discovers the infestation which requires expensive repairs. What liability does Mr. Sharma have?",
+        "answer": "Mr. Sharma is liable for the non-disclosure. Under Section 55(1)(a), the seller is bound to disclose to the buyer any material defect in the property of which the seller is aware and which the buyer could not with ordinary care discover. This omission is considered fraudulent under the Act, and Mr. Gupta can take legal action against Mr. Sharma."
+    },
+    {
+        "question": "Arun and Varun are in a court battle over the ownership of a plot of land in Delhi. While the suit is pending, Arun sells the plot to Chitra. The court later rules in favour of Varun. Chitra claims she was an innocent buyer and the plot belongs to her. Is her claim valid?",
+        "answer": "No, Chitra's claim is not valid. According to Section 52 (lis pendens), the property cannot be transferred by any party to the suit so as to affect the rights of any other party under any decree which may be made therein. The sale to Chitra is subject to the outcome of the lawsuit, and since the court ruled in favour of Varun, he is the rightful owner. Chitra's rights are affected by the decree."
+    },
+    {
+        "question": "A corporation leases an office space to a startup for 3 years. The lease deed contains a clause that in case the startup becomes insolvent, the lease will immediately terminate and the corporation can re-enter the premises. Six months later, the startup is adjudicated an insolvent. Can the corporation terminate the lease?",
+        "answer": "Yes, the corporation can terminate the lease. Section 12 states that a condition making an interest determinable on insolvency is generally void. However, the section explicitly provides an exception: 'Nothing in this section applies to a condition in a lease for the benefit of the lessor'. Therefore, the condition is valid, and the corporation can enforce it."
+    },
+    {
+        "question": "Sanjay orally agrees to sell his agricultural land valued at ₹2 lakhs to Rakesh. Rakesh pays the full amount, and Sanjay gives him possession of the land. They do not execute any written or registered document. Is the sale legally complete?",
+        "answer": "No, the sale is not legally complete. As per Section 54, the transfer of tangible immoveable property of a value of one hundred rupees and upwards can be made only by a registered instrument. Since the land's value is over ₹100 and there is no registered instrument, the ownership has not been legally transferred to Rakesh."
+    },
+    {
+        "question": "Alia mortgages her property to a bank. The mortgage deed has a clause preventing her from redeeming the mortgage for 20 years. After 5 years, Alia arranges the funds and wants to repay the entire loan and redeem her property. The bank refuses, citing the 20-year clause. Can Alia redeem the mortgage?",
+        "answer": "Yes, Alia can redeem the mortgage. The right to redeem under Section 60 arises as soon as the principal money has become due. A clause that acts as a clog or fetter on this right of redemption, such as an unreasonably long postponement, is generally considered void by courts. Alia has the right to redeem the property by paying the mortgage money."
+    },
+    {
+        "question": "A landlord in Mumbai rents out a residential flat to a tenant without a written agreement. After a few years, the landlord wants the tenant to vacate and sends a notice giving them 15 days to leave. The tenant argues the notice period is too short. What is the legally required notice period?",
+        "answer": "The 15-day notice is correct. According to Section 106, in the absence of a contract to the contrary, a lease of immovable property for any purpose other than agricultural or manufacturing is deemed to be a lease from month to month, terminable by fifteen days' notice."
+    },
+    {
+        "question": "Anjali gifts her farmhouse to Bipasha via a registered deed. The deed, which both have agreed to, states that Anjali can revoke the gift if Bipasha decides to emigrate from India. A year later, Bipasha emigrates. Can Anjali revoke the gift?",
+        "answer": "Yes, Anjali can revoke the gift. Section 126 allows for a gift to be suspended or revoked on the happening of a specified event which does not depend on the will of the donor. Since the condition (Bipasha's emigration) is a specified event not dependent on Anjali's will, the revocation is valid."
+    },
+    {
+        "question": "A father gifts his entire property (assets and liabilities) to his son. At the time of the gift, the father had an outstanding debt of ₹5 lakhs. Is the son liable to pay this debt, and if so, to what extent?",
+        "answer": "Yes, the son is liable. As per Section 128, a universal donee (one who receives the donor's whole property) is personally liable for all the debts and liabilities of the donor at the time of the gift. The son's liability, however, is limited to the extent of the property he received through the gift."
+    },
+    {
+        "question": "Company A owes ₹10 lakhs to Company B. Company B, needing immediate cash flow, executes a written instrument transferring this debt to Company C, a finance firm. Does Company C need the consent of Company A to sue for the recovery of this debt?",
+        "answer": "No, Company C does not need the consent of Company A. According to Section 130(2), the transferee of an actionable claim (the debt) may, upon the execution of the transfer instrument, sue for the same in his own name without obtaining the transferor's consent."
+    },
+    {
+        "question": "Rajesh takes a loan from Suresh and, as security, executes a document which is styled as a sale deed for his house. A separate, unregistered letter signed the same day states that if Rajesh repays the loan in 3 years, Suresh will sell the house back. Is this a mortgage by conditional sale?",
+        "answer": "No, this is not a mortgage by conditional sale. The proviso to Section 58(c) states that for a transaction to be deemed a mortgage by conditional sale, the condition of re-transfer must be embodied in the same document that effects the sale. Here, the condition is in a separate letter, so the transaction will be treated as an absolute sale."
+    },
+    {
+        "question": "A tenant's one-year lease on a commercial shop expires. He continues in possession and sends the next month's rent to the landlord, who accepts it and cashes the cheque without any protest. What is the new status of the tenancy?",
+        "answer": "The tenancy is renewed. According to Section 116 (Effect of holding over), if a lessee remains in possession after the lease determination and the lessor accepts rent, the lease is renewed. Since it's a commercial shop, it is renewed from month to month as per the purpose specified in Section 106."
+    },
+    {
+        "question": "Deepak owns two properties, P1 and P2. He mortgages both to Bank A. Later, he mortgages only P1 to Bank B. If Bank A decides to recover its debt, what right does Bank B have?",
+        "answer": "Bank B has the right of marshalling. Under Section 81, the subsequent mortgagee (Bank B) is entitled to have the prior mortgage-debt (of Bank A) satisfied out of the property not mortgaged to him (P2), so far as it will extend. This is subject to not prejudicing the rights of the prior mortgagee (Bank A)."
+    },
+    {
+        "question": "A lease deed stipulates that the tenant must not sublet the property. The tenant sublets a portion of the property. The landlord, upon learning this, continues to accept the monthly rent from the original tenant for the next three months. Can the landlord later sue to evict the tenant for the breach of subletting?",
+        "answer": "No, the landlord cannot sue for that specific breach. Under Section 112, a forfeiture under Section 111(g) is waived by acceptance of rent which has become due since the forfeiture, provided the lessor is aware that the forfeiture has been incurred. By accepting rent after knowing about the subletting, the landlord has waived his right to forfeit the lease for that particular breach."
+    },
+    {
+        "question": "Kavita transfers a property to her niece, Sunita, on the condition that Sunita must marry a person approved by Kavita's brother, Mohan. Mohan dies before Sunita gets married. Sunita then marries a person of her own choice. Is the condition fulfilled?",
+        "answer": "Yes, the condition is deemed to be fulfilled. This scenario is an application of Section 26 (Fulfilment of condition precedent). The condition is considered to have been substantially complied with. As seen in illustration (a) of the section, when consent from multiple people is required and one dies, marrying with the consent of the survivors is sufficient compliance."
+    },
+    {
+        "question": "Anil allows his brother, Sunil, to be listed as the owner of a flat in all public records and lets him manage it. Sunil sells the flat for consideration to Charu. Charu did a basic title search which showed Sunil as the owner. Can Anil later claim the flat from Charu?",
+        "answer": "No, Anil cannot claim the flat from Charu. As per Section 41 (Transfer by ostensible owner), if the real owner (Anil) allows another person (Sunil) to be the ostensible owner with express or implied consent, a transfer by that ostensible owner for consideration cannot be voided, provided the transferee (Charu) acted in good faith after taking reasonable care to ascertain that the transferor had power to make the transfer."
+    },
+    {
+        "question": "A mother wants to gift her house (immovable property) to her son. She signs a plain paper document stating her intention and hands it over to him in front of witnesses. Is this a valid gift?",
+        "answer": "No, this is not a valid gift. According to Section 123, a gift of immoveable property must be effected by a registered instrument signed by or on behalf of the donor and attested by at least two witnesses. The plain paper document is not registered, so the transfer is not legally complete."
+    },
+    {
+        "question": "A factory owner mortgages his machinery, which is attached to the earth, to a lender. The owner defaults on the loan. Does the lender's security interest cover the movable parts of the machinery, like specific motors and gears that can be detached?",
+        "answer": "Yes, it does. Section 8 states that a transfer of property passes all legal incidents thereof. For machinery attached to the earth, this specifically includes 'the moveable parts thereof'. Therefore, the lender's security extends to these parts."
+    },
+    {
+        "question": "Vikram was grievously injured due to Sameer's negligent driving. Vikram, not wanting to go through a court case, signs a document 'transferring his right to sue Sameer for damages' to a recovery agency for a fixed sum. Can the recovery agency legally sue Sameer?",
+        "answer": "No, the recovery agency cannot sue Sameer. According to Section 6(e), a mere right to sue cannot be transferred. Vikram's right to claim damages is a personal right and is not transferable."
+    },
+    {
+        "question": "A farmer in a village not covered by any state notification trades his 2-acre plot of land for his neighbour's 2-acre plot of land through a simple oral agreement in front of the village council. Is this exchange legally valid?",
+        "answer": "No, the exchange is not legally valid. Section 118 states that a transfer of property in completion of an exchange can be made only in the manner provided for the transfer of such property by sale. Since land is immoveable property valued over ₹100, the transfer requires a registered instrument as per Section 54. An oral agreement is insufficient."
+    },
+    {
+        "question": "A gives a gift of ₹5 lakhs to B, with a condition in the registered deed that B must construct a small temple on his own land within a year. B accepts the gift but fails to build the temple within the year. Does the gift to B fail?",
+        "answer": "No, the gift to B does not fail. This is an example of a direction repugnant to the interest created, under Section 11. B has received the interest (the money) absolutely. The condition directing him to apply it in a particular manner is void, and B is entitled to receive and dispose of the money as if there were no such direction."
+    },
+    {
+        "question": "Anirudh transfers his property to a trust for the benefit of his son, Bhavesh, for his life, and then for the benefit of Bhavesh's children who shall attain the age of 25. Is the transfer to Bhavesh's children valid?",
+        "answer": "No, the transfer to Bhavesh's children is not valid. It violates the rule against perpetuity under Section 14. The interest must vest in the ultimate beneficiary within the lifetime of a person living at the date of the transfer, plus the minority of the beneficiary. Vesting the interest upon attaining the age of 25 goes beyond the period of minority, thus making the transfer void."
+    },
+    {
+        "question": "A gives a gift of a profitable business and, in the same transaction, a gift of a property with pending high tax liabilities to B. B wants to accept the business but reject the property with the tax liability. Can he do so?",
+        "answer": "No, B cannot do so. According to Section 127 (Onerous gifts), where a gift is in the form of a single transfer of several things, one of which is burdened by an obligation, the donee can take nothing by the gift unless he accepts it fully. B must accept both the business and the property with its liabilities, or reject the entire gift."
+    }
+]

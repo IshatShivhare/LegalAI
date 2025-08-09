@@ -1,0 +1,202 @@
+[
+    {
+        "question": "Raghav in Delhi executes a property sale deed for his ancestral house worth ₹1.5 crore but pays stamp duty calculated on ₹80 lakh to save money. The sub-registrar notices the undervaluation during registration. What action can the authority take under the Act?",
+        "answer": "Under the Indian Stamp Act, the registering authority can impound the undervalued document and refer it to the Collector for proper valuation. The Collector can determine the correct market value, require payment of the deficient stamp duty, and impose a penalty up to four times the deficient amount."
+    },
+    {
+        "question": "Priya signs a lease agreement for a commercial shop in Jaipur for 5 years but forgets to get it stamped before execution. The landlord later tries to use it as evidence in court for unpaid rent. Can it be admitted?",
+        "answer": "As per the Act, an unstamped or insufficiently stamped instrument is inadmissible in evidence unless the proper duty and penalty are paid. The court can admit it only after payment of the required stamp duty and penalty."
+    },
+    {
+        "question": "Arjun draws a bill of exchange payable in Mumbai to cover an inter-state goods purchase. The bill is written on plain paper without any stamp. The bank refuses to honor it. Is the bank justified?",
+        "answer": "Yes. The Act mandates that bills of exchange must be duly stamped; otherwise, they are invalid and cannot be enforced."
+    },
+    {
+        "question": "A construction company in Bengaluru enters into a joint venture agreement worth ₹50 lakh with another firm but executes it on plain paper. Later, they approach a government tender. The tendering authority rejects the document. Was this correct?",
+        "answer": "Yes. Under the Act, certain instruments like partnership or joint venture agreements require stamping before they can be legally recognized or used in official processes."
+    },
+    {
+        "question": "Kiran mortgages his factory in Surat to secure a loan from a bank but uses an old, reused stamp paper from a previous transaction. The bank later discovers this during audit. What is the legal effect?",
+        "answer": "The Indian Stamp Act prohibits the use of previously used stamps. Such use renders the instrument invalid and it may attract penalties."
+    },
+    {
+        "question": "Neha executes a gift deed transferring agricultural land in Punjab to her brother. She pays stamp duty applicable for a sale deed instead of a gift deed. Can the registrar object?",
+        "answer": "Yes. Stamp duty is transaction-specific. The registrar can impound the deed and require payment of correct duty applicable for a gift deed along with any penalty."
+    },
+    {
+        "question": "Rajesh signs an agreement to sell his flat in Chennai to Deepak for ₹60 lakh but delays stamping it for three months. Deepak wants to sue Rajesh for breach. Can the agreement be used in court?",
+        "answer": "It can be used only after paying the correct stamp duty and penalty for late stamping, as per the provisions of the Act."
+    },
+    {
+        "question": "A foreign company executes a share transfer deed of its Indian subsidiary's shares in London and sends it to India for registration. The deed is unstamped. Is Indian stamp duty applicable?",
+        "answer": "Yes. Instruments executed outside India but relating to property or matters in India must be stamped within the prescribed time after they are first received in India."
+    },
+    {
+        "question": "Manoj pledges his warehouse goods to a bank in Kolkata. The pledge agreement is stamped for a lower value than the secured amount. Can the Collector revise the stamp duty?",
+        "answer": "Yes. The Collector can determine the correct duty based on the value of the secured amount and recover the deficit along with penalty."
+    },
+    {
+        "question": "A registered trust in Lucknow purchases stamp papers in the name of its managing trustee. Later, another trustee uses them for executing contracts. Is this valid?",
+        "answer": "No. Stamp papers must be used by the person whose name is on the stamp paper; otherwise, the instrument is invalid under the Act."
+    },
+    {
+        "question": "An arbitration award is made in Hyderabad relating to a commercial dispute but is unstamped. One party tries to enforce it in court. Will the court allow it?",
+        "answer": "The court will require payment of proper stamp duty and penalty before the award can be admitted as evidence for enforcement."
+    },
+    {
+        "question": "Vikram in Pune executes an agreement for the sale of a flat, but the agreement is on a stamp paper purchased 18 months ago. Can it be accepted for registration?",
+        "answer": "Yes, provided the stamp paper is unused and still valid as per state rules; otherwise, it may be invalid if beyond the permissible period from purchase."
+    },
+    {
+        "question": "A lease deed in Bhopal for 2 years is written on a ₹10 stamp paper when the correct duty is ₹500. The tenant presents it to the rent tribunal. Can it be admitted?",
+        "answer": "It can be admitted only after payment of the deficit stamp duty along with the penalty as per the Act."
+    },
+    {
+        "question": "A bill of lading for export goods is prepared without any stamp in Gujarat. Can it be used by customs for clearance?",
+        "answer": "No. Bills of lading require proper stamping before they can be legally recognized for official purposes."
+    },
+    {
+        "question": "A memorandum of association of a company in Maharashtra is filed with the registrar without being stamped. What is the consequence?",
+        "answer": "The registrar will not accept it for registration until the prescribed stamp duty is paid."
+    },
+    {
+        "question": "Sonia executes a will in Goa without paying any stamp duty. Her heirs are concerned about its validity. Is stamp duty required for wills?",
+        "answer": "No. Wills are exempt from stamp duty under the Indian Stamp Act."
+    },
+    {
+        "question": "An agreement for sale of machinery in Indore is executed on e-stamp paper but the transaction value is altered after execution. Is the stamp still valid?",
+        "answer": "No. Any alteration in a stamped document after execution without proper authentication renders it invalid."
+    },
+    {
+        "question": "Ajay's partnership deed in Patna is unstamped. They later approach a bank for a loan. The bank refuses to consider it. Is the refusal justified?",
+        "answer": "Yes. Partnership deeds must be stamped to be legally valid and acceptable for official purposes."
+    },
+    {
+        "question": "A conveyance deed for agricultural land in Haryana is executed but is not presented for stamping within the prescribed time. Can duty still be paid?",
+        "answer": "Yes, but with a penalty for late stamping as determined by the Collector."
+    },
+    {
+        "question": "An insurance policy in Kerala is issued without the required stamp. The insured later claims compensation. Can the insurer deny the claim?",
+        "answer": "The policy can be validated by payment of proper stamp duty and penalty; until then, it may not be enforceable in court."
+    },
+    {
+        "question": "A hire-purchase agreement in Assam is executed on insufficient stamp paper. Can the deficiency be recovered later?",
+        "answer": "Yes. The deficiency can be recovered with penalty before the document is admitted in evidence or registered."
+    },
+    {
+        "question": "A company in Mumbai executes a debenture without paying the correct stamp duty. Can it still be issued to investors?",
+        "answer": "No. Debentures must be duly stamped before being issued; otherwise, they are invalid."
+    },
+    {
+        "question": "An award made by a foreign arbitrator relating to an Indian contract is brought into India unstamped. Is Indian stamp duty payable?",
+        "answer": "Yes. It must be stamped within the prescribed time after being received in India."
+    },
+    {
+        "question": "A receipt for payment of ₹60,000 for consultancy services is issued without stamp in Rajasthan. Can it be challenged?",
+        "answer": "Yes. Receipts above the prescribed amount require stamping; otherwise, they may be inadmissible in court."
+    },
+    {
+        "question": "A security bond in West Bengal is executed for a government contract without proper stamping. Can the government accept it?",
+        "answer": "No. Security bonds must be duly stamped before acceptance; otherwise, they are invalid."
+    },
+    {
+        "question": "Mr. Sharma lends Rs. 50,000 to his friend, Mr. Gupta, in Delhi. As proof, Mr. Gupta writes in his personal diary, 'I, Ramesh Gupta, owe Ashok Sharma Rs. 50,000,' signs it, and gives the diary to Mr. Sharma to keep. The note contains no promise to pay. Later, Mr. Gupta refuses to pay. Is this diary entry chargeable with stamp duty under the Indian Stamp Act, 1899?",
+        "answer": "Yes. According to Section 3 read with Schedule I, Article 1 of the Act, this is an 'Acknowledgment' of a debt exceeding twenty rupees, written to supply evidence of the debt and left in the creditor's possession. Therefore, it is an instrument chargeable with stamp duty. Without being stamped, it would be inadmissible as evidence under Section 35."
+    },
+    {
+        "question": "A construction company in Mumbai, 'BuildFast Pvt. Ltd.', signs a contract with a client. The contract, attested by a witness, includes a clause where BuildFast obliges itself to pay the client Rs. 10 Lakhs if the project is not completed on time. The contract is not payable to order or bearer. How would this instrument be classified under the Stamp Act?",
+        "answer": "This instrument would be classified as a 'Bond' under Section 2(5)(b) of the Act. The definition includes any instrument attested by a witness and not payable to order or bearer, whereby a person obliges himself to pay money to another. The clause creates such an obligation, making the instrument chargeable as a Bond."
+    },
+    {
+        "question": "Anjali in Pune executes a single document where she (1) leases her commercial property to Rohan for five years for a specified rent, and (2) sells him the furniture inside for a separate consideration of Rs. 2 Lakhs. How will this single instrument be charged with stamp duty?",
+        "answer": "According to Section 5 of the Act, an instrument relating to 'several distinct matters' is chargeable with the aggregate amount of duties for each matter. A lease and a sale (conveyance) are distinct matters. Therefore, the instrument is chargeable with the sum of the stamp duty applicable to a lease deed and the stamp duty applicable to a conveyance for the value of the furniture."
+    },
+    {
+        "question": "Sameer in Kolkata executes a promissory note and affixes the required adhesive stamp. However, he forgets to cancel the stamp by writing his initials or the date across it before giving it to Priya. When Priya tries to enforce the note, Sameer's lawyer argues it is invalid. Is this argument correct?",
+        "answer": "Yes, the argument is correct. Section 12(1) requires the person executing the instrument to cancel the adhesive stamp at the time of execution. Section 12(2) states that an instrument with an uncancelled adhesive stamp 'shall, so far as such stamp is concerned, be deemed to be unstamped.' Therefore, the promissory note is considered unstamped and is inadmissible in evidence under Section 35."
+    },
+    {
+        "question": "A company in London executes a power of attorney favouring its Indian manager, Mr. Iyer, in Chennai, to manage its properties in India. The document is couriered and received by Mr. Iyer on March 1st, 2023. What is the deadline for stamping this instrument in India?",
+        "answer": "According to Section 18(1) of the Act, an instrument executed out of India (other than a bill of exchange or promissory note) must be stamped within three months after it has been first received in India. Therefore, Mr. Iyer must get the power of attorney stamped on or before June 1st, 2023."
+    },
+    {
+        "question": "Priya owes Karan Rs. 8 lakhs. To settle this debt, Priya sells her apartment in Bangalore to Karan. The apartment is also subject to an existing bank mortgage of Rs. 20 lakhs, which Karan agrees to take over. On what value will the ad valorem stamp duty for this sale (conveyance) be calculated?",
+        "answer": "As per Section 24 of the Act, when property is transferred in consideration of a debt, the debt is part of the consideration. The Explanation to Section 24 adds that any unpaid mortgage money on the property is also deemed to be part of the consideration. Thus, the stamp duty will be calculated on the total consideration of Rs. 28 lakhs (Rs. 8 lakhs debt + Rs. 20 lakhs mortgage)."
+    },
+    {
+        "question": "Mr. Alok sells a plot of land in Hyderabad to Ms. Bina for Rs. 50 lakhs. To save on stamp duty, they state the consideration in the sale deed as only Rs. 30 lakhs, with the balance Rs. 20 lakhs paid separately. What offence have they committed under the Stamp Act?",
+        "answer": "They have violated Section 27 of the Act, which requires the consideration and all facts affecting the duty to be fully and truly set forth in the instrument. Under Section 64, executing an instrument without setting forth all such facts with an intent to defraud the Government is a punishable offence, with a fine that may extend to five thousand rupees."
+    },
+    {
+        "question": "Geeta takes a loan from a bank in Jaipur and executes a mortgage-deed for her property. The deed is silent on who will bear the stamp duty cost. Who is legally responsible for paying the stamp duty?",
+        "answer": "According to Section 29 of the Act, in the absence of an agreement to the contrary, the expense for the stamp on a mortgage-deed (Article No. 40) is to be borne by the person executing the instrument. Therefore, Geeta, as the mortgagor who executed the deed, is responsible for paying the stamp duty."
+    },
+    {
+        "question": "Sunita is executing a complex joint development agreement in Noida and is unsure of the correct stamp duty. She brings the unexecuted instrument to the Collector and pays a fee to get an opinion. The Collector determines the duty, which Sunita pays, and the Collector certifies the instrument by endorsement. What is the legal effect of this endorsement?",
+        "answer": "As per Section 32(3) of the Act, the instrument, having been certified by the Collector's endorsement, 'shall be deemed to be duly stamped.' It becomes receivable in evidence and can be acted upon and registered as if it had been properly stamped from the beginning, providing Sunita with legal certainty."
+    },
+    {
+        "question": "During a civil suit in a Pune court, the plaintiff, Mr. Desai, attempts to submit a loan agreement that is written on plain paper and is not stamped. The defendant's lawyer objects. Can the court admit this agreement as evidence?",
+        "answer": "No, the court cannot admit the unstamped agreement in its current state. Section 35 of the Act bars the admission of unstamped instruments in evidence. However, under Proviso (a) to Section 35, the court has the discretion to admit the document if Mr. Desai pays the deficient stamp duty along with the prescribed penalty."
+    },
+    {
+        "question": "For the sale of a large factory in Gujarat, the buyer and seller use three separate instruments: a main conveyance deed, a deed of assignment for machinery, and an instrument for transferring trademarks. They agree that the conveyance deed is the 'principal instrument' and stamp it fully. What stamp duty is payable on the other two instruments?",
+        "answer": "According to Section 4(1) of the Act, when several instruments are used in a single transaction, only the principal instrument is charged with the full duty. Each of the other instruments is chargeable with a duty of one rupee. Therefore, the deeds for machinery and trademarks will each require a stamp of one rupee."
+    },
+    {
+        "question": "Mr. Kapoor creates a single instrument that both secures a loan of Rs. 10 Lakhs (a mortgage) and gives the lender a power of attorney to sell the property on default. The stamp duty for the mortgage is higher than that for the power of attorney. How should this composite instrument be stamped?",
+        "answer": "As per Section 6 of the Act, an instrument that falls under two or more descriptions in Schedule I shall be chargeable only with the highest of the duties applicable. Therefore, the instrument must be stamped with the duty applicable to the mortgage-deed, as it is the higher amount."
+    },
+    {
+        "question": "Four brothers, co-owners of an ancestral house in Lucknow, engage an arbitrator to divide the property. The arbitrator passes a final written award that specifies how the house is to be partitioned among them. Is this arbitrator's award chargeable with stamp duty?",
+        "answer": "Yes. The definition of an 'instrument of partition' in Section 2(15) of the Act explicitly includes 'an award by an arbitrator directing a partition.' Therefore, the arbitrator's award is an instrument of partition and is chargeable with stamp duty accordingly."
+    },
+    {
+        "question": "A Sub-Registrar in Bangalore, while handling a different matter, is shown a rental agreement. He notices that the agreement, which is chargeable with duty, is on plain paper and unstamped. What is his legal obligation under the Stamp Act?",
+        "answer": "Under Section 33(1) of the Act, every public officer (which includes a Sub-Registrar) before whom a chargeable but unstamped instrument is produced has a mandatory duty to 'impound the same.' He must then send the impounded document to the Collector for assessment and collection of duty and penalty."
+    },
+    {
+        "question": "Mr. Verma knowingly makes a promissory note for Rs. 1,00,000 on plain paper, without any stamp, and gives it to Mr. Jain. Apart from the note being inadmissible in court, does Mr. Verma face any other legal consequence for this action?",
+        "answer": "Yes. Under Section 62(1)(a) of the Act, any person who makes or issues a promissory note without it being duly stamped commits an offence. He is punishable with a fine which may extend to five hundred rupees, in addition to the civil consequence of the instrument being inadmissible."
+    },
+    {
+        "question": "A company in Hyderabad prints 1000 share certificates on impressed stamp paper. Before they are signed or issued, it is discovered that the company's name is misspelled due to a printing error. Can the company get a refund for these stamps?",
+        "answer": "Yes. Section 49(a) of the Act allows for an allowance (refund) for stamps that are 'inadvertently and undesignedly spoiled' or rendered unfit by an 'error in writing' before the instrument is executed. The company can apply to the Collector for this allowance within the time limit prescribed in Section 50."
+    },
+    {
+        "question": "A shopkeeper in Chennai, Mr. Murugan, gives a customer a receipt with an adhesive stamp but fails to cancel it, intending to reuse it. What penalty does Mr. Murugan face for this specific failure?",
+        "answer": "Mr. Murugan is required by Section 12 to cancel the adhesive stamp. For failing to do so, he has committed an offence under Section 63 of the Act. He is punishable with a fine which may extend to one hundred rupees."
+    },
+    {
+        "question": "Mr. Kumar buys furniture worth Rs. 50,000 from a store in Delhi. He pays in full and demands a duly stamped receipt. The store owner refuses. Has the owner committed an offence?",
+        "answer": "Yes. Section 30 requires anyone receiving money over twenty rupees to give a duly stamped receipt on demand. Section 65(a) makes it an offence to refuse or neglect to give such a receipt. The owner is punishable with a fine which may extend to one hundred rupees."
+    },
+    {
+        "question": "Ravi writes a letter to Suresh stating, 'I owe you Rs. 20,000. I promise to pay this amount from the first salary I receive from my new job in January.' Is this instrument a 'promissory note' for the purposes of the Stamp Act?",
+        "answer": "Yes. For the purposes of the Stamp Act, this is a promissory note. Section 2(22) expands the usual definition to include a note promising payment 'out of any particular fund which may or may not be available, or upon any condition or contingency'. The promise to pay from a future salary fits this expanded definition."
+    },
+    {
+        "question": "A municipal corporation lets out the right to collect tolls on a new bridge to a private contractor for five years via a written agreement. Is this agreement considered a 'lease' under the Stamp Act?",
+        "answer": "Yes. The definition of 'Lease' in Section 2(16)(c) of the Act explicitly includes 'any instrument by which tolls of any description are let.' Therefore, the agreement is chargeable with stamp duty as a lease."
+    },
+    {
+        "question": "An accountant prepares an agreement on a Rs. 100 stamp paper but writes the text in such a way that the impressed stamp appears at the very bottom of the page, after all the signatures. What is the legal status of this instrument?",
+        "answer": "The instrument is deemed to be unstamped. Section 13 requires an instrument on impressed stamp paper to be written so that the stamp appears on the face of the instrument. Section 15 states that an instrument written in contravention of Section 13 shall be deemed to be unstamped."
+    },
+    {
+        "question": "A loan agreement is executed for a principal of Rs. 5 lakhs. The agreement also explicitly states that the loan will carry an interest of 12% per annum. For calculating the ad valorem stamp duty, should the future interest payments be added to the principal amount?",
+        "answer": "No. Section 23 of the Act clearly states that when interest is mentioned in an instrument, the instrument is not chargeable with a higher duty than it would have been if no mention of interest had been made. The duty is calculated only on the principal amount of Rs. 5 lakhs."
+    },
+    {
+        "question": "In a property dispute, an insufficiently stamped agreement was admitted into evidence by the trial court after the plaintiff paid the required deficit duty and penalty. The case is now in appeal. Can the defendant once again argue that the instrument was improperly admitted due to the original stamping defect?",
+        "answer": "No. The defendant cannot raise this objection again. Section 36 of the Act provides that once an instrument has been admitted in evidence, such admission cannot be called into question at any later stage of the same suit on the ground that it was not duly stamped."
+    },
+    {
+        "question": "A company issues a 'bill of exchange' for Rs. 1,00,000 payable three months after date. It is properly stamped. The company also issues a 'cheque' for Rs. 50,000. According to the definitions in the Act, what is the key difference that distinguishes the 'cheque' from the 'bill of exchange'?",
+        "answer": "According to the definitions in the Act, the key difference is found in Section 2(7). A 'cheque' is specifically a bill of exchange that is (1) drawn on a specified banker and (2) is not expressed to be payable otherwise than on demand. The bill of exchange payable after three months does not meet the second criterion."
+    },
+    {
+        "question": "Mr. Singh wants to sell his house to Mr. Khan. They execute an 'agreement to sell' on a non-judicial stamp paper, where Mr. Singh agrees to transfer the property for Rs. 50 lakhs. Mr. Khan pays an advance. Is this 'agreement to sell' considered a 'conveyance' under the Act?",
+        "answer": "No, a mere 'agreement to sell' is not a 'conveyance' itself. A 'conveyance', as per Section 2(10), is an instrument by which property *is transferred*. An agreement to sell only creates a right to obtain another deed of conveyance; it does not transfer the property itself. However, depending on the state-level amendments, some states may charge such agreements at the same rate as a conveyance (like under Article 23A for Union Territories mentioned in the Act)."
+    }
+]

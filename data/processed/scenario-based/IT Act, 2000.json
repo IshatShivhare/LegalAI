@@ -1,0 +1,198 @@
+[
+    {
+        "question": "Ramesh, a trader in Chennai, signs a supply agreement with a Delhi-based buyer using a scanned signature sent over email. Later, the buyer disputes the validity of the agreement claiming it was not 'signed' as per law. Can Ramesh rely on the IT Act, 2000 to prove the validity of his electronic signature?",
+        "answer": "Yes. Under Sections 3 and 5 of the IT Act, 2000, electronic signatures (including digital signatures) are legally recognized for authentication of electronic records, provided they meet the prescribed standards and are considered reliable."
+    },
+    {
+        "question": "Anita applies for a trade license from the Mumbai Municipal Corporation through its online portal. She submits all documents in PDF format, but the officer insists on paper copies. Can Anita insist that the electronic submission is legally valid?",
+        "answer": "Yes. Section 6 of the IT Act, 2000 provides legal recognition to electronic records and filings with government agencies, subject to prescribed formats."
+    },
+    {
+        "question": "A Bengaluru-based company stores all its employee contracts in encrypted PDF files. During an audit, the Labour Department asks for physical copies. Is the company allowed to provide them only in electronic format?",
+        "answer": "Yes, if the electronic records meet the retention conditions under Section 7 of the IT Act, 2000, including accessibility, accurate reproduction, and retention of origin/destination/time details."
+    },
+    {
+        "question": "Vikram, a web developer, receives a purchase order via email from a client. The client later denies sending it. How can Vikram use the IT Act, 2000 to prove it came from the client?",
+        "answer": "Section 11 of the IT Act, 2000 attributes an electronic record to the originator if it was sent by them, by someone authorized on their behalf, or via their programmed information system."
+    },
+    {
+        "question": "A Delhi startup sends an offer to a vendor through an online portal. The vendor's system auto-generates a 'received' message. Can this be considered acknowledgment of receipt under law?",
+        "answer": "Yes. Section 12(1)(a) of the IT Act, 2000 allows acknowledgment to be given by any communication, including automated responses."
+    },
+    {
+        "question": "During an online tender process, the electronic bid of a contractor is received after the deadline due to network delay. Can the department treat it as timely received?",
+        "answer": "Section 13 of the IT Act, 2000 clarifies the time of receipt as when it enters the addressee's designated system, unless otherwise agreed."
+    },
+    {
+        "question": "A cyber café in Pune fails to verify the identity of users accessing its systems, leading to illegal activity. Can it be held liable?",
+        "answer": "Yes. Under Section 79 read with intermediary guidelines and due diligence obligations, intermediaries such as cyber cafés must follow prescribed procedures."
+    },
+    {
+        "question": "Ravi uses a forged digital signature to transfer funds online. What offence is he committing?",
+        "answer": "He is committing a secure electronic signature offence under Sections 3, 15, and related penal provisions, and could be punished under Section 66 for fraudulent computer-related offences."
+    },
+    {
+        "question": "A bank in Hyderabad fails to protect sensitive personal data of customers, leading to data theft. What liability does it face?",
+        "answer": "Under Section 43A of the IT Act, 2000, the bank may be liable to pay compensation for negligence in implementing reasonable security practices."
+    },
+    {
+        "question": "A software engineer deletes critical source code from his employer's server without permission. What offence is committed?",
+        "answer": "Section 65 of the IT Act, 2000 penalizes tampering with computer source documents with imprisonment up to three years or fine."
+    },
+    {
+        "question": "A hacker gains unauthorized access to a government website and alters public records. What provision applies?",
+        "answer": "Section 43(c) and Section 66 of the IT Act, 2000 cover unauthorized access and fraudulent alteration of data."
+    },
+    {
+        "question": "A company issues digital signature certificates without following prescribed security procedures. What action can be taken?",
+        "answer": "The Controller of Certifying Authorities can suspend or revoke the license under Sections 25 and 26 of the IT Act, 2000."
+    },
+    {
+        "question": "A real estate firm insists all agreements be signed on paper, despite having an e-sign facility. Can customers demand electronic execution?",
+        "answer": "No. Section 9 of the IT Act, 2000 states that nothing in Sections 6-8 gives a right to insist on electronic form."
+    },
+    {
+        "question": "An Indian exporter enters into an online contract with a US buyer. The buyer refuses to honour it, claiming electronic contracts are invalid. Is this correct?",
+        "answer": "No. Section 10A of the IT Act, 2000 confirms that contracts formed electronically are valid and enforceable."
+    },
+    {
+        "question": "A payment gateway charges transactions to the wrong customer's account by manipulating data. Is this punishable?",
+        "answer": "Yes. Section 43(h) of the IT Act, 2000 penalizes charging services to another's account without permission."
+    },
+    {
+        "question": "Meera receives an email offer, accepts it electronically, and then tries to revoke her acceptance after it has been sent. Is the electronic acceptance binding?",
+        "answer": "Yes. Electronic communication of acceptance is valid under Section 10A of the IT Act, 2000."
+    },
+    {
+        "question": "A hospital digitizes patient records but deletes them after two years despite a five-year legal requirement. Is this compliant?",
+        "answer": "No. Section 7 requires retention for the legally mandated period in accessible and accurate form."
+    },
+    {
+        "question": "An IT firm uses outdated encryption for its electronic signature system, leading to a breach. Can it be held responsible?",
+        "answer": "Yes. Section 16 empowers the government to prescribe security procedures, and failure to comply can lead to penalties."
+    },
+    {
+        "question": "An online marketplace hosts counterfeit product listings. Can it claim exemption from liability?",
+        "answer": "Only if it meets due diligence requirements under Section 79, including prompt removal upon notice."
+    },
+    {
+        "question": "A person intentionally spreads a computer virus to disrupt an airline's booking system. What are the consequences?",
+        "answer": "He can be penalized under Section 43(c) and prosecuted under Section 66 for fraudulent damage to computer systems."
+    },
+    {
+        "question": "A Certifying Authority's private key is compromised but they fail to inform the Controller. What is the implication?",
+        "answer": "They violate their duties under Section 30 and may face suspension or revocation of license."
+    },
+    {
+        "question": "An educational institution publishes exam results in its Electronic Gazette. Is this legally recognized?",
+        "answer": "Yes. Section 8 recognizes publication in the Electronic Gazette as equivalent to the Official Gazette."
+    },
+    {
+        "question": "A telecom provider refuses to provide information to the Controller when lawfully required. What penalty applies?",
+        "answer": "Under Section 44(a), failure to furnish required documents can attract a penalty up to ₹1,50,000 per failure."
+    },
+    {
+        "question": "A private company fails to maintain logs of its server access as required. Can it be penalized?",
+        "answer": "Yes. Section 44(c) imposes penalties for failure to maintain prescribed records."
+    },
+    {
+        "question": "Anjali, a resident of Goa, creates a will using a word processor and signs it with her valid electronic signature. She emails the will to her lawyer for safekeeping. After her demise, her relatives contest the will, claiming it's invalid because it's not a physical document. Is the electronic will legally valid under the Information Technology Act, 2000?",
+        "answer": "No, the electronic will is not legally valid. According to the First Schedule [read with Section 1(4)] of the Information Technology Act, 2000, the Act does not apply to a will as defined in the Indian Succession Act, 1925. Therefore, a will must still be in the traditional physical, signed format to be legally enforceable."
+    },
+    {
+        "question": "Rohan, an ex-employee of a software firm in Bengaluru, is angry about his termination. Using his old credentials that were never revoked, he logs into the company's server from his home and deletes a critical client database. The company wants to take legal action. Which section of the IT Act, 2000 applies here?",
+        "answer": "Section 43(i) and Section 66 apply. Under Section 43(i), Rohan has accessed the computer system without permission and deleted data, making him liable to pay damages by way of compensation to the firm. Furthermore, since he did this dishonestly, his act constitutes a computer-related offence under Section 66, which is punishable with imprisonment for up to three years or a fine up to five lakh rupees, or both."
+    },
+    {
+        "question": "A social media platform, 'ConnectSphere', is notified by a user that another user has posted defamatory content about them. ConnectSphere fails to take down the content within a reasonable time. The victim sues ConnectSphere for damages. Can ConnectSphere claim immunity as an 'intermediary'?",
+        "answer": "No, ConnectSphere likely cannot claim immunity in this case. According to Section 79(3)(b) of the IT Act, 2000, the exemption from liability for an intermediary does not apply if, upon receiving actual knowledge or being notified, it fails to expeditiously remove or disable access to the unlawful material. Their failure to act negates their 'safe harbour' protection."
+    },
+    {
+        "question": "Priya in Delhi sends a contract proposal to Sameer in Mumbai via email. Sameer replies with 'I agree to the terms' and uses a biometric thumbprint scan embedded in the email, a system both have previously agreed to use for authentication. Priya later claims the contract is invalid as it wasn't a standard 'digital signature'. Is she correct?",
+        "answer": "Priya is likely incorrect. Section 3A of the IT Act, 2000, allows for the authentication of electronic records by an 'electronic signature' or 'electronic authentication technique' specified in the Second Schedule, provided it is reliable. If their agreed-upon biometric method is considered reliable under the criteria of Section 3A(2) (e.g., it is uniquely linked to the authenticator), it can be a valid form of authentication, making the contract valid."
+    },
+    {
+        "question": "A diagnostic lab in Hyderabad, 'HealthFirst Labs', stores patient reports on a poorly secured server. A hacker exploits a vulnerability and leaks sensitive medical information of hundreds of patients. The lab argues they are not liable as it was a criminal act by a third party. Can the affected patients claim compensation from the lab?",
+        "answer": "Yes, the patients can claim compensation. Under Section 43A of the IT Act, 2000, a body corporate (HealthFirst Labs) that possesses or deals with sensitive personal data is liable to pay compensation if it is negligent in implementing reasonable security practices, thereby causing wrongful loss or gain. The failure to secure the server constitutes such negligence."
+    },
+    {
+        "question": "A person in Germany launches a phishing attack, tricking an Indian bank customer in Chennai into revealing their net banking credentials. The attacker then transfers funds from the victim's account to an account in another country. The bank's servers that were accessed are located in Chennai. Can the German attacker be prosecuted under India's IT Act?",
+        "answer": "Yes. Section 75 of the IT Act, 2000, states that the Act applies to any offence or contravention committed outside India by any person if the act or conduct involves a computer, computer system, or computer network located in India. Since the bank's server is in India, Indian authorities have jurisdiction."
+    },
+    {
+        "question": "Karan posts an advertisement on an online marketplace to sell his laptop. A buyer, posing as an army officer, convinces Karan to transfer a small amount of money to 'verify' his UPI account for payment. The buyer is a fraudster using a fake identity. What offence has the fraudster committed under the IT Act?",
+        "answer": "The fraudster has committed an offence under Section 66D of the IT Act, 2000. This section punishes 'cheating by personation' using a communication device or computer resource. The act is punishable with imprisonment for up to three years and a fine of up to one lakh rupees."
+    },
+    {
+        "question": "A government department insists that a contractor submit a tender document with a physical 'wet ink' signature, refusing to accept the document which was submitted electronically with a valid, legally recognized electronic signature. Is the department's stance correct?",
+        "answer": "No, the department's stance is incorrect. According to Section 5 of the IT Act, 2000, where any law requires a signature, that requirement is deemed satisfied if the information is authenticated by means of an electronic signature affixed in the prescribed manner. The Act gives legal recognition to electronic signatures."
+    },
+    {
+        "question": "An online news portal, 'NewsFast', publishes an article. A reader posts a comment on the article that contains obscene and lascivious material. Is 'NewsFast' immediately liable for the content of the comment?",
+        "answer": "No, 'NewsFast' is not immediately liable. As an 'intermediary' under Section 2(1)(w), they are protected by Section 79. Their liability would only arise if, after being notified of the obscene nature of the comment, they fail to expeditiously remove or disable access to it."
+    },
+    {
+        "question": "A company, 'Innovate Ltd.', wants to sue a former employee for damages amounting to ₹4 crores for deleting sensitive company data. Where should they file their claim for adjudication?",
+        "answer": "They should file the claim with an Adjudicating Officer. According to Section 46(1A) of the IT Act, 2000, the Adjudicating Officer has the jurisdiction to adjudicate matters where the claim for injury or damage does not exceed five crore rupees."
+    },
+    {
+        "question": "A person secretly installs a camera in a public library's restroom and captures images of people. He then threatens to publish these images online. Which specific section of the IT Act, 2000, has he violated?",
+        "answer": "He has violated Section 66E of the IT Act, 2000. This section punishes the act of intentionally or knowingly capturing, publishing, or transmitting the image of a private area of any person without their consent, under circumstances violating their privacy. The punishment can be imprisonment up to three years or a fine up to two lakh rupees, or both."
+    },
+    {
+        "question": "A Certifying Authority issues an Electronic Signature Certificate to Mr. Verma. Later, the Authority discovers that Mr. Verma submitted a forged identity document to obtain it. What action can the Certifying Authority take?",
+        "answer": "The Certifying Authority can revoke the Electronic Signature Certificate. Under Section 38(2)(a) of the IT Act, 2000, a Certifying Authority may revoke a certificate if it is of the opinion that a material fact represented in the certificate is false. The forged document is a false material fact."
+    },
+    {
+        "question": "A startup in Noida, 'CodeGenius', develops a new software. A rival company hires a hacker to steal the source code. The hacker succeeds. What offence under the IT Act is this, beyond simple hacking?",
+        "answer": "This is an offence under Section 65 of the IT Act, 2000. This section specifically deals with tampering with computer source documents. Knowingly or intentionally concealing, destroying, or altering computer source code required to be kept or maintained by law is punishable with imprisonment up to three years, or a fine up to two lakh rupees, or with both."
+    },
+    {
+        "question": "Meena receives an email with an invoice from a vendor. She forwards it to her accounts department for payment. A dispute arises about when the invoice was officially 'received' by her company. The vendor claims it was received when the email entered Meena's inbox. The company argues it was received only when the accounts department opened it. What does the IT Act say?",
+        "answer": "According to Section 13(2) of the IT Act, 2000, the time of receipt is determined by when the electronic record enters the designated computer resource of the addressee. If Meena's email ID was the designated address for such communications, receipt occurred when the email entered her server, regardless of when it was opened. If no system was designated, receipt occurs when the record enters the computer resource of the addressee (the company's server)."
+    },
+    {
+        "question": "A government agency, under Section 69A of the IT Act, directs an Internet Service Provider (ISP) to block access to a certain website deemed a threat to public order. The ISP refuses to comply, citing freedom of speech. What are the consequences for the ISP?",
+        "answer": "The ISP faces severe consequences. According to Section 69A(3) of the IT Act, 2000, an intermediary who fails to comply with a direction to block access shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine."
+    },
+    {
+        "question": "Sunita and Anil finalize a business deal over a series of WhatsApp messages. Anil later backs out, arguing that a WhatsApp chat is not a legally enforceable contract. Is his argument valid?",
+        "answer": "No, his argument is not valid. Section 10A of the IT Act, 2000, explicitly states that a contract shall not be deemed unenforceable solely on the ground that electronic form or means (like WhatsApp messages) were used for its formation, including the communication and acceptance of proposals. The series of messages can constitute a valid contract if they meet the essential requirements of the Indian Contract Act."
+    },
+    {
+        "question": "An auditor working for a government agency is given access to a company's electronic records as part of an official investigation under the IT Act. He later discloses the company's confidential trade secrets to a competitor for personal gain. What are the legal ramifications for the auditor under this Act?",
+        "answer": "The auditor is liable under Section 72 of the IT Act, 2000. This section penalizes the breach of confidentiality and privacy. Any person who, in pursuance of the powers under the Act, has secured access to any electronic record and discloses it without the consent of the person concerned, shall be punished with imprisonment for up to two years, or a fine up to one lakh rupees, or both."
+    },
+    {
+        "question": "A person creates a fake social media profile of a famous actor, using their name and pictures. They then use this profile to solicit money from fans for a fake charity. What specific offence has been committed?",
+        "answer": "The person has committed an offence under Section 66C of the IT Act, 2000, for identity theft by fraudulently using the unique identification feature (name and likeness) of another person. They have also committed an offence under Section 66D for cheating by personation using a computer resource. Both sections carry penalties of imprisonment and fines."
+    },
+    {
+        "question": "A corporation is required by law to maintain its financial records for seven years. The corporation maintains these records only in electronic form on its servers. During a tax audit, the authorities question the validity of these records. Are the electronic records sufficient?",
+        "answer": "Yes, the electronic records are sufficient. Section 7(1) of the IT Act, 2000, states that where any law requires documents to be retained for a specific period, that requirement is met if they are retained in electronic form, provided the information remains accessible for subsequent reference and is in its original format (or one that accurately represents the original)."
+    },
+    {
+        "question": "A person is convicted for the first time for publishing obscene material online under Section 67 of the IT Act. Two years later, he is caught and convicted for the same offence again. Will the punishment be the same as the first time?",
+        "answer": "No, the punishment will be more severe. Section 67 provides for enhanced penalties for a second or subsequent conviction. While the first conviction is punishable with imprisonment up to three years and a fine up to five lakh rupees, a subsequent conviction is punishable with imprisonment up to five years and a fine up to ten lakh rupees."
+    },
+    {
+        "question": "A company, 'SecureCloud', offers data storage services. A clause in their user agreement states they will maintain the confidentiality of user data. An employee of SecureCloud accesses a user's private business documents and leaks them to a rival. Can the employee be punished under the IT Act?",
+        "answer": "Yes. The employee can be punished under Section 72A of the IT Act, 2000. This section specifically addresses the punishment for disclosure of information in breach of a lawful contract. The employee, while providing services under a lawful contract, disclosed material containing personal information with the intent to cause wrongful loss, which is punishable with imprisonment for up to three years or a fine up to five lakh rupees, or both."
+    },
+    {
+        "question": "The Central Government, believing it necessary for national security, orders a telecom company to allow a designated government agency to intercept and monitor the data traffic of a suspected terrorist. The telecom company is concerned about user privacy. Must it comply?",
+        "answer": "Yes, it must comply. Section 69(1) of the IT Act, 2000, empowers the Central or State Government to direct any agency to intercept, monitor, or decrypt any information through any computer resource if it is necessary for the sovereignty or integrity of India, security of the State, etc. The subscriber or intermediary (the telecom company) must extend all facilities and technical assistance, as per Section 69(3)."
+    },
+    {
+        "question": "Arjun in Jaipur wants to give a power of attorney to his brother in the USA to sell a property. To save time, he creates the power of attorney document electronically and authenticates it with his valid electronic signature. Is this a legally valid power of attorney?",
+        "answer": "No, this is not a legally valid power of attorney. The First Schedule of the IT Act, 2000, which lists documents or transactions to which the Act does not apply, explicitly includes 'A power-of-attorney as defined in section 1A of the Powers-of-Attorney Act, 1882'. Therefore, it must be executed in the traditional physical manner."
+    },
+    {
+        "question": "A person knowingly publishes an electronic signature certificate on a website, fully aware that the certificate had been revoked a week prior. What is the consequence of this action under the IT Act?",
+        "answer": "This action is an offence under Section 73 of the IT Act, 2000. This section prohibits publishing an electronic signature certificate with the knowledge that it has been revoked or suspended. The offence is punishable with imprisonment for a term which may extend to two years, or with a fine which may extend to one lakh rupees, or with both."
+    },
+    {
+        "question": "A financial services company, 'FinSecure', suffers a massive data breach leading to a loss of ₹10 crores for its customers. The customers file a claim for compensation. Can an Adjudicating Officer appointed under the IT Act decide this matter?",
+        "answer": "No, the Adjudicating Officer cannot decide this matter. According to the proviso in Section 46(1A) of the IT Act, 2000, the jurisdiction in respect of a claim for injury or damage exceeding five crore rupees shall vest with the competent court, not the Adjudicating Officer."
+    }
+]

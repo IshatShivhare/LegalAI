@@ -1,0 +1,198 @@
+[
+    {
+        "question": "Ravi leased a warehouse in Pune from Meera for five years. After two years, Meera forcibly evicted Ravi without any legal notice or court order, claiming she wanted to use the property for her own business. Can Ravi recover possession under the Specific Relief Act, 1963?",
+        "answer": "Yes. Under Section 6, Ravi, having been unlawfully dispossessed without due legal process, can sue to recover possession within six months, regardless of Meera's ownership claims."
+    },
+    {
+        "question": "Anil gave his antique watch to his friend Karan for safekeeping. Karan refuses to return it, claiming it as his own. Can Anil compel delivery of the watch under the Specific Relief Act, 1963?",
+        "answer": "Yes. Under Section 8, since Karan is in possession of the watch without being its owner and the item is unique, Anil can compel its specific delivery."
+    },
+    {
+        "question": "Priya entered into a contract with a builder in Chennai to purchase a flat. The builder had no clear title at the time of agreement but later acquired full ownership. Priya now wants him to complete the sale. Can she compel performance?",
+        "answer": "Yes. Under Section 13(1)(a), since the builder subsequently acquired a valid title, Priya can compel him to fulfil the contract."
+    },
+    {
+        "question": "A publishing company hired writer Suman for a 2-year exclusive ghostwriting agreement. Suman later refused to work, and the company sought specific performance. Can the court enforce it?",
+        "answer": "No. Under Section 14(c), contracts dependent on personal qualifications like creative writing cannot be specifically enforced."
+    },
+    {
+        "question": "Vikas agreed to sell his farmland to Rohit. Later, Vikas offered to pay damages instead of transferring the land, as the contract had a penalty clause for breach. Rohit insists on specific performance. Can he succeed?",
+        "answer": "Yes. Under Section 23, naming a sum for breach does not prevent specific performance if the sum was meant to secure performance, not replace it."
+    },
+    {
+        "question": "Alok contracted with a construction firm to build a bridge for a government project. Midway, Alok sought an injunction to halt the work due to a dispute. Can the court grant it?",
+        "answer": "No. Under Section 20A and Section 41(ha), injunctions cannot be granted if they impede infrastructure projects."
+    },
+    {
+        "question": "Sneha contracted with Ramesh to buy a painting. Ramesh delivered only part of the agreed art collection, which could be valued separately. Can Sneha seek specific performance for that part?",
+        "answer": "Yes. Under Section 12(4), where a part of the contract is independent and capable of performance, the court may order specific performance of that part."
+    },
+    {
+        "question": "Amit was promised a parcel of land by a trust in Hyderabad as part of a settlement. The trustee later refused to transfer it. Can Amit enforce the agreement?",
+        "answer": "Yes. Under Section 11, contracts performed wholly or partly in fulfilment of a trust are specifically enforceable."
+    },
+    {
+        "question": "Meera agreed to sell her house to Kunal, but before completion, she mortgaged it for an amount less than the purchase price. Can Kunal compel her to redeem the mortgage?",
+        "answer": "Yes. Under Section 13(1)(c), Kunal can compel Meera to redeem the mortgage and transfer unencumbered title."
+    },
+    {
+        "question": "Rohini contracted to lease a shop to Arjun for five years. The contract was signed before her company was incorporated. After incorporation, the company refused to honour it. Can Arjun enforce it?",
+        "answer": "Yes. Under Section 15(h), if promoters entered into the contract for the company's purposes and the company accepted it, Arjun can seek specific performance."
+    },
+    {
+        "question": "Dev entered into an agreement with a theatre actor to perform in his play for three months. The actor backed out, and Dev sought specific performance. Will it be granted?",
+        "answer": "No. Under Section 14(c), contracts based on personal skill and continuous duties cannot be specifically enforced."
+    },
+    {
+        "question": "Rajesh purchased land from Suresh, but later discovered the contract had a clause mistakenly omitted due to a typographical error. Can Rajesh seek rectification?",
+        "answer": "Yes. Under Section 26, if the written contract fails to reflect the parties' real intention due to mutual mistake, the court may rectify it."
+    },
+    {
+        "question": "Ishita obtained a decree for specific performance of a property purchase but failed to pay the balance within the court's timeline. Can the seller seek rescission?",
+        "answer": "Yes. Under Section 28(1), the seller can apply for rescission if the purchaser defaults on payment within the prescribed period."
+    },
+    {
+        "question": "Arun signed a sale agreement for land in Mumbai but later found it was void for illegality not apparent on its face, with the seller more at fault. Can Arun rescind the contract?",
+        "answer": "Yes. Under Section 27(1)(b), he can seek rescission as the contract is unlawful and the defendant bears greater blame."
+    },
+    {
+        "question": "Nisha signed a promissory note under coercion. She fears it may be used against her in future. Can she have it cancelled?",
+        "answer": "Yes. Under Section 31, she can sue to have the voidable instrument cancelled to prevent serious injury."
+    },
+    {
+        "question": "Manoj's neighbour began constructing a wall that would block his only access road. Can Manoj seek an injunction?",
+        "answer": "Yes. Under Section 38(3)(c), if monetary compensation is inadequate, a perpetual injunction may be granted to prevent infringement of property rights."
+    },
+    {
+        "question": "A textile manufacturer agreed not to sell designs to competitors for one year but breached the clause. Can the buyer seek an injunction?",
+        "answer": "Yes. Under Section 42, courts may grant injunctions to enforce negative covenants even if affirmative obligations cannot be specifically enforced."
+    },
+    {
+        "question": "Pooja owns a plot in Delhi. She suspects that a fraudulent sale deed has been registered in someone else's favour. Can she seek a declaration of title?",
+        "answer": "Yes. Under Section 34, she can sue for a declaration of her legal right to the property."
+    },
+    {
+        "question": "Kiran entered into a contract for continuous supply of milk to a dairy for ten years. The dairy sought specific performance after Kiran stopped supply. Will the court enforce it?",
+        "answer": "No. Under Section 14(b), contracts involving continuous duties that courts cannot supervise are not specifically enforceable."
+    },
+    {
+        "question": "Sahil contracted to buy a rare diamond from Neeraj. Before delivery, the diamond was stolen. Can Sahil compel performance?",
+        "answer": "No. Under Section 12 and the Explanation, performance is impossible if the subject matter no longer exists."
+    },
+    {
+        "question": "A company agreed to sell machinery to a buyer but later sold it to another party despite receiving full payment. Can the buyer compel delivery?",
+        "answer": "Yes. Under Section 7 and Section 8(b), specific movable property can be recovered when monetary compensation is inadequate."
+    },
+    {
+        "question": "Tarun obtained substituted performance by hiring another contractor after the original contractor defaulted. Later, he sued for specific performance of the original contract. Is he entitled?",
+        "answer": "No. Under Section 16(a) and Section 20(3), once substituted performance is obtained, specific performance cannot be claimed."
+    },
+    {
+        "question": "Varun leased equipment from Raghav for three years. After one year, Raghav tried to repossess it without cause. Can Varun recover possession?",
+        "answer": "Yes. Under Section 7 and Section 6, Varun can sue to recover possession as he holds a temporary right."
+    },
+    {
+        "question": "Leena and Mohan entered into a written contract, but Mohan claims there was an oral variation agreed upon later. Can Leena enforce the original contract without accepting the variation?",
+        "answer": "No. Under Section 18(c), if parties have varied the terms after execution, the plaintiff must accept the variation to seek specific performance."
+    },
+    {
+        "question": "Priya was a tenant in a flat in Bengaluru. While she was on a holiday, her landlord, Mr. Sharma, changed the locks and threw her belongings out, dispossessing her without any court order. Mr. Sharma claims he is the rightful owner and can do as he pleases. Can Priya get possession back quickly without having to prove her complete tenancy rights? What is the time limit for this action?",
+        "answer": "Yes. Under Section 6 of the Specific Relief Act, 1963, a person dispossessed of immovable property without their consent and otherwise than in due course of law can sue to recover possession. In this suit, the court will not examine the title of the property. Priya only needs to prove her prior possession and the illegal dispossession. The landlord's title is not a valid defense in a Section 6 suit. However, she must file this suit within six months from the date of dispossession."
+    },
+    {
+        "question": "A famous painter, M.F. Husain's last masterpiece, was entrusted to an art gallery in Delhi for an exhibition. The gallery owner, Mr. Kapoor, refuses to return the painting to the painter's son, Arjun, after the exhibition, intending to sell it privately. Arjun files a suit for its return. Mr. Kapoor argues that he is willing to pay monetary compensation for the painting's market value. Will the court accept his argument?",
+        "answer": "No, the court will likely not accept Mr. Kapoor's argument. According to Section 8(c) of the Act, a person in possession of a specific movable property can be compelled to deliver it when it would be extremely difficult to ascertain the actual damage caused by its loss. A unique masterpiece's value is not merely its market price; it has unique artistic and sentimental value that money cannot replace. The court will presume that compensation is not adequate relief and will order the specific delivery of the painting to Arjun."
+    },
+    {
+        "question": "A tech startup, 'CodeCrafters', signed a contract with a celebrity developer, Rohan, to lead their flagship AI project for two years. The contract requires Rohan's unique coding skills and project management style. Six months in, Rohan gets a better offer and quits. Can CodeCrafters go to court to get a decree of specific performance to compel Rohan to complete the two-year term?",
+        "answer": "No. Under Section 14(c) of the Act, a contract which is so dependent on the personal qualifications of the parties that the court cannot enforce specific performance of its material terms cannot be specifically enforced. Rohan's unique skills are a personal qualification. The court cannot supervise his work to ensure he performs as per the contract. CodeCrafters' remedy would be to sue for damages for the breach of contract."
+    },
+    {
+        "question": "Aditi agrees to buy a 2-acre plot of land from Bhavesh for Rs. 50 lakhs. She pays an advance of Rs. 5 lakhs. Later, Bhavesh refuses to sell. Aditi sues for specific performance. In her lawsuit, she only asks for the sale deed to be executed. During the trial, she realizes she will also incur significant costs due to the delay. Can she claim monetary compensation at this stage?",
+        "answer": "Yes. According to the proviso to Section 21(5) of the Act, even if the plaintiff has not initially claimed compensation in the plaint, the court shall, at any stage of the proceeding, allow her to amend the plaint to include a claim for such compensation. Therefore, Aditi can amend her suit to claim compensation for the breach in addition to the specific performance of the contract."
+    },
+    {
+        "question": "Anjali's uncle, Ramesh, starts spreading a rumour that Anjali was not legally adopted by her deceased parents, thereby challenging her status and right to inherit their property. This is causing her serious social and personal injury. Anjali has all the official adoption documents. She doesn't want to sue for property yet, but wants to stop the uncle's claims. What specific relief can she seek?",
+        "answer": "Anjali can file a suit for a declaratory decree under Section 34 of the Act. She is entitled to a 'legal character' as the adopted daughter, and her uncle is denying this right. She can institute a suit against him and the court may, in its discretion, make a declaration that she is the legally adopted daughter. In this case, since she is seeking to establish her status, she need not ask for any further relief like possession of property."
+    },
+    {
+        "question": "'Evergreen Landscapers' signs a 3-year contract to maintain the gardens of a luxury hotel, 'The Grand Palace'. The work involves daily supervision, watering, and pruning. After one year, Evergreen's performance drops, and the gardens become shabby. The hotel sues to force Evergreen to perform their duties for the remaining two years. Is this suit maintainable?",
+        "answer": "No, the suit for specific performance is not maintainable. Section 14(b) of the Act states that a contract, the performance of which involves a continuous duty that the court cannot supervise, cannot be specifically enforced. Maintaining a garden is a continuous, daily task, and the court cannot practically oversee it for two years. The hotel's appropriate remedy is to terminate the contract, hire another agency, and sue Evergreen for damages and the extra costs incurred (substituted performance under Section 20)."
+    },
+    {
+        "question": "A company, 'Riverfront Infra', is building a crucial bridge over the Yamuna in Agra, which is an infrastructure project under the Act's Schedule. A local shopkeeper, whose business is temporarily affected by the construction, files a suit seeking an injunction to stop the construction work, alleging a minor deviation from the approved plan. Can the court grant such an injunction?",
+        "answer": "No. Under Section 20A of the Act, no injunction shall be granted by a court in a suit involving a contract relating to an infrastructure project specified in the Schedule, where granting the injunction would cause impediment or delay in the progress or completion of the project. Since the bridge is a scheduled infrastructure project, the court is barred from granting an injunction that would halt its progress."
+    },
+    {
+        "question": "Karan agrees to sell his apartment in Mumbai to Preeti for Rs. 2 crore. The sale agreement is drafted by a clerk, who mistakenly writes the apartment number as '701' instead of the correct '107'. All other details are correct, and both parties signed it believing it was for apartment 107. When Karan later tries to back out using this clerical error, what can Preeti do?",
+        "answer": "Preeti can file a suit under Section 26 of the Act to have the instrument rectified. Since the written contract does not express the real intention of the parties due to a mutual mistake, the court can direct the rectification of the instrument to reflect the correct apartment number '107'. Under Section 26(3), she can also pray in the same suit for the specific performance of the rectified contract."
+    },
+    {
+        "question": "Rahul, a minor, is fraudulently induced by Mr. Verma to sign a contract to sell his inherited property. On attaining majority, Rahul realizes the fraud and the grossly inadequate sale price. He wants to nullify the contract. What remedy does he have under the Specific Relief Act?",
+        "answer": "Rahul can file a suit under Section 31 of the Act for the cancellation of the instrument (the sale contract). Since the instrument is voidable against him due to the fraud and his minority at the time of signing, and he has a reasonable apprehension that if left outstanding it may cause him serious injury, he can sue to have it adjudged voidable and cancelled by the court."
+    },
+    {
+        "question": "A startup, 'Future Motors', entered into a contract with 'BatteryTech Inc.' for the supply of 10,000 custom-designed battery packs. BatteryTech failed to deliver on time. Future Motors, needing the batteries urgently, gave a 30-day written notice to BatteryTech to perform the contract. After BatteryTech failed to comply, Future Motors contracted with another supplier, 'PowerUp Ltd.', at a higher cost. Can Future Motors now sue BatteryTech for specific performance?",
+        "answer": "No. According to Section 14(a) and Section 20 of the Act, a party who has obtained substituted performance of the contract cannot claim specific performance. Since Future Motors has already engaged PowerUp Ltd. to perform the contract after giving due notice, they have exercised their option of substituted performance. Their remedy now is to recover the expenses and costs incurred from the defaulting party, BatteryTech, but they cannot seek specific performance."
+    },
+    {
+        "question": "Sunita agrees to sell a house to David for Rs. 80 lakhs. David pays Rs. 75 lakhs. The remaining Rs. 5 lakhs is a very small part of the total price. However, Sunita is unable to give vacant possession of one small room in the house which is legally occupied by a statutory tenant who cannot be evicted. The value of this deficiency can be monetarily compensated. Can David still get the house?",
+        "answer": "Yes. Under Section 12(2) of the Act, where a party is unable to perform a small portion of the contract which admits of compensation in money, the court may, at the suit of either party, direct specific performance of the part that can be performed and award compensation for the deficiency. David can sue to get the house and the court can order Sunita to execute the sale, while also awarding David monetary compensation for the room she cannot deliver."
+    },
+    {
+        "question": "Sameer agrees to sell a 10-acre agricultural land to 'Organic Farms Ltd.' for Rs. 1 crore. It turns out that a 4-acre portion of this land is under litigation and Sameer cannot transfer a clear title for it. This portion is a considerable part of the whole property. Can Organic Farms compel Sameer to sell the remaining 6 acres?",
+        "answer": "Yes, but with conditions. As per Section 12(3) of the Act, where the unperformable part is considerable, the buyer (Organic Farms) can compel the seller (Sameer) to perform the part he can, provided two conditions are met. First, Organic Farms must pay the full agreed price of Rs. 1 crore without any reduction. Second, they must relinquish all claims to the performance of the remaining 4 acres and any right to compensation for the deficiency. If they agree to these terms, the court can direct Sameer to sell the 6 acres."
+    },
+    {
+        "question": "Ravi has a registered title deed for a plot of land in Jaipur. He discovers that his neighbor, Mohan, has encroached upon a part of it and started construction. What is the proper legal procedure for Ravi to recover his property based on his ownership rights?",
+        "answer": "Under Section 5 of the Act, a person entitled to the possession of specific immovable property may recover it in the manner provided by the Code of Civil Procedure, 1908. Ravi must file a regular civil suit for recovery of possession based on his title. He will need to prove his ownership through the title deed, and the court can then order Mohan to be evicted and possession restored to Ravi."
+    },
+    {
+        "question": "Alia entrusts her vintage car to a mechanic, Boman, for restoration. Boman is acting as her agent for this purpose. After the work is done, Boman refuses to return the car, demanding an exorbitant and baseless additional charge. Can Alia compel Boman to return the specific car?",
+        "answer": "Yes. According to Section 8(a) of the Act, a person can be compelled to specifically deliver a movable property when the thing claimed is held by the defendant as the agent or trustee of the plaintiff. Since Boman was holding the car as Alia's agent for restoration, she can file a suit to compel its specific delivery."
+    },
+    {
+        "question": "Promoters of a new company, 'Health-First Pharma Ltd.', entered into a contract to purchase a factory premises before the company was officially incorporated. The purchase was for the company's stated purpose and was within the terms of its eventual incorporation. After incorporation, the company formally adopted the contract and communicated this to the seller. If the seller now backs out, can the company sue for specific performance?",
+        "answer": "Yes. As per Section 15(h) of the Act, when promoters of a company have entered into a contract for the purposes of the company before its incorporation, the company may obtain specific performance, provided the contract is warranted by the terms of the incorporation and the company has accepted the contract and communicated such acceptance to the other party. Both conditions are met here, so Health-First Pharma Ltd. can sue."
+    },
+    {
+        "question": "Vikram agrees to sell his plot to Ayesha for Rs. 20 lakhs. The agreement stipulates that Ayesha must pay the amount in four equal installments on specific dates. Ayesha pays the first two installments on time but defaults on the third, which is an essential term of the contract. Can Ayesha later sue Vikram for specific performance of the contract?",
+        "answer": "No. Under Section 16(b) of the Act, specific performance of a contract cannot be enforced in favour of a person who violates an essential term of the contract that on his part remains to be performed. Since timely payment of installments was an essential term and Ayesha violated it, she is barred from seeking the relief of specific performance."
+    },
+    {
+        "question": "Raj agrees to sell his flat to Simran. Simran files a suit for specific performance. However, during the proceedings, her lawyer fails to specifically plead that 'Simran has performed and has always been ready and willing to perform her essential terms of the contract'. The evidence clearly shows her readiness. Will the suit fail merely due to this omission in the pleading?",
+        "answer": "No, it will not necessarily fail. While the original law required a plaintiff to 'aver and prove' readiness and willingness, the 2018 amendment to Section 16(c) changed the wording to 'who fails to prove'. This means the focus is now on the proof rather than the specific pleading (averment). As long as Simran can prove to the court through evidence that she was ready and willing, the suit can succeed despite the imperfect pleading."
+    },
+    {
+        "question": "A local vigilante group files a suit to stop a bar from operating in their neighborhood, claiming it's a public nuisance and a violation of local penal regulations. They seek specific relief to enforce these penal laws. Can the court grant this relief?",
+        "answer": "No. According to Section 4 of the Act, specific relief can be granted only for the purpose of enforcing individual civil rights and not for the mere purpose of enforcing a penal law. The group's suit is aimed at enforcing penal laws, not a specific civil right they hold. Therefore, the court cannot grant specific relief in this case."
+    },
+    {
+        "question": "A trustee, without the authority to do so under the trust deed, enters into a contract to sell a piece of trust property. The sale is in breach of the trust's objectives. Can the buyer enforce this contract against the trust?",
+        "answer": "No. As per Section 11(2) of the Act, a contract made by a trustee in excess of his powers or in breach of trust cannot be specifically enforced. Since the sale was beyond the trustee's powers and a breach of trust, the court will refuse to grant a decree for specific performance to the buyer."
+    },
+    {
+        "question": "Arun contracts to sell a property to Fatima, believing he has a perfect title. Later, it is discovered that his cousin has a legal share in the property, making Arun's title imperfect. Fatima learns that the cousin is legally bound to concur with the sale if Arun requests it. What right does Fatima have in this situation?",
+        "answer": "Under Section 13(b) of the Act, where the concurrence of another person is necessary to validate the title and they are bound to concur at the vendor's request, the purchaser may compel the vendor to procure such concurrence. Therefore, Fatima can compel Arun to get his cousin's concurrence to make the title good and complete the sale."
+    },
+    {
+        "question": "A singer signs a contract with an event company. The contract has two parts: an 'affirmative' agreement to perform at their New Year's Eve show, and a 'negative' agreement not to perform at any other competing show in the same city during the last week of December. The singer later backs out of the show. The court cannot compel her to sing (specific performance), but can it enforce the negative part of the deal?",
+        "answer": "Yes. According to Section 42 of the Act, even if the court is unable to compel specific performance of the affirmative agreement (to sing), it is not precluded from granting an injunction to perform the negative agreement (not to sing elsewhere). Provided the event company has fulfilled its part of the contract, the court can grant an injunction restraining the singer from performing at any competing show."
+    },
+    {
+        "question": "Deepak is induced by fraud to enter into a contract with Rohan. Deepak later discovers the fraud but continues to accept benefits under the contract for several months. Later still, he files a suit to rescind the contract. Is the court likely to grant rescission?",
+        "answer": "No, the court is likely to refuse rescission. Under Section 27(2)(a) of the Act, the court may refuse to rescind a contract where the plaintiff has expressly or impliedly ratified it. By continuing to accept benefits after discovering the fraud, Deepak has impliedly ratified the contract, thereby losing his right to have it rescinded."
+    },
+    {
+        "question": "A court grants a decree of specific performance for the sale of land in favour of the buyer, Chetan, against the seller, Geeta. The decree requires Chetan to pay the balance sale price within 90 days. Chetan fails to pay within the specified period. What can Geeta do?",
+        "answer": "Under Section 28 of the Act, Geeta, the seller, can apply in the same suit in which the decree was made to have the contract rescinded. The court, on her application, may rescind the contract due to Chetan's failure to pay the purchase money within the time allowed by the decree."
+    },
+    {
+        "question": "A developer, 'Sky High Constructions', gets a court decree for specific performance of a contract for land purchase. In the same suit, they had also asked for possession of the property upon execution of the sale deed. The seller executes the deed but refuses to hand over possession. Does the developer need to file a fresh suit for possession?",
+        "answer": "No. Under Section 22 of the Act, a person suing for specific performance of a contract for the transfer of immovable property may also ask for possession. Since the developer had already asked for this relief in the suit, the court can grant the relief of possession in the same proceedings. A fresh suit is not required."
+    },
+    {
+        "question": "Nisha has a valuable family heirloom, a necklace, which she has lent to her friend, Meera. Meera, in turn, wrongfully sells the necklace to a jeweller, Mr. Jain. Can Nisha compel Mr. Jain to deliver the necklace to her?",
+        "answer": "Yes. Under Section 8(d) of the Act, a person can be compelled to specifically deliver a movable property when the possession of the thing claimed has been wrongfully transferred from the plaintiff. Since Meera wrongfully transferred possession of the necklace from Nisha (the rightful owner), Nisha can sue Mr. Jain and compel him to deliver it back to her."
+    }
+]

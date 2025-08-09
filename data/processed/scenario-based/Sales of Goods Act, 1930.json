@@ -1,0 +1,198 @@
+[
+    {
+        "question": "Rohit from Mumbai agrees to buy 500 kg of rice from Meera for ₹25,000, with delivery in 10 days. Before delivery, the rice stock is destroyed in a warehouse fire without fault of either party. Can Rohit still demand delivery?",
+        "answer": "No. Under Section 8 of the Sale of Goods Act, 1930, if specific goods perish without fault of either party before the risk passes to the buyer, the agreement is void."
+    },
+    {
+        "question": "Anita purchases a new washing machine from a dealer in Delhi. Upon delivery, she finds it does not match the model described in the contract. Can she reject the goods?",
+        "answer": "Yes. Under Section 15, in a sale by description, goods must correspond with the description. Failure to do so allows the buyer to reject them."
+    },
+    {
+        "question": "Vikram orders 100 custom-made chairs from a furniture manufacturer in Jaipur, specifying they must support at least 150 kg. Upon use, several chairs break under 120 kg weight. Is the seller liable?",
+        "answer": "Yes. Under Section 16(1), if the buyer specifies a purpose and relies on the seller's skill, there is an implied condition that goods will be fit for that purpose."
+    },
+    {
+        "question": "Rajesh sells his old car to Sunil but forgets to disclose that the vehicle is under a bank loan hypothecation. Later, the bank seizes the car. Can Sunil claim compensation?",
+        "answer": "Yes. Under Section 14(c), there is an implied warranty that goods shall be free from undisclosed encumbrances."
+    },
+    {
+        "question": "Kavita buys a silk saree by sample from a textile merchant in Varanasi. When delivered, the saree matches the sample but not the description mentioned in the invoice. Can she reject it?",
+        "answer": "Yes. Under Section 15, in a sale by sample and description, goods must match both the sample and the description."
+    },
+    {
+        "question": "A farmer in Punjab agrees to sell 200 kg of wheat to a trader. The trader collects only 100 kg and refuses the rest. Can the farmer recover damages?",
+        "answer": "Yes. Under Section 56, if the buyer wrongfully refuses to accept goods, the seller can sue for damages for non-acceptance."
+    },
+    {
+        "question": "Manoj buys machinery from a seller in Chennai with payment due on delivery. Manoj refuses to pay upon delivery. Can the seller retain possession of the machinery?",
+        "answer": "Yes. Under Section 47(1)(a), an unpaid seller has a lien on goods when sold without any credit terms."
+    },
+    {
+        "question": "An export company in Kochi sells spices to a buyer in Dubai. The goods are handed to a shipping company but the buyer becomes insolvent before delivery. Can the seller stop the goods?",
+        "answer": "Yes. Under Section 50, an unpaid seller can stop goods in transit if the buyer becomes insolvent."
+    },
+    {
+        "question": "A jewellery shop in Surat delivers gold ornaments to a customer, who retains them beyond the return approval period without payment. Has ownership transferred?",
+        "answer": "Yes. Under Section 24(b), retention beyond agreed or reasonable time without rejection passes property to the buyer."
+    },
+    {
+        "question": "Ramesh buys 500 kg of sugar. The seller delivers 550 kg. Can Ramesh reject the excess and accept only the contracted amount?",
+        "answer": "Yes. Under Section 37(2), the buyer may accept the contracted quantity and reject the rest."
+    },
+    {
+        "question": "A wholesaler sends goods to a buyer without a fixed delivery time. After an unreasonable delay, the goods deteriorate. Who bears the loss?",
+        "answer": "The seller bears the loss if the delay was due to their fault, as per Section 26 proviso."
+    },
+    {
+        "question": "Priya buys a fridge, but the seller reserves the right of disposal until full payment is made. Priya resells it before paying. Is the resale valid?",
+        "answer": "No. Under Section 25, if the right of disposal is reserved, property does not pass until conditions are fulfilled."
+    },
+    {
+        "question": "A company orders raw materials at a fixed price. Later, the government increases excise duty. Can the seller recover the increased tax from the buyer?",
+        "answer": "Yes. Under Section 64A(a), the seller can add the increased tax amount to the contract price unless agreed otherwise."
+    },
+    {
+        "question": "An auctioneer in Bengaluru accepts bids on behalf of a seller but also places secret bids to raise the price. Can the buyer void the sale?",
+        "answer": "Yes. Under Section 64(6), pretended bidding by the seller makes the sale voidable at the buyer's option."
+    },
+    {
+        "question": "A seller delivers goods mixed with non-conforming items. Can the buyer accept some and reject the rest?",
+        "answer": "Yes. Under Section 37(3), the buyer may accept goods as per the contract and reject the remainder."
+    },
+    {
+        "question": "A buyer in Kolkata accepts goods but later finds a minor defect. Can he still claim damages?",
+        "answer": "Yes. Under Section 59, for breach of warranty, the buyer can claim damages even after acceptance."
+    },
+    {
+        "question": "A truckload of apples is delivered to a buyer, but the buyer refuses to unload them. Can the seller recover storage costs?",
+        "answer": "Yes. Under Section 44, the seller can recover reasonable charges for care and custody if the buyer neglects to take delivery."
+    },
+    {
+        "question": "During transit, goods are damaged at sea because the seller failed to notify the buyer to insure them. Who bears the loss?",
+        "answer": "The seller bears the loss, as per Section 39(3), if he fails to notify the buyer to insure goods in sea transit."
+    },
+    {
+        "question": "A buyer takes delivery of machinery but fails to pay on the agreed date. Can the seller sue for the price?",
+        "answer": "Yes. Under Section 55(1), if property has passed and the buyer refuses payment, the seller may sue for the price."
+    },
+    {
+        "question": "A trader in Delhi buys goods described as 'Grade A'. Upon inspection, they are of inferior quality. Can he reject them?",
+        "answer": "Yes. Under Section 16(2), in a sale by description from a seller dealing in such goods, there is an implied condition of merchantable quality."
+    },
+    {
+        "question": "A buyer receives goods and uses them in production without notifying rejection. Is he deemed to have accepted them?",
+        "answer": "Yes. Under Section 42, using goods inconsistently with seller's ownership amounts to acceptance."
+    },
+    {
+        "question": "A seller delivers part of the goods under a contract without intending to deliver the rest. Does this pass property for the remainder?",
+        "answer": "No. Under Section 34, part delivery intending to sever from the whole does not pass property in the remainder."
+    },
+    {
+        "question": "The buyer pays for goods in advance, but the seller fails to deliver them. Can the buyer recover the price?",
+        "answer": "Yes. Under Section 61(1)(b), the buyer can sue for refund with interest from the date of payment."
+    },
+    {
+        "question": "A person buys goods from someone who obtained them under a voidable contract not yet rescinded. Can the buyer get a good title?",
+        "answer": "Yes. Under Section 29, if the buyer acts in good faith and without notice of defect, they get a good title."
+    },
+    {
+        "question": "Aarav, a collector, agrees to buy a specific vintage 1948 Rolls-Royce from a dealer, Mr. Khan, for a fixed price. The contract is signed on Monday. However, unknown to both Aarav and Mr. Khan, the garage where the car was stored had burned down on Sunday night, completely destroying the car. Is Aarav obligated to pay for the car?",
+        "answer": "No, Aarav is not obligated to pay. According to Section 7 of the Sale of Goods Act, 1930, a contract for the sale of specific goods is void if the goods, without the knowledge of the seller, have perished at the time the contract was made. Since the car was destroyed before the contract was signed, the contract is void."
+    },
+    {
+        "question": "Priya, a farmer, goes to 'Krishi Seva Kendra' and tells the owner she needs a powerful water pump specifically for irrigating her 10-acre wheat field, which requires a certain flow rate. The owner recommends a particular model. Priya buys it, but the pump is not powerful enough and cannot irrigate the field effectively. Does Priya have any recourse against the seller?",
+        "answer": "Yes, Priya has recourse. As per Section 16(1), when a buyer makes known the particular purpose for which goods are required and relies on the seller's skill or judgment, there is an implied condition that the goods will be reasonably fit for that purpose. Since the pump is not fit for the stated purpose, the seller has breached this implied condition."
+    },
+    {
+        "question": "Sunita orders 50 custom-designed chairs from a furniture maker for her new cafe. The contract is for the sale of the chairs, but they are yet to be manufactured. What is the legal term for these chairs at the time of the contract?",
+        "answer": "According to Section 2(6) of the Sale of Goods Act, 1930, the chairs are defined as 'future goods'. This term refers to goods that are to be manufactured, produced, or acquired by the seller after the making of the contract of sale."
+    },
+    {
+        "question": "A textile mill in Surat agrees to sell 1,000 meters of a specific fabric to a garment exporter in Mumbai. The contract does not specify a price, nor a method for determining it. The exporter accepts the delivery. Is the exporter liable to pay, and if so, how much?",
+        "answer": "Yes, the exporter is liable to pay. According to Section 9(2), where the price is not determined by the contract or an agreed manner, the buyer must pay the seller a 'reasonable price'. What constitutes a reasonable price is a question of fact based on the circumstances of the case, such as the market rate for that fabric at the time of delivery."
+    },
+    {
+        "question": "Rohan buys a laptop from an electronics store. The sales agreement includes a clause stating, 'The seller provides a one-year warranty against manufacturing defects.' Two months later, the laptop's screen flickers due to a defect. Can Rohan demand a full refund and return the laptop?",
+        "answer": "No, Rohan cannot demand a full refund and return the laptop based on this clause. According to Section 12(3), a 'warranty' is a stipulation collateral to the main purpose of the contract, the breach of which gives rise to a claim for damages but not a right to reject the goods and treat the contract as repudiated. Rohan can claim damages (e.g., the cost of repair or replacement of the screen) but cannot reject the laptop itself."
+    },
+    {
+        "question": "A gallery sends a painting to a potential buyer, Ms. Devi, on an 'on sale or return' basis, giving her 14 days to make a decision. After 5 days, Ms. Devi, without informing the gallery, sells the painting to her friend. A week later, the gallery asks for the painting back. Who is the legal owner of the painting?",
+        "answer": "Ms. Devi's friend is the legal owner. As per Section 24(a), when goods are delivered on approval, the property passes to the buyer when they do any act adopting the transaction. Selling the painting to her friend is an act adopting the transaction. Therefore, the ownership passed to Ms. Devi at that moment, and she was then able to transfer good title to her friend. The gallery's claim would be against Ms. Devi for the price of the painting."
+    },
+    {
+        "question": "'Chennai Spices' agrees to sell 500 kgs of turmeric powder to a buyer in Malaysia. They deliver the crates to a shipping company for transport to Malaysia. Once the goods are on the ship, who bears the risk of loss or damage to the goods, assuming no other agreement exists?",
+        "answer": "The buyer in Malaysia bears the risk. According to Section 26, unless otherwise agreed, the goods remain at the seller's risk until the property therein is transferred to the buyer. Under Section 23(2), when the seller delivers the goods to a carrier for transmission to the buyer and does not reserve the right of disposal, the property in the goods passes to the buyer. Therefore, once the goods were delivered to the shipping company, ownership and risk passed to the buyer."
+    },
+    {
+        "question": "Amit buys a used car from Neha. Neha had acquired the car under a hire-purchase agreement and had not yet paid all the instalments, a fact she did not disclose to Amit. The finance company, which is the true owner, later seizes the car from Amit. What legal right has Neha breached?",
+        "answer": "Neha has breached the implied condition as to title under Section 14(a). This section implies a condition that in a case of a sale, the seller has a right to sell the goods. Since Neha was not the full owner and did not have the right to sell, she breached this fundamental condition, and Amit can sue her for the full purchase price he paid."
+    },
+    {
+        "question": "A supermarket advertises a special offer on 'Organic Apples'. A customer, Karan, buys a bag of these apples based on the description. Upon reaching home, he discovers they are regular, non-organic apples. Is this a breach of contract?",
+        "answer": "Yes, this is a breach of an implied condition. According to Section 15 (Sale by description), when there is a contract for the sale of goods by description, there is an implied condition that the goods must correspond with the description. Selling regular apples under the description 'Organic Apples' is a breach of this condition."
+    },
+    {
+        "question": "A wholesaler agrees to sell a specific lot of 100 sealed television sets to a retailer. The retailer inspects one set, which works perfectly, and agrees to the purchase. The contract states 'sale by sample'. Upon delivery, it's found that 30 of the TVs have a defect that was not apparent on a reasonable examination of the sample. Can the retailer reject the entire shipment?",
+        "answer": "Yes, the retailer can likely reject the entire shipment. According to Section 17(2)(c), in a contract for sale by sample, there is an implied condition that the goods shall be free from any defect, rendering them unmerchantable, which would not be apparent on reasonable examination of the sample. The hidden defect in 30 TVs breaches this condition, giving the retailer the right to reject the goods."
+    },
+    {
+        "question": "'Pune Granites' agrees to sell a specific, identified block of marble to a sculptor. The contract is made, but the payment and delivery are scheduled for the next week. A fire in the warehouse destroys the marble block before the delivery date. Who bears the loss?",
+        "answer": "The sculptor (the buyer) bears the loss. According to Section 20, in an unconditional contract for the sale of specific goods in a deliverable state, the property in the goods passes to the buyer when the contract is made. It is immaterial that payment or delivery is postponed. Since ownership passed to the sculptor when the contract was made, the risk also passed to him as per Section 26 (Risk prima facie passes with property)."
+    },
+    {
+        "question": "A farmer agrees to sell his entire 'next season's potato crop' from a specific field to a chip company. Is this a valid contract of sale?",
+        "answer": "Yes, this is a valid contract. According to Section 6(1), the goods which form the subject of a contract of sale may be 'future goods'. Section 6(3) clarifies that where a seller purports to effect a present sale of future goods, the contract operates as an 'agreement to sell' the goods."
+    },
+    {
+        "question": "Bimal agrees to buy 10 tonnes of steel from 'Tata Steel'. The seller is required to weigh the steel from a larger stock to separate the 10 tonnes for Bimal. Before the weighing is done, the entire stock is damaged in a flood. Has the ownership of 10 tonnes of steel passed to Bimal?",
+        "answer": "No, the ownership has not passed to Bimal. As per Section 22, where there is a contract for the sale of specific goods in a deliverable state but the seller is bound to weigh, measure, or test them to ascertain the price, the property does not pass until such act is done and the buyer has notice of it. Since the steel was not weighed, ownership and risk remained with the seller."
+    },
+    {
+        "question": "An office orders 50 office chairs from a supplier. The supplier delivers only 45 chairs. What are the office's rights in this situation?",
+        "answer": "According to Section 37(1), where the seller delivers a quantity of goods less than contracted, the buyer has two options: they may reject the 45 chairs entirely, or they may accept the 45 chairs and pay for them at the contract rate."
+    },
+    {
+        "question": "Deepak sells his machinery to Fatima on credit and delivers it. A week later, Deepak learns that Fatima is insolvent and will be unable to pay. The machinery is currently on a truck, being transported by a third-party logistics company to Fatima's factory. What right can Deepak exercise?",
+        "answer": "Deepak, as an unpaid seller, can exercise the 'right of stoppage in transit' under Section 50. Since the buyer has become insolvent and the goods are in the course of transit with a carrier, Deepak can resume possession of the goods by giving notice to the logistics company and can retain them until he is paid."
+    },
+    {
+        "question": "A bookseller sells a book to a customer who pays by cheque. The customer takes the book home. The next day, the cheque bounces. Is the bookseller still considered an 'unpaid seller'?",
+        "answer": "Yes. According to Section 45(1)(b), a seller is deemed an 'unpaid seller' when a bill of exchange or other negotiable instrument (like a cheque) has been received as conditional payment, and the condition on which it was received has not been fulfilled due to the dishonour of the instrument."
+    },
+    {
+        "question": "A leather goods manufacturer in Kanpur sells 100 jackets to a retailer in Delhi, with payment due on delivery. The retailer wrongfully refuses to accept the delivery or pay for the jackets. What is the manufacturer's primary legal remedy?",
+        "answer": "The manufacturer's primary remedy is to sue the retailer for damages for non-acceptance. As stated in Section 56, where the buyer wrongfully neglects or refuses to accept and pay for the goods, the seller may sue him for damages for non-acceptance."
+    },
+    {
+        "question": "Alisha agrees to buy a rare, autographed manuscript from a collector for her museum. The collector later refuses to deliver it, offering to pay a cash penalty instead. Alisha wants the manuscript itself, not money. Can a court compel the collector to deliver the manuscript?",
+        "answer": "Yes, a court can compel the delivery. Under Section 58 (Specific performance), in a suit for breach of contract to deliver specific or ascertained goods, the court may, if it thinks fit, direct that the contract shall be performed specifically. Given the unique and irreplaceable nature of the manuscript, a court is likely to grant specific performance."
+    },
+    {
+        "question": "A hotel buys vegetables from a supplier. The contract specifies that delivery will happen 'by 9 AM daily'. The supplier consistently delivers at 11 AM, causing delays in the hotel's kitchen. The hotel wants to terminate the contract. Is the time of delivery considered essential to this contract?",
+        "answer": "Yes, time is likely of the essence in this contract. Section 11 states that whether a stipulation as to time is of the essence depends on the terms of the contract. For commercial contracts, like supplying a hotel kitchen, stipulations as to the time of delivery are usually considered essential conditions. The consistent breach would give the hotel the right to treat the contract as repudiated."
+    },
+    {
+        "question": "Isha sells her laptop to Varun. She continues to keep the laptop for a week to transfer her files. During that week, she fraudulently sells the same laptop to Kabir, who pays in good faith without knowing about the sale to Varun, and Isha delivers it to Kabir. Who has a better title to the laptop, Varun or Kabir?",
+        "answer": "Kabir has a better title to the laptop. According to Section 30(1), if a person who has sold goods continues in possession of them and then sells them to a second person who receives them in good faith and without notice of the previous sale, the second sale is valid. It has the same effect as if the seller (Isha) were expressly authorised by the owner (Varun) to make it."
+    },
+    {
+        "question": "A factory orders a machine. Upon delivery, the factory manager signs the delivery note and starts using the machine immediately. A week later, he discovers a defect and wants to reject the machine. Can he do so?",
+        "answer": "No, he cannot reject the machine. According to Section 42, the buyer is deemed to have accepted the goods when he does any act in relation to them which is inconsistent with the ownership of the seller. By using the machine in his factory, the manager performed an act of acceptance. His remedy is now limited to a claim for damages for breach of warranty under Section 59."
+    },
+    {
+        "question": "At an auction for farm equipment, the auctioneer, Mr. Singh, is secretly bidding on behalf of the seller to drive up the price. The sale was not notified as being subject to a right to bid on behalf of the seller. Geeta makes the winning bid. She later discovers the seller's secret bidding. What is her right?",
+        "answer": "Geeta can treat the sale as fraudulent and voidable. According to Section 64(6), if the seller makes use of pretended bidding to raise the price, the sale is voidable at the option of the buyer. Since the sale was not advertised as having a reserve or a right for the seller to bid, this practice was unlawful."
+    },
+    {
+        "question": "An importer agrees to buy coffee beans from a supplier in Vietnam. After the contract is made but before payment, the Indian government reduces the customs duty on coffee beans. The contract has no clause about taxes. Is the importer entitled to a price reduction?",
+        "answer": "Yes, the importer is entitled to a price reduction. As per Section 64A(1)(b), if a tax or duty is decreased or remitted after a contract of sale is made, the buyer may deduct the equivalent amount of the tax decrease from the contract price."
+    },
+    {
+        "question": "Anil in Mumbai sells goods to Sunil in Delhi. The contract is silent on who is responsible for arranging delivery. Is Anil obligated to send the goods to Delhi?",
+        "answer": "No, Anil is not obligated to send the goods. According to Section 36(1), apart from any express or implied contract, goods sold are to be delivered at the place at which they are at the time of the sale. It is the buyer's (Sunil's) duty to apply for delivery and take possession of the goods from the seller's (Anil's) location in Mumbai."
+    },
+    {
+        "question": "A construction company buys cement from a supplier. The supplier delivers the correct quantity of cement but also includes several bags of sand mixed in with the delivery. What can the construction company do?",
+        "answer": "The construction company has two options under Section 37(3). It can accept the goods which are in accordance with the contract (the cement) and reject the rest (the sand), or it can reject the whole delivery."
+    }
+]

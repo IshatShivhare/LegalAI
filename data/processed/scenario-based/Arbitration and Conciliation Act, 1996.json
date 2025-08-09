@@ -1,0 +1,202 @@
+[
+    {
+        "question": "A construction contract between 'InfraBuild Ltd.' and 'Metro Rail Corp.' in Delhi contains a clause: 'All disputes shall be resolved through arbitration.' A dispute over payment arises, and InfraBuild Ltd. files a civil suit in the Saket District Court. Metro Rail Corp. files its written statement defending against the claim on merits. Three months later, they realize the contract had an arbitration clause and file an application under Section 8 to refer the dispute to arbitration. Will the court allow it?",
+        "answer": "No, the court will likely reject the application. According to Section 8(1) of the Arbitration and Conciliation Act, 1996, an application to refer parties to arbitration must be made 'not later than the date of submitting his first statement on the substance of the dispute.' Since Metro Rail Corp. has already filed its written statement on the merits of the case, it has missed the deadline to apply for a reference to arbitration."
+    },
+    {
+        "question": "An Indian software company, 'CodeCrafters Pvt. Ltd.', has a dispute with a German client, 'Berlin Tech AG'. Their contract stipulates arbitration in Singapore. CodeCrafters is concerned that Berlin Tech AG is transferring its key assets out of India to avoid a potential award. The arbitral tribunal has not yet been formed. Can CodeCrafters approach an Indian court for help?",
+        "answer": "Yes. As per the proviso to Section 2(2), the provisions of Section 9 (Interim measures by Court) apply to international commercial arbitration even if the place of arbitration is outside India, unless the parties have agreed otherwise. Since the arbitral tribunal is not yet constituted, CodeCrafters can apply to the relevant High Court in India under Section 9 for an interim measure, such as an order securing the assets, to protect its interests pending the arbitration in Singapore."
+    },
+    {
+        "question": "Two business partners, Rohan and Priya, have an agreement with an arbitration clause. A dispute arises, and they need to appoint a sole arbitrator. Rohan sends a formal request to Priya suggesting a retired judge as the arbitrator. Priya receives the request but does not reply for 40 days. What is Rohan's legal recourse?",
+        "answer": "According to Section 11(5) of the Act, if the parties fail to agree on a sole arbitrator within thirty days from the receipt of a request by one party, the appointment shall be made, upon request of a party, by the High Court. Since more than 30 days have passed without Priya's agreement, Rohan can file an application before the appropriate High Court to appoint an arbitrator."
+    },
+    {
+        "question": "'Zenith Pharmaceuticals' and 'CureAll Distributors' are in arbitration. The arbitrator appointed is a highly respected lawyer. However, CureAll discovers that the arbitrator's spouse holds a significant number of shares in Zenith Pharmaceuticals. Can CureAll challenge the arbitrator?",
+        "answer": "Yes, CureAll has strong grounds to challenge the arbitrator. Section 12(1) requires a prospective arbitrator to disclose any circumstances likely to give rise to justifiable doubts as to their independence or impartiality. Explanation 1 to this section states that the grounds in the Fifth Schedule shall guide this determination. Item 10 of the Fifth Schedule lists 'A close family member of the arbitrator has a significant financial interest in one of the parties' as a ground giving rise to such doubts. The arbitrator's spouse is a close family member, and their shareholding constitutes a significant financial interest, thus making a challenge permissible."
+    },
+    {
+        "question": "In an arbitration proceeding, 'Global Exports' claims that its contract with 'SeaTrans Logistics' is void due to fraudulent misrepresentation by SeaTrans. SeaTrans argues that if the main contract is void, the arbitration clause within it also becomes void, and thus the arbitral tribunal has no jurisdiction. Is SeaTrans's argument correct?",
+        "answer": "No, SeaTrans's argument is incorrect. This situation is governed by the doctrine of separability, enshrined in Section 16(1) of the Act. It states that an arbitration clause which forms part of a contract shall be treated as an agreement independent of the other terms of the contract. Furthermore, Section 16(1)(b) clarifies that a decision by the arbitral tribunal that the main contract is null and void shall not automatically invalidate the arbitration clause. Therefore, the tribunal is competent to rule on its own jurisdiction and decide the dispute."
+    },
+    {
+        "question": "An arbitral tribunal passes an award in favour of 'Creative Designs' against 'BuildFast Constructions'. The award is a simple one-line order stating 'BuildFast Constructions must pay Rs. 50 Lakhs to Creative Designs' without giving any reasons. The parties' arbitration agreement was silent on whether reasons were required. Can BuildFast challenge this award?",
+        "answer": "Yes, BuildFast can challenge the award. Section 31(3) mandates that an arbitral award 'shall state the reasons upon which it is based,' unless the parties have explicitly agreed that no reasons are to be given, or the award is on agreed terms under Section 30. Since the agreement was silent and it was not a settlement award, the failure to provide reasons is a violation of Section 31(3), making the award liable to be set aside under Section 34."
+    },
+    {
+        "question": "An arbitral award was passed against 'Alpha Corp.' on January 10, 2023. Alpha Corp. wants to challenge it. Their lawyer files an application to set aside the award on May 5, 2023. The lawyer argues that the delay was due to a change in the company's management. Will the court accept the application?",
+        "answer": "No, the court will not accept the application. Section 34(3) prescribes a strict time limit: an application for setting aside must be made within three months from the date of receiving the award. This period can be extended by a further thirty days, but not thereafter, if the applicant shows sufficient cause for the delay. Here, the three-month period expired on April 10, 2023, and the additional 30-day condonable period expired on May 10, 2023. While the application on May 5th is within the 30-day extension, the reason provided (change in management) may not be considered 'sufficient cause' by the court, which interprets this exception strictly. Even if it were sufficient cause, an application filed after May 10th would be absolutely barred."
+    },
+    {
+        "question": "An arbitration is initiated between two Indian companies. After the pleadings are complete, the tribunal realizes the case is complex and will take at least 18 months to resolve. The statutory 12-month deadline under Section 29A is approaching. What can the tribunal or the parties do?",
+        "answer": "The parties have two options. First, under Section 29A(3), they can mutually consent to extend the period for making the award by up to six months. This would give them a total of 18 months. If they cannot agree, or if more than a six-month extension is needed, either party must apply to the Court under Section 29A(4) and (5) to extend the period. The Court can grant the extension if sufficient cause is shown."
+    },
+    {
+        "question": "PQR Ltd. wins an arbitration award against XYZ Ltd. The time for challenging the award under Section 34 has expired. XYZ Ltd. still refuses to pay. How can PQR Ltd. enforce the award?",
+        "answer": "According to Section 36(1) of the Act, once the time for making an application to set aside the arbitral award under Section 34 has expired, the award shall be enforced in the same manner as if it were a decree of the court. PQR Ltd. can file an execution petition before the competent civil court, treating the award as a court decree, and seek enforcement through measures like attachment of XYZ Ltd.'s assets or bank accounts."
+    },
+    {
+        "question": "An arbitral tribunal orders 'Dynamic IT Solutions' to pay damages to its client. The tribunal also orders that Dynamic IT Solutions must bear 100% of the arbitration costs, including the client's legal fees. The tribunal's order on costs does not provide any specific reasons. Is this order on costs valid?",
+        "answer": "The order may be vulnerable to challenge. As per Section 31A(2), the general rule is that the unsuccessful party pays the costs. However, the tribunal can make a different order, but it must 'do so for reasons to be recorded in writing'. Since the tribunal ordered one party to bear all costs but failed to record its reasons for deviating from the general rule or for the specific apportionment, that part of the award concerning costs could be challenged for non-compliance with the Act."
+    },
+    {
+        "question": "An arbitrator, after passing an award, realizes he made a calculation error, adding an extra zero to the final amount (e.g., awarded Rs. 1,00,00,000 instead of Rs. 10,00,000). This was not requested by either party. Can the arbitrator correct this on his own?",
+        "answer": "Yes. Section 33(3) of the Act empowers the arbitral tribunal to correct any computation errors, clerical or typographical errors, or any other errors of a similar nature on its own initiative. This correction must be made within thirty days from the date of the arbitral award."
+    },
+    {
+        "question": "A court refuses to grant an interim measure of protection under Section 9 requested by a party. The party is aggrieved by this refusal. Is there any further remedy available to this party?",
+        "answer": "Yes. An appeal can be filed against the court's order. Section 37(1)(b) of the Act explicitly states that an appeal shall lie from an order 'granting or refusing to grant any measure under section 9'. The party can appeal this refusal to the court authorized by law to hear appeals from original decrees of the court passing the order."
+    },
+    {
+        "question": "During conciliation proceedings between a supplier and a buyer, the buyer admits in an email to the conciliator that they were at fault for the delay in payment. The conciliation fails. The supplier then initiates arbitration and tries to use this email as evidence of admission of fault. Can the supplier do this?",
+        "answer": "No, the supplier cannot use that email as evidence. Section 81 of the Act makes evidence from conciliation proceedings inadmissible in other proceedings. Specifically, Section 81(b) states that parties shall not rely on or introduce as evidence 'admissions made by the other party in the course of the conciliation proceedings'. This rule is meant to encourage open and frank discussions during conciliation without fear of it being used against a party later."
+    },
+    {
+        "question": "A dispute between an Indian company and a UK-based company is referred to arbitration in London under the New York Convention. The Indian company wins the award. How can it enforce this award in India?",
+        "answer": "The Indian company must apply for enforcement under Part II, Chapter I of the Act (New York Convention Awards). According to Section 47, it must produce the original award (or a certified copy) and the original arbitration agreement (or a certified copy) before the appropriate High Court in India. The Court will then enforce it as a decree under Section 49, unless the UK company can prove one of the limited grounds for refusal listed in Section 48."
+    },
+    {
+        "question": "An arbitration agreement provides for a tribunal of two arbitrators. A dispute arises, and each party appoints one arbitrator. The two arbitrators proceed with the arbitration. Is the composition of this tribunal valid?",
+        "answer": "No, the composition is not valid. Section 10(1) of the Act states that the parties are free to determine the number of arbitrators, 'provided that such number shall not be an even number.' A two-member tribunal is an even number and is therefore impermissible. Any award passed by such a tribunal would be liable to be set aside under Section 34(2)(a)(v) for being in conflict with the provisions of the Act."
+    },
+    {
+        "question": "During arbitration proceedings, the respondent fails to submit their statement of defence despite multiple reminders from the tribunal. Can the tribunal treat this failure as an admission of the claimant's allegations and pass an award straight away?",
+        "answer": "No, the tribunal cannot treat the failure as an admission. According to Section 25(b), if the respondent fails to communicate his statement of defence, the arbitral tribunal 'shall continue the proceedings without treating that failure in itself as an admission of the allegations by the claimant'. The tribunal must still proceed to decide the matter based on the evidence presented by the claimant."
+    },
+    {
+        "question": "A contract between 'Agro Products Ltd.' and 'Fresh Foods Inc.' contains an arbitration clause. Agro Products initiates arbitration. During the proceedings, the parties manage to settle the dispute amicably. They want the settlement to be legally enforceable. What should they do?",
+        "answer": "The parties should request the arbitral tribunal to record their settlement in the form of an arbitral award on agreed terms, as per Section 30(2) of the Act. If the tribunal agrees, it will issue such an award. According to Section 30(4), this 'award on agreed terms' has the same status and effect as any other arbitral award on the substance of the dispute and is enforceable as a court decree."
+    },
+    {
+        "question": "A party to an arbitration is required to present a key witness who is refusing to appear before the tribunal. The arbitral tribunal does not have the power to compel a witness. How can the party ensure the witness's testimony is heard?",
+        "answer": "The party, with the approval of the arbitral tribunal, can apply to the Court for assistance in taking evidence under Section 27 of the Act. The Court may, within its competence, issue the same processes (like a summons) to the witness as it would in a suit tried before it, compelling the witness to appear before the arbitral tribunal or provide evidence."
+    },
+    {
+        "question": "An arbitration agreement is signed between a company and Mr. Ajay. During the lengthy arbitration proceedings, Mr. Ajay unfortunately passes away. Does the arbitration agreement terminate automatically?",
+        "answer": "No, the arbitration agreement does not terminate. Section 40(1) of the Act provides that an arbitration agreement shall not be discharged by the death of any party and shall be enforceable by or against the legal representative of the deceased. The proceedings can continue with Mr. Ajay's legal heirs stepping into his place."
+    },
+    {
+        "question": "In a domestic arbitration, the sum in dispute is Rs. 15,00,000. The parties have not agreed on the arbitrator's fees. How would the fee for a sole arbitrator be calculated as per the Act's model schedule?",
+        "answer": "As per the Fourth Schedule of the Act, for a dispute 'Above Rs. 5,00,000 and up to Rs. 20,00,000', the model fee is 'Rs. 45,000 plus 3.5 per cent. of the claim amount over and above Rs. 5,00,000'.\nCalculation: \nBase fee = Rs. 45,000\nAmount over Rs. 5,00,000 = Rs. 15,00,000 - Rs. 5,00,000 = Rs. 10,00,000\nPercentage fee = 3.5% of Rs. 10,00,000 = Rs. 35,000\nTotal base fee = Rs. 45,000 + Rs. 35,000 = Rs. 80,000.\nFurthermore, the Note to the schedule states that a sole arbitrator is entitled to an additional 25% on the fee. So, additional amount = 25% of Rs. 80,000 = Rs. 20,000. \nTotal fee for the sole arbitrator would be Rs. 80,000 + Rs. 20,000 = Rs. 1,00,000."
+    },
+    {
+        "question": "A lawyer is approached to be an arbitrator in a commercial dispute. The lawyer's firm had previously represented one of the parties in a completely unrelated matter three years ago, and the engagement has since terminated. Does the lawyer need to disclose this?",
+        "answer": "Yes, the lawyer must disclose this. Section 12(1) requires a prospective arbitrator to disclose in writing any past or present relationship which may give rise to justifiable doubts as to their independence. The Fifth Schedule, which guides this determination, includes item 23: 'The arbitrator's law firm has within the past three years acted for one of the parties... in an unrelated matter'. While this may not automatically disqualify the arbitrator, it is a circumstance that must be disclosed to the parties to ensure transparency."
+    },
+    {
+        "question": "An award is passed against a company. The company successfully challenges the award in court under Section 34 and gets it set aside. The limitation period for the original claim has expired in the meantime. Can the winning party re-initiate proceedings?",
+        "answer": "Yes, they can likely re-initiate proceedings. Section 43(4) of the Act provides a crucial benefit in such situations. It states that where a court sets aside an award, 'the period between the commencement of the arbitration and the date of the order of the Court shall be excluded in computing the time prescribed' by the Limitation Act, 1963, for the commencement of proceedings. This exclusion of time would prevent the claim from becoming time-barred."
+    },
+    {
+        "question": "Two parties, 'FastTrack Logistics' and 'Speedy Couriers', have an arbitration agreement. To save time and costs, they agree in writing to use the 'fast track procedure' but do not specify the number of arbitrators. How will the tribunal be composed?",
+        "answer": "According to Section 29B(2) of the Act, when parties agree to a fast track procedure, they 'may agree that the arbitral tribunal shall consist of a sole arbitrator who shall be chosen by the parties.' While the Act suggests they may agree on a sole arbitrator, if their agreement is silent, the default provisions for appointment would apply. However, the very essence and common practice of the fast track procedure under Section 29B is resolution by a sole arbitrator based on written submissions."
+    },
+    {
+        "question": "An arbitral award is passed, and details of the award, including the commercial secrets of one of the parties, are published in a law journal without their consent. Has there been a violation of the Act?",
+        "answer": "Yes, this is a violation of the Act. Section 42A, titled 'Confidentiality of information,' mandates that 'the arbitrator, the arbitral institution and the parties to the arbitration agreement shall maintain confidentially of all arbitral proceedings.' The only exception is when disclosure of the award is necessary for its implementation and enforcement. Unsolicited publication in a journal violates this mandatory duty of confidentiality."
+    },
+    {
+        "question": "An arbitration is being conducted between a contractor and a government department. The arbitrator, concerned about potential legal action against him for a tough decision, acts very cautiously and delays the proceedings. Is the arbitrator protected in any way for his actions during the arbitration?",
+        "answer": "Yes, the arbitrator has protection for actions taken in good faith. Section 42B of the Act states that 'No suit or other legal proceedings shall lie against the arbitrator for anything which is in good faith done or intended to be done under this Act or the rules or regulations made thereunder.' While this protects the arbitrator from frivolous lawsuits for decisions made in his official capacity, it does not protect actions taken in bad faith or clear dereliction of duty, such as unreasonable delay."
+    },
+    {
+    "question": "Rajiv, a manufacturer in Delhi, enters into a contract with Meera, a wholesaler in Mumbai, for the supply of 5,000 custom-designed chairs. The contract contains a clear arbitration clause. Midway, Meera refuses to take delivery, claiming defects, and files a civil suit in Mumbai. Rajiv wants the case to be referred to arbitration. Can the court refer them to arbitration?",
+    "answer": "Yes. Under Section 8 of the Arbitration and Conciliation Act, 1996, if there is a valid arbitration agreement and one party applies before submitting its first statement on the substance of the dispute, the judicial authority must refer the parties to arbitration unless it finds that no valid arbitration agreement exists."
+    },
+    {
+    "question": "Anil and Kavita sign a construction contract with an arbitration clause stating disputes will be resolved by a sole arbitrator agreed upon by both parties. A dispute arises, but they cannot agree on the arbitrator within 30 days. What legal remedy is available to appoint an arbitrator?",
+    "answer": "As per Section 11 of the Act, when parties fail to agree on the appointment of a sole arbitrator within 30 days of a request, either party can approach the High Court (in domestic arbitration) or Supreme Court (in international commercial arbitration) for appointment of an arbitrator."
+    },
+    {
+    "question": "A textile export company in Surat and a fabric supplier in Chennai have a contract with an arbitration clause. Before starting arbitration, the supplier seeks a court order to secure the goods stored in a warehouse to prevent their sale. Is this permissible?",
+    "answer": "Yes. Section 9 allows a party to approach the court for interim measures before, during, or after arbitration but before enforcement of the award, including preservation, interim custody, or sale of goods relevant to the dispute."
+    },
+    {
+    "question": "Priya and Mohan, partners in an event management firm, have an arbitration agreement. During proceedings, one partner alleges bias against the arbitrator due to past business relations with the other party. Can the arbitrator be challenged?",
+    "answer": "Yes. Under Section 12(3), an arbitrator can be challenged if circumstances exist that give rise to justifiable doubts about their independence or impartiality, or if they lack agreed qualifications."
+    },
+    {
+    "question": "A Delhi-based software company and a US-based client have a contract with an arbitration clause stating the seat of arbitration will be in Delhi. Disputes arise, but the US client insists on applying US procedural law. Can this be done?",
+    "answer": "No, unless both parties agree otherwise. Under Section 28, if the place of arbitration is in India and it is not an international commercial arbitration, Indian substantive law must apply."
+    },
+    {
+    "question": "During arbitration between a steel supplier and a construction company, the respondent fails to submit a statement of defence within the agreed time without sufficient cause. Can the tribunal proceed?",
+    "answer": "Yes. As per Section 25(b), if the respondent fails to submit their defence without sufficient cause, the tribunal can continue proceedings without treating the failure as an admission, and may forfeit the respondent’s right to file the defence."
+    },
+    {
+    "question": "Two companies in Hyderabad have an arbitration agreement. During the hearing, one party submits a counterclaim related to the same contract. Can the arbitral tribunal decide on it?",
+    "answer": "Yes. Section 23(2A) allows the respondent to submit a counterclaim or plead set-off if it falls within the scope of the arbitration agreement, and the tribunal can adjudicate it."
+    },
+    {
+    "question": "In an arbitration between a shipping company and a logistics firm, the arbitral award is passed against the shipping company. They believe the award was induced by fraud and want it set aside. Is this possible?",
+    "answer": "Yes. Under Section 34(2)(b) and Explanation 1, an award can be set aside if it is in conflict with the public policy of India, which includes being induced or affected by fraud or corruption."
+    },
+    {
+    "question": "A dispute arises between a builder in Pune and a housing society. The arbitration agreement specifies completion within 12 months. The tribunal delays beyond this without court extension. Is the award valid?",
+    "answer": "No. Section 29A states that the award in domestic arbitration must be made within 12 months from completion of pleadings, extendable by six months with party consent. Without court-approved extension, the mandate of the arbitrator terminates."
+    },
+    {
+    "question": "After an arbitral award in favour of a machinery supplier, the buyer files an application under Section 34 to set aside the award. The supplier wants to enforce the award immediately. Can they do so?",
+    "answer": "Not automatically. As per Section 36, filing a Section 34 application does not make the award unenforceable unless the court grants a stay on a separate application for that purpose."
+    },
+    {
+    "question": "Sanjay, a marble supplier in Jaipur, enters into a contract with Neha, an interior designer in Bengaluru, containing an arbitration clause. The project is delayed, and Neha files a civil case without mentioning the clause. Sanjay applies for reference to arbitration after submitting his defence in court. Can the court still refer the matter to arbitration?",
+    "answer": "No. Under Section 8, the application to refer to arbitration must be made not later than the date of submitting the first statement on the substance of the dispute. Filing after that stage will forfeit the right to seek referral."
+    },
+    {
+    "question": "A dispute arises between a Gurugram-based IT company and a client in Singapore under a contract with an arbitration clause specifying 'Indian law' but silent on the seat. The client insists on holding proceedings in Singapore. Can the arbitral tribunal decide the seat?",
+    "answer": "Yes. As per Section 20(2), if parties fail to agree on the place of arbitration, the tribunal determines it considering case circumstances, including party convenience."
+    },
+    {
+    "question": "Ramesh and Sita enter into a property development agreement with an arbitration clause. Before the tribunal is formed, Sita requests the court to appoint a guardian for a minor co-owner in the dispute. Is this allowed?",
+    "answer": "Yes. Section 9 allows a court to appoint a guardian for a minor or person of unsound mind for arbitral proceedings before, during, or after proceedings but before enforcement of the award."
+    },
+    {
+    "question": "An arbitral tribunal orders interim preservation of machinery in a factory in Nagpur. The opposing party refuses to comply. Can the order be enforced?",
+    "answer": "Yes. Under Section 17(2), interim orders of the arbitral tribunal are enforceable in the same manner as court orders under the Code of Civil Procedure, 1908."
+    },
+    {
+    "question": "A manufacturing firm in Ludhiana has an arbitration clause with a supplier. The appointed arbitrator discloses that he was a consultant for the supplier three years ago. Can he still serve?",
+    "answer": "It depends. Under Section 12(1) read with the Fifth and Seventh Schedules, past relationships likely to give rise to justifiable doubts about independence may disqualify the arbitrator, unless waived by written agreement after the dispute arises."
+    },
+    {
+    "question": "During an arbitration between a hotel chain and a catering contractor, one arbitrator resigns midway. Can a new arbitrator be appointed and proceedings continue from the same stage?",
+    "answer": "Yes. Section 15(2) allows substitution of arbitrators according to the same appointment rules, and proceedings can continue from the stage already reached unless parties agree otherwise."
+    },
+    {
+    "question": "A contract between an Indian exporter and a UK buyer has an arbitration clause. The UK buyer files an application in an Indian High Court for appointing an arbitrator. Is this the correct forum?",
+    "answer": "No. Under Section 11(12)(a), in international commercial arbitration, the Supreme Court has jurisdiction to appoint arbitrators, not the High Court."
+    },
+    {
+    "question": "Two construction firms in Kolkata have an arbitration clause. The tribunal passes an award in six months from entering reference. Can arbitrators claim extra fees for quick disposal?",
+    "answer": "Yes. Section 29A(2) allows arbitrators to receive additional fees if the award is made within six months from entering upon the reference, subject to party agreement."
+    },
+    {
+    "question": "In arbitration between a dairy supplier and a supermarket chain, the claimant withdraws their claim. The respondent objects, wanting a final settlement recorded. Can proceedings continue?",
+    "answer": "Yes. Under Section 32(2)(a), proceedings can continue if the respondent objects and the tribunal recognizes a legitimate interest in obtaining a final settlement."
+    },
+    {
+    "question": "A dispute over a franchise agreement in Chennai goes to arbitration. The tribunal decides to hear the matter solely based on documents without oral hearings. Can a party demand oral hearings?",
+    "answer": "Yes. As per Section 24(1), if a party requests oral hearings at an appropriate stage, the tribunal must hold them unless the parties have agreed otherwise."
+    },
+    {
+    "question": "In an arbitration between a coal supplier and a power plant, the award orders payment of ₹50 lakh but is silent on post-award interest. What interest applies?",
+    "answer": "Under Section 31(7)(b), unless otherwise directed in the award, post-award interest is 2% higher than the current rate of interest from the date of award until payment."
+    },
+    {
+    "question": "During arbitration over a lease agreement, the tribunal issues an award. The losing party believes some claims were omitted from the award. What can they do?",
+    "answer": "They may apply under Section 33(4) within 30 days of receiving the award for an additional award to cover claims presented but omitted in the original award."
+    },
+    {
+    "question": "Two firms in Bengaluru have an arbitration agreement but agree midway to mediate their dispute. Can the arbitral tribunal facilitate this?",
+    "answer": "Yes. Section 30(1) allows the tribunal, with party agreement, to use mediation, conciliation, or other procedures to encourage settlement at any time during proceedings."
+    },
+    {
+    "question": "A tribunal awards damages against a contractor. The contractor files a Section 34 challenge and also seeks a stay of enforcement. Will the award be unenforceable automatically?",
+    "answer": "No. As per Section 36(2), filing a Section 34 application does not make the award unenforceable unless the court grants a stay on a separate application."
+    },
+    {
+    "question": "In arbitration between a garments exporter and a logistics company, the tribunal admits late evidence from one party, citing justified delay. Is this permissible?",
+    "answer": "Yes. Under Section 16(4) and Section 23(3), the tribunal can admit late pleas or amendments if it considers the delay justified."
+    }
+]

@@ -1,0 +1,298 @@
+[
+    {
+        "question": "Ravi is accused of forging a promissory note. During investigation, it is found that the note contains handwriting similar to that in his personal diary. Can expert opinion on the handwriting be used as evidence?",
+        "answer": "Yes. Under Section 45 of the Indian Evidence Act, expert opinions on handwriting are relevant when the Court has to determine whether a document was written by a particular person."
+    },
+    {
+        "question": "Meena claims she has a customary right to use a private pathway on her neighbor's land. Can statements by elderly villagers about the existence of this right be admissible?",
+        "answer": "Yes. Under Section 48, the opinions of persons likely to know of the existence of a general custom or right are relevant."
+    },
+    {
+        "question": "Anil is tried for murdering his business partner. Shortly after the incident, a bystander heard Anil say, 'I had no choice.' Is this statement relevant?",
+        "answer": "Yes. Under Section 6, statements forming part of the same transaction as the fact in issue are relevant, even if they were made immediately after the event."
+    },
+    {
+        "question": "Priya sues a contractor for negligence after her house collapsed. She presents municipal inspection records showing repeated complaints about the building's poor quality. Are these records admissible?",
+        "answer": "Yes. Under Section 35, entries in public records made in the performance of official duty are relevant."
+    },
+    {
+        "question": "A police officer claims that accused Sunil confessed to theft while in police custody but without a magistrate present. Can this confession be admitted?",
+        "answer": "No. Under Section 26, confessions made while in police custody are inadmissible unless made in the immediate presence of a Magistrate."
+    },
+    {
+        "question": "Shivani claims her father transferred ancestral land to her before his death. A registered deed signed by her father is produced. Is this document relevant?",
+        "answer": "Yes. Under Section 32(7), statements in documents relating to transactions mentioned in Section 13 are relevant."
+    },
+    {
+        "question": "During a civil dispute over the ownership of machinery, one party presents an email sent by the other admitting the machinery belonged to them. Is this admissible?",
+        "answer": "Yes. Under Section 17, admissions can be oral, documentary, or electronic, and such an email constitutes an admission."
+    },
+    {
+        "question": "Karan is accused of poisoning his friend. Evidence shows he purchased the same poison two days before the incident. Is this fact relevant?",
+        "answer": "Yes. Under Section 8, preparation for committing an offence is a relevant fact."
+    },
+    {
+        "question": "A road accident victim dies and had earlier told a friend, 'If I die, it will be because of the faulty brakes the driver knew about.' Can this statement be used?",
+        "answer": "Yes. Under Section 32(1), statements relating to the cause of death are relevant, even if made before death."
+    },
+    {
+        "question": "Arjun denies signing a cheque. His former assistant, who handled his correspondence, testifies that the handwriting matches Arjun's. Is this admissible?",
+        "answer": "Yes. Under Section 47, opinions of persons acquainted with the handwriting are relevant."
+    },
+    {
+        "question": "Ramesh is tried for robbery. After the crime, he was seen quickly leaving town with large sums of cash. Is this relevant evidence?",
+        "answer": "Yes. Under Section 8, conduct influenced by or influencing a fact in issue is relevant."
+    },
+    {
+        "question": "In a defamation suit, Suman claims high damages for loss of reputation. The defense shows she had a prior criminal conviction for fraud. Is this relevant?",
+        "answer": "Yes. Under Section 55, character is relevant in civil cases if it affects the amount of damages."
+    },
+    {
+        "question": "A dispute arises over whether a cargo ship departed from Mumbai on a certain date. A letter from the deceased shipping agent confirming the departure is produced. Is it admissible?",
+        "answer": "Yes. Under Section 32(2), statements made in the ordinary course of business by a deceased person are relevant."
+    },
+    {
+        "question": "Two business partners disagree over whether a particular payment was made. Bank records maintained in normal business operations show the payment. Are these records admissible?",
+        "answer": "Yes. Under Section 34, regularly kept books of account, including electronic form, are relevant."
+    },
+    {
+        "question": "Police claim that accused Dev confessed to a crime during interrogation at the station. Is this confession admissible?",
+        "answer": "No. Under Section 25, confessions made to police officers are inadmissible."
+    },
+    {
+        "question": "Vijay is accused of intentionally setting fire to his warehouse. It is found that his previous three warehouses also burned under suspicious circumstances, and he claimed insurance each time. Is this relevant?",
+        "answer": "Yes. Under Section 15, such similar occurrences can show whether an act was intentional."
+    },
+    {
+        "question": "A land dispute involves whether a public well existed for decades. A map published by the State Government showing the well is produced. Is this admissible?",
+        "answer": "Yes. Under Section 36, statements in government-published maps are relevant."
+    },
+    {
+        "question": "Aman sues for breach of contract. The defendant produces an earlier court judgment on the same matter between the same parties. Is this relevant?",
+        "answer": "Yes. Under Section 40, previous judgments that bar a second suit are relevant."
+    },
+    {
+        "question": "In a murder trial, the accused claims he was in another city on the day of the crime. Train tickets and hotel receipts from that day are produced. Are these relevant?",
+        "answer": "Yes. Under Section 11, facts that make the existence of a fact in issue highly improbable are relevant."
+    },
+    {
+        "question": "During a land dispute, the plaintiff refers the defendant to an old family friend for information about ownership. The friend confirms the plaintiff's claim. Is this admissible?",
+        "answer": "Yes. Under Section 20, statements made by a person expressly referred to for information are admissions."
+    },
+    {
+        "question": "Shreya claims her marriage to Raj was valid. Several neighbors testify they were always treated as husband and wife. Is this admissible?",
+        "answer": "Yes. Under Section 50, opinions expressed by conduct about the existence of a relationship are relevant."
+    },
+    {
+        "question": "A bribe case involves WhatsApp messages allegedly sent by the accused. The prosecution seeks the opinion of a certified authority on the digital signature verification. Is this admissible?",
+        "answer": "Yes. Under Section 47A, opinions of the Certifying Authority on electronic signatures are relevant."
+    },
+    {
+        "question": "A criminal case involves determining if an accused person was of unsound mind at the time of the offence. Can psychiatric expert testimony be used?",
+        "answer": "Yes. Under Section 45, expert opinions on mental condition are relevant."
+    },
+    {
+        "question": "Rajesh is accused of theft. Police recover stolen goods from his possession based on his statement in custody. Can this part of the statement be used?",
+        "answer": "Yes. Under Section 27, so much of the statement that distinctly relates to the fact discovered is admissible."
+    },
+    {
+        "question": "During a bribery investigation, the accused Rohan tells the police officer in the station that he took the bribe. No magistrate was present. Can this confession be used against him?",
+        "answer": "No. Under Section 25, a confession made to a police officer is inadmissible against the accused."
+    },
+    {
+        "question": "While in police custody, Mehul admits to a robbery during an informal chat with another detainee in the presence of a Magistrate. Is this confession admissible?",
+        "answer": "Yes. Under Section 26, a confession made in police custody is admissible if made in the immediate presence of a Magistrate."
+    },
+    {
+        "question": "Deepa, in a civil suit over property, emails the opposing party admitting that she had sold the land in question. Can this email be admitted as evidence?",
+        "answer": "Yes. Under Section 17, an admission can be oral, documentary, or electronic, and is relevant against the maker."
+    },
+    {
+        "question": "Arun, while dying from a stab wound, tells his friend, 'It was my business partner who did this.' Can this statement be used in court?",
+        "answer": "Yes. Under Section 32(1), statements relating to the cause of death are admissible as dying declarations."
+    },
+    {
+        "question": "In a fraud case, the accused's accountant confirms in a recorded meeting that the accused knew about the falsified invoices. Is this relevant?",
+        "answer": "Yes. Under Section 18, statements by an agent authorised to make them are admissions."
+    },
+    {
+        "question": "While negotiating settlement in a civil case, both parties agree orally that their discussions will not be used in court. One party later tries to submit an admission from that meeting as evidence. Is it admissible?",
+        "answer": "No. Under Section 23, admissions made on the express condition they will not be given in evidence are inadmissible in civil cases."
+    },
+    {
+        "question": "During a property dispute, Neha refers the buyer to her lawyer for details about the sale. The lawyer confirms the sale terms. Is this statement admissible?",
+        "answer": "Yes. Under Section 20, statements made by persons expressly referred to for information are admissions."
+    },
+    {
+        "question": "A man accused of theft confesses after a police officer promises to help him avoid jail if he tells the truth. Is this confession admissible?",
+        "answer": "No. Under Section 24, confessions induced by a threat, promise, or inducement from a person in authority are inadmissible."
+    },
+    {
+        "question": "Kabir, while seriously ill, tells a nurse that his illness was due to poisoning by his business rival. Can this be used in court?",
+        "answer": "Yes. Under Section 32(1), statements as to the cause of death are admissible whether or not the person expected to die."
+    },
+    {
+        "question": "While in police custody, Pooja tells the police where stolen jewellery is hidden. The police recover it from that exact location. Can this part of her statement be used?",
+        "answer": "Yes. Under Section 27, that portion of a statement leading directly to the discovery of a fact is admissible."
+    },
+    {
+        "question": "In a joint murder trial, one accused admits in court, 'Both of us planned and killed him.' Can the statement be used against the co-accused?",
+        "answer": "Yes. Under Section 30, a confession by one accused in a joint trial can be considered against the co-accused as well."
+    },
+    {
+        "question": "Ramesh denies a debt in court, but his business partner testifies that Ramesh earlier admitted owing the amount. Is this admissible?",
+        "answer": "Yes. Under Section 18, admissions by persons with a proprietary interest in the subject matter are relevant."
+    },
+    {
+        "question": "A merchant's deceased clerk made entries in the books showing payments received. The merchant now wants to use those entries to prove payment. Are they admissible?",
+        "answer": "Yes. Under Section 32(2), statements made in the ordinary course of business by a deceased person are relevant."
+    },
+    {
+        "question": "While under trial for theft, Aditya produces his own diary entry showing he was in another city. Is this admissible as an admission?",
+        "answer": "Yes, if it falls under Section 21 exceptions, such as being relevant under Section 32 or showing conduct making its falsehood improbable."
+    },
+    {
+        "question": "During mediation in a property dispute, one side says, 'Yes, the land is theirs, but we need more time to vacate.' Can this admission be used in court?",
+        "answer": "No, if the statement was made under circumstances implying both parties agreed it would not be used as evidence, per Section 23."
+    },
+    {
+        "question": "A dying fisherman tells the harbor master that the ship sank because the owner ordered it to sail despite warnings. Is this admissible?",
+        "answer": "Yes. Under Section 32(1), dying declarations about the cause of death are relevant."
+    },
+    {
+        "question": "In a land dispute, the current owner produces a will where the deceased former owner acknowledged selling the land. Is this admissible?",
+        "answer": "Yes. Under Section 32(7), statements in documents relating to relevant transactions are admissible."
+    },
+    {
+        "question": "The accused, while drunk, admits to a crime. Can this confession be excluded solely because he was intoxicated?",
+        "answer": "No. Under Section 29, a confession otherwise relevant does not become irrelevant merely because it was made while drunk."
+    },
+    {
+        "question": "A murder victim's wife testifies that just before dying, her husband said, 'It was his cousin who stabbed me.' Is this admissible?",
+        "answer": "Yes. Under Section 32(1), dying declarations about the cause of death are relevant."
+    },
+    {
+        "question": "During police custody, Sanjay says, 'I buried the knife under the mango tree.' The knife is later found there. Is this statement admissible?",
+        "answer": "Yes. Under Section 27, the part of the statement distinctly related to the discovery is admissible."
+    },
+    {
+        "question": "An accused confesses after a police officer falsely tells him that the co-accused has already confessed. Is it admissible?",
+        "answer": "Yes. Under Section 29, a confession is not excluded merely because it was made due to deception, if it is otherwise relevant."
+    },
+    {
+        "question": "In a fraud case, the accused's father, from whom he inherited the business, had earlier admitted to falsifying accounts. Can this be used?",
+        "answer": "Yes. Under Section 18(2), statements by persons from whom the parties derive their interest are relevant if made during their interest."
+    },
+    {
+        "question": "A witness from a previous trial, now deceased, had testified about a disputed transaction. Can that testimony be used in a new case between the same parties?",
+        "answer": "Yes. Under Section 33, former testimony is admissible if the parties and issues are substantially the same and there was an opportunity to cross-examine."
+    },
+    {
+        "question": "During a property dispute, the opposing party admits in a WhatsApp message that they have no claim to the land. Is this relevant?",
+        "answer": "Yes. Under Section 17, electronic communications admitting relevant facts are admissible."
+    },
+    {
+        "question": "A civil defendant admits owing money in an email but specifies it is 'without prejudice' as part of settlement talks. Is this admissible?",
+        "answer": "No. Under Section 23, such admissions in civil cases are inadmissible if made on the condition they not be given in evidence."
+    },
+    {
+        "question": "A bystander witnesses a speeding car hit a pedestrian in Pune. The bystander, in a state of shock, immediately shouts, 'The blue sedan driver is drunk!'. In the subsequent accident case, can another witness who heard this exclamation testify about it, even though the bystander who shouted it cannot be found?",
+        "answer": "Yes, this statement is admissible under Section 6 of the Indian Evidence Act, 1872. The bystander's exclamation was made so shortly after the incident as to be part of the same transaction (res gestae). It explains the nature of the incident and is therefore a relevant fact."
+    },
+    {
+        "question": "A company director is accused of fraudulent misappropriation of funds. The investigation began on March 1st. The prosecution wants to show that on March 5th, the director transferred his bungalow and several fixed deposits to his wife's name for a nominal amount. Is the evidence of this transfer relevant?",
+        "answer": "Yes, this evidence is relevant under Section 8 of the Act. The director's conduct of transferring assets immediately after the investigation began is relevant as 'subsequent conduct' influenced by the fact in issue (the alleged fraud), as it may suggest a motive to shield assets from legal consequences."
+    },
+    {
+        "question": "A man is accused of a robbery that took place in Kolkata on July 10th. He claims he was attending a conference in Hyderabad on that day. To support his claim, he wants to submit his flight boarding pass, hotel payment receipt, and the conference attendance certificate. Are these documents relevant?",
+        "answer": "Yes, these documents are highly relevant under Section 11. The facts presented (being in Hyderabad) are inconsistent with the fact in issue (committing a robbery in Kolkata on the same day). This makes the existence of the fact in issue highly improbable, a concept often referred to as a plea of alibi."
+    },
+    {
+        "question": "A hospital is sued for negligence after a patient's death, alleging that a non-sterilized surgical instrument was used. To prove its standard procedure and good faith, the hospital wants to produce its internal audit reports from the previous six months showing regular checks and compliance with sterilization protocols. Is this evidence admissible?",
+        "answer": "Yes, under Section 14, these audit reports are relevant. They show the existence of a state of mind, specifically 'good faith' and the absence of 'negligence' on the part of the hospital administration regarding its sterilization procedures, which is a key fact in issue."
+    },
+    {
+        "question": "A small business owner is accused of deliberately setting his own warehouse on fire to claim insurance money. The insurance company wants to introduce evidence that in the past three years, two of his other insured properties also suffered fires under similar, unexplained circumstances, with insurance claims being filed each time. Is this evidence relevant?",
+        "answer": "Yes, this evidence is relevant under Section 15. When there is a question of whether an act was accidental or intentional, the fact that such an act formed part of a series of similar occurrences is relevant. This evidence tends to show that the fire was not accidental but part of a pattern."
+    },
+    {
+        "question": "In a dispute over a loan, Amit sues Brijesh for repayment. Brijesh wants to produce an email written by Amit to his own accountant, stating, 'I'm not going to pursue the loan from Brijesh; I've decided to waive it.' Can Brijesh use this email as proof against Amit?",
+        "answer": "Yes, under Section 21, this email is a relevant admission. An admission can be proved as against the person who makes it. Here, Amit's statement in the email is an admission that he intended to waive the loan, and Brijesh can use it to defend against the repayment claim."
+    },
+    {
+        "question": "A person is arrested for theft. While in police custody, he tells the investigating officer, 'I am guilty. I stole the gold chain and have hidden it inside a hollowed-out book titled 'Law and Justice' on my bookshelf.' The police subsequently recover the chain from that exact location. How much of the accused's statement can be proved in court?",
+        "answer": "Under Section 27, only so much of the information as relates distinctly to the fact thereby discovered may be proved. Therefore, the statement 'I have hidden it inside a hollowed-out book titled 'Law and Justice' on my bookshelf' is admissible because it led directly to the discovery of the gold chain. His confession of guilt ('I am guilty. I stole the gold chain') preceding this is not admissible."
+    },
+    {
+        "question": "A burn victim, just before succumbing to her injuries in the ICU, gestures towards her brother-in-law standing outside the room and whispers to the doctor, 'He is the one who did this to me.' Is the doctor's testimony about this statement relevant in the murder trial against the brother-in-law?",
+        "answer": "Yes, this statement is relevant under Section 32(1). It is a statement made by a person as to the cause of her death, or as to the circumstances of the transaction which resulted in her death. Such a statement, commonly known as a dying declaration, is relevant regardless of whether the person making it was under the expectation of death at the time."
+    },
+    {
+        "question": "In a property suit, the authenticity of a signature on a sale deed is disputed. The plaintiff wants to call a forensic document examiner to give an opinion after comparing the disputed signature with the admitted signatures of the concerned person on his passport and bank account opening form. Is the examiner's opinion relevant?",
+        "answer": "Yes, the opinion of the forensic document examiner is a relevant fact under Section 45. The court has to form an opinion on the identity of handwriting, which is a point of science or art. Therefore, the opinions of persons specially skilled in that field (experts) are relevant."
+    },
+    {
+        "question": "In a breach of contract case in a Mumbai court, a lawyer argues that a particular consignment could not be shipped because of a 'bandh' (general strike) officially called by a major political party across Maharashtra on that day, which was widely reported in all newspapers. Does the lawyer need to summon a witness to prove that the 'bandh' occurred?",
+        "answer": "No, this is not required. Under Section 57, the Court will take judicial notice of matters of public history. A widely reported, official state-wide 'bandh' can be considered a matter of public history or notoriety for which the Court may resort to appropriate books or documents of reference, such as newspapers, without formal proof."
+    },
+    {
+        "question": "In a civil suit, Mr. Das wants to testify, 'My neighbor, Mr. Roy, told me that he saw the defendant's car parked at the accident spot.' Can Mr. Das's testimony be used to prove that the defendant's car was at the spot?",
+        "answer": "No, this is inadmissible as it violates the rule in Section 60. Oral evidence must be direct. To prove the fact that the defendant's car was seen, the evidence must be of a witness who says he saw it. Mr. Das did not see it himself; he is only repeating what he heard. This is hearsay evidence."
+    },
+    {
+        "question": "A supplier sues a buyer for non-payment based on a written contract. The buyer's original copy of the contract was lost during an office relocation. However, the buyer has a certified copy of the contract issued by the Sub-Registrar's office where it was registered. Can this certified copy be used as evidence?",
+        "answer": "Yes, this is permissible. Under Section 65(e), secondary evidence may be given when the original is a public document within the meaning of section 74. Since a document registered with a Sub-Registrar is a public record of a private document, a certified copy (which is a type of secondary evidence under Section 63) is admissible."
+    },
+    {
+        "question": "A logistics company wants to prove the delivery of a consignment by submitting the computer-generated printout of the tracking details from its system. The opposing party objects, claiming it's just a printout. What does the company need to do to make this electronic record admissible?",
+        "answer": "To make the computer output admissible, the company must furnish a certificate under Section 65B(4). This certificate must be signed by a person occupying a responsible official position in relation to the operation of the computer system, certifying the conditions laid out in Section 65B(2), such as the computer being used regularly, operating properly, and the information being fed in the ordinary course of activities."
+    },
+    {
+        "question": "In a dispute over ancestral property in a village, a party produces a handwritten partition deed dated 1910 from their family's old metal trunk, which has always been in their possession. The document looks authentic. Does the court need them to prove the signatures on it?",
+        "answer": "Not necessarily. Under Section 90, where a document purporting to be thirty years old is produced from proper custody, the Court may presume that the signature and every other part of the document is in the handwriting of the person by whom it purports to be written. Since the deed is over 30 years old and produced from proper custody, the court may make this presumption."
+    },
+    {
+        "question": "Karan and Sara sign a detailed written agreement for the sale of Karan's apartment for 1 crore. The agreement specifies all terms, including the payment schedule. Later, Karan sues Sara for non-payment and proves the agreement. Sara wants to testify that they had a verbal understanding that the agreement was just a formality and the actual price was only 80 lakhs. Is her testimony admissible?",
+        "answer": "No, Sara's testimony is not admissible. Section 91 states that when the terms of a contract have been reduced to the form of a document, no evidence shall be given in proof of the terms of such contract except the document itself. Her oral testimony seeks to directly contradict the written terms, which is barred."
+    },
+    {
+        "question": "A farmer takes a loan and signs a loan agreement. When the lender sues for recovery, the farmer claims that the lender misrepresented the interest rate, telling him it was 1% per month while the written agreement, which he cannot read, states it is 5% per month. Can the farmer introduce evidence of this misrepresentation?",
+        "answer": "Yes, he can. This falls under Proviso (1) to Section 92. A party can prove any fact, such as fraud or misrepresentation, which would invalidate a document or entitle him to a decree relating to it. The farmer's claim of misrepresentation is a fact that could invalidate the agreement as it stands."
+    },
+    {
+        "question": "A startup company rents an office space. The signed lease agreement is detailed but is silent on the issue of providing car parking. The startup wants to prove that during negotiations, the landlord had verbally agreed to provide two free parking spots. Can the startup present evidence of this verbal promise?",
+        "answer": "Yes, this evidence may be admitted under Proviso (2) to Section 92. This proviso allows for proof of a separate oral agreement on a matter on which the document is silent, provided the oral agreement is not inconsistent with the terms of the document. Since the lease is silent on parking, this evidence can be introduced."
+    },
+    {
+        "question": "Ravi sues Suresh for possession of a piece of land, claiming it was gifted to him by Suresh's father through a will. Suresh is currently in possession of the land. If neither party presents any evidence at the trial, who will win the case?",
+        "answer": "Suresh will win. According to Section 102, the burden of proof lies on the person who would fail if no evidence at all were given on either side. Since Suresh is in possession, his right to possession would be upheld in the absence of any evidence from Ravi proving a better title through the will. Therefore, the burden to begin is on Ravi."
+    },
+    {
+        "question": "During a surprise inspection at a factory, several barrels of a hazardous chemical, which can only be stored with a specific government license, are found. The factory owner is prosecuted. The prosecution proves the existence of the chemical on his premises. On whom does the burden lie to prove that he has the required license?",
+        "answer": "The burden of proof lies on the factory owner under Section 106. The fact of whether he possesses a license is a fact especially within his knowledge. Therefore, it is up to him to produce the license and prove that his possession of the chemical is lawful."
+    },
+    {
+        "question": "A couple, Priya and Rohan, were married for five years. Rohan dies in an accident. 200 days after Rohan's death, Priya, who has remained unmarried, gives birth to a son. Rohan's family claims the son is not his and cannot be his heir. What is the legal position?",
+        "answer": "The son is conclusively presumed to be the legitimate son of Rohan. Under Section 112, the fact that a person was born during the continuance of a valid marriage or within 280 days after its dissolution (the mother remaining unmarried) is conclusive proof of legitimacy, unless it can be shown that the parties to the marriage had no access to each other at any time he could have been begotten."
+    },
+    {
+        "question": "A diamond necklace is stolen from a jewelry store on Saturday. On Sunday, the police find the same necklace in Ajay's bag during a routine check. Ajay claims he found it on the street. What can the court presume about Ajay?",
+        "answer": "Based on Illustration (a) to Section 114, the court may presume that a man who is in possession of stolen goods soon after the theft is either the thief or has received the goods knowing them to be stolen, unless he can account for his possession. Since Ajay was found with the necklace shortly after the theft and his explanation is weak, the court can make this adverse presumption."
+    },
+    {
+        "question": "Sunita tells her friend Kavita that she is the owner of a particular art painting and induces Kavita to buy it for a high price. Two years later, Sunita actually inherits the same painting from a relative. Sunita then sues Kavita to recover the painting, claiming that at the time of the sale, she had no title to sell it. Will Sunita succeed?",
+        "answer": "No, Sunita will not succeed. She is prevented by the doctrine of estoppel under Section 115. Having intentionally caused Kavita to believe she was the owner and to act on that belief by buying the painting, Sunita cannot now be allowed to deny the truth of her previous representation and claim she had no title."
+    },
+    {
+        "question": "In a criminal trial for assault against Mr. X, the prosecution wants to call his wife, Mrs. X, to testify that he came home on the night of the crime with blood on his shirt. Can Mrs. X be considered a competent witness?",
+        "answer": "Yes, Mrs. X is a competent witness under Section 120. In criminal proceedings against any person, the husband or wife of such person is a competent witness. However, under Section 122, she cannot be compelled to disclose any communication made to her by her husband during the marriage, but she can be asked to testify about her own observations, such as seeing blood on his shirt."
+    },
+    {
+        "question": "A client, accused of insider trading, reveals all the details of his transactions to his lawyer to prepare his defence. During the trial, the prosecution summons the lawyer and asks him to disclose the details his client shared with him. Can the lawyer be compelled to answer?",
+        "answer": "No, the lawyer cannot be compelled to answer. Section 126 provides for professional communication privilege. A lawyer is not permitted, without the client's express consent, to disclose any communication made to him in the course and for the purpose of his professional employment. This privilege continues even after the employment has ceased."
+    },
+    {
+        "question": "An accountant is called as a witness in a complex financial fraud case. He cannot recall the exact figures from an audit he conducted two years ago but has his detailed, contemporaneous working papers with him. Can he refer to these papers while giving his testimony?",
+        "answer": "Yes, he can. Under Section 159, a witness may, while under examination, refresh his memory by referring to any writing made by himself at the time of the transaction or so soon afterwards that the court considers it likely that the transaction was then fresh in his memory. The opposing party then has the right to inspect that document and cross-examine him on it."
+    }
+]

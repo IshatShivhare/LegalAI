@@ -1,0 +1,298 @@
+[
+    {
+        "question": "Ravi in Jaipur sells his ancestral house worth ₹85 lakh to Meera. They draft a sale deed but do not register it, thinking their signatures and witnesses are enough. Meera later faces disputes from Ravi's relatives. Is the sale valid?",
+        "answer": "Under Section 17(1)(b) of the Registration Act, 1908, sale deeds for immovable property worth more than ₹100 must be registered. Without registration, the sale deed is not valid for transferring ownership."
+    },
+    {
+        "question": "Anita gifts her farmland in Gujarat to her nephew via a signed gift deed but never registers it. Years later, a developer tries to buy it from her. Can the nephew claim ownership?",
+        "answer": "As per Section 17(1)(a), gift deeds of immovable property must be registered. Without registration, the gift is void and ownership remains with Anita."
+    },
+    {
+        "question": "Mohammed leases his shop in Hyderabad to Pooja for 5 years. They prepare a written lease agreement but do not register it to save costs. Can Pooja legally enforce the lease term?",
+        "answer": "Under Section 17(1)(d), leases of immovable property for terms exceeding one year must be registered. Without registration, the lease cannot be enforced beyond one year."
+    },
+    {
+        "question": "Vijay and Arjun enter into a partnership deed involving a factory property transfer in Delhi. They decide to keep it unregistered as it is between friends. Is the transfer legally valid?",
+        "answer": "Section 17 requires registration for documents that transfer rights in immovable property worth more than ₹100. An unregistered deed will not convey legal title."
+    },
+    {
+        "question": "A will executed by Rohit in Mumbai is registered at the Sub-Registrar's office. Later, his son challenges its validity. Was registration mandatory for the will?",
+        "answer": "Under Section 18(e), registration of wills is optional, not compulsory. The will remains valid even without registration."
+    },
+    {
+        "question": "Sunita mortgages her residential flat in Bengaluru for ₹20 lakh through a mortgage deed but does not register it. The bank later tries to enforce the mortgage. Is it enforceable?",
+        "answer": "Section 17(1)(c) mandates registration of non-testamentary instruments creating an interest in immovable property. Without registration, the mortgage cannot be enforced."
+    },
+    {
+        "question": "A settlement deed dividing agricultural land between two brothers in Punjab is written and signed but never registered. One brother later sells his share. Is the settlement enforceable?",
+        "answer": "Section 17(1)(b) requires registration for settlement deeds relating to immovable property. Without registration, it cannot be legally enforced."
+    },
+    {
+        "question": "Karthik signs an agreement to sell his house in Chennai to Nisha. The agreement is registered but no sale deed is executed. Can Nisha claim ownership?",
+        "answer": "Registration of an agreement to sell does not transfer ownership under the Registration Act. Ownership transfers only through a registered sale deed."
+    },
+    {
+        "question": "Rajesh executes a power of attorney in Kerala to allow his cousin to sell land on his behalf. The document is not registered. Can the cousin legally sell the land?",
+        "answer": "Under Section 17(1A), a power of attorney authorizing the sale of immovable property must be registered. Without registration, the authority is invalid."
+    },
+    {
+        "question": "Priya registers a document transferring her flat in Pune to her brother. The registrar notices missing details about property boundaries. Can he refuse registration?",
+        "answer": "Under Section 21, a document must contain a proper description of the property for registration. Missing details can lead to refusal."
+    },
+    {
+        "question": "Arvind sells his farmland in Uttar Pradesh to a company. The sale deed is registered in a different district to save time. Is this valid?",
+        "answer": "Section 28 requires documents relating to immovable property to be presented for registration in the office of the Sub-Registrar within whose sub-district the property is situated."
+    },
+    {
+        "question": "Lata inherits a house in Bihar. She wants to register a declaration of ownership. Is registration compulsory?",
+        "answer": "Under Section 18, voluntary registration is allowed for certain documents, including declarations of ownership, but it is not compulsory."
+    },
+    {
+        "question": "A mining lease in Jharkhand for 3 years is executed but not registered. Can it be enforced in court?",
+        "answer": "Section 17(1)(d) makes registration compulsory for leases exceeding one year. Without registration, it cannot be enforced."
+    },
+    {
+        "question": "Neeraj and Manish execute a deed acknowledging past partition of property in Rajasthan without registering it. Does it require registration?",
+        "answer": "If the deed only records a past partition without creating new rights, it may not require registration under Section 17(2)(v)."
+    },
+    {
+        "question": "A temple trust in Tamil Nadu receives land via donation deed from a devotee. The deed is unregistered. Can the trust take possession?",
+        "answer": "Donation deeds transferring immovable property must be registered under Section 17. Without registration, the transfer is invalid."
+    },
+    {
+        "question": "Reena in Goa executes a lease for a shop for 11 months but renews it yearly for 5 years without registration. Can she claim a 5-year lease term?",
+        "answer": "Each renewal creates a fresh lease. Since none were registered, they are treated as separate short-term leases, not a continuous 5-year lease."
+    },
+    {
+        "question": "Sameer executes a registered settlement deed for his farmland in Assam. Later, he tries to cancel it unilaterally without court intervention. Is this valid?",
+        "answer": "Once a registered document transferring rights is executed, it cannot be cancelled unilaterally; proper legal proceedings are required."
+    },
+    {
+        "question": "Ramesh files a suit based on an unregistered agreement creating rights in immovable property. Can the court accept it as evidence?",
+        "answer": "Under Section 49, unregistered documents required to be registered cannot be received as evidence for affecting property rights, except for collateral purposes."
+    },
+    {
+        "question": "A buyer in Kerala presents a sale deed for registration but the seller refuses to appear. Can registration still happen?",
+        "answer": "Section 35 allows the registering officer to refuse registration if the executant denies execution, unless execution is proved through due process."
+    },
+    {
+        "question": "Vinod signs a mortgage deed in Maharashtra and sends it for registration after 5 months. Can the registrar accept it?",
+        "answer": "Section 23 requires documents to be presented within four months from execution for registration. Delay requires special permission under Section 25."
+    },
+    {
+        "question": "A company in West Bengal registers a lease deed for property in Odisha at its Kolkata office. Is this valid?",
+        "answer": "Section 28 requires registration at the sub-registrar's office where the property is located, not at the company's registered office."
+    },
+    {
+        "question": "A registered gift deed contains a spelling error in the property address. Can it be corrected without re-registration?",
+        "answer": "Minor clerical errors can be rectified through a rectification deed, which must also be registered if it affects property description."
+    },
+    {
+        "question": "During registration, the sub-registrar demands market value assessment from the stamp duty department. Can he insist on this?",
+        "answer": "Under Section 27, the value of the property must be disclosed to determine stamp duty, and the registrar can seek verification."
+    },
+    {
+        "question": "Suresh executes a will in Karnataka and keeps it unregistered. After his death, beneficiaries want to register it. Is posthumous registration allowed?",
+        "answer": "Under Section 40, wills can be presented for registration at any time, even after the testator's death."
+    },
+    {
+    "question": "Ayan sells a plot of land in a remote village in West Bengal to Priya. The sale deed is executed on January 10th. Due to a major flood in the region, all transport and communication are cut off for several months. Priya is only able to present the document for registration on July 5th, well after the four-month deadline. She provides newspaper clippings and government reports about the flood as proof of an 'unavoidable accident'. Can the Registrar permit the registration?",
+    "answer": "Yes. According to Section 25 of the Registration Act, 1908, if the delay in presentation is due to an unavoidable accident and does not exceed four months from the expiry of the original time limit, the Registrar has the discretion to accept the document for registration. Priya must pay a fine not exceeding ten times the proper registration fee as directed by the Registrar."
+    },
+    {
+    "question": "Mr. Sharma owns a flat in Noida, Uttar Pradesh. He and the buyer, Mr. Verma, are both in Mumbai for work. For convenience, they execute the sale deed in Mumbai and present it for registration at the Sub-Registrar's office in Bandra, Mumbai. The Sub-Registrar refuses to register the document. Is this refusal legally correct?",
+    "answer": "Yes, the refusal is legally correct. Section 28 of the Act mandates that documents relating to immovable property must be presented for registration in the office of a Sub-Registrar within whose sub-district the property is situated. Since the flat is in Noida, the deed must be registered at the appropriate office in Uttar Pradesh, not Mumbai."
+    },
+    {
+    "question": "In Dehradun, Uttarakhand, the Sub-Registrar's office maintains all its registration records, including Book 1, in a secure, encrypted digital format. An advocate, accustomed to physical ledgers, objects to this practice, claiming it violates the Act which refers to 'books'. Is the office's procedure of maintaining electronic records valid?",
+    "answer": "Yes, the procedure is valid. The Uttarakhand State Amendment to Section 2 of the Act has specifically amended the definition of 'book' in clause (2) to include 'a book in electronic form'. Therefore, maintaining records digitally is in compliance with the law in Uttarakhand."
+    },
+    {
+    "question": "A sale deed is executed in Chennai, mentioning the property value as ₹75 lakhs. It is presented for registration, but the parties have not affixed their photographs or fingerprints to the document, arguing that their signatures and IDs are sufficient. Can the registering officer proceed with the registration?",
+    "answer": "No, the officer cannot proceed. Section 32A of the Act makes it compulsory to affix a passport size photograph and fingerprints of the presenter. Furthermore, for a document transferring ownership of immovable property, the photographs and fingerprints of each buyer and seller must also be affixed. The registration is incomplete without this."
+    },
+    {
+    "question": "Rohan orally gifts his house, valued at ₹50 lakhs, to his brother Krishan in the presence of their entire family. A month later, Rohan sells the same house to a third party, Sunita, through a duly executed and registered sale deed. Krishan contests the sale, claiming he is the rightful owner due to the earlier gift. Who has the valid title to the house?",
+    "answer": "Sunita has the valid title. Under Section 17(1)(a) of the Act, an instrument of gift of immovable property is a document of which registration is compulsory. Since the gift to Krishan was oral and not through a registered instrument, it did not legally transfer the title. Sunita's registered sale deed is valid and will prevail."
+    },
+    {
+    "question": "A lease agreement for a commercial warehouse is drafted for a period of five years. The document is properly stamped but not registered. After two years, a dispute arises, and the tenant tries to produce the lease agreement in court as evidence of the five-year term. Is the document admissible for this purpose?",
+    "answer": "No, the document is not admissible as evidence of the five-year lease term. Section 17(1)(d) requires leases of immovable property for a term exceeding one year to be compulsorily registered. According to Section 49, a document that is required to be registered but is not, cannot be received as evidence of any transaction affecting such property. It may only be used for a collateral purpose, not to prove the lease itself."
+    },
+    {
+    "question": "In a Sub-Registrar's office in Lucknow, Uttar Pradesh, an order regarding registration procedures is issued by the 'Assistant Inspector-General of Registration'. A clerk questions the validity of the order, arguing that the central Act only recognizes the 'Inspector-General'. Is the order from the Assistant IG valid?",
+    "answer": "Yes, the order is valid. The Uttar Pradesh State Amendment to Section 3 of the Act explicitly allows the State Government to appoint an 'Assistant Inspector-General of Registration' and authorize them to exercise the powers and duties of the Inspector-General. Therefore, the order is from a legally constituted authority."
+    },
+    {
+    "question": "A sale deed is presented for registration. The document is written in Japanese, a language not commonly used in the district and not understood by the registering officer. The presenter has not provided any translation. What should the registering officer do?",
+    "answer": "The registering officer must refuse to register the document. As per Section 19, if a document is presented in a language which the officer does not understand and is not common in the district, they shall refuse registration unless it is accompanied by a true translation into a commonly used language and a true copy."
+    },
+    {
+    "question": "Mr. Patel presents a sale deed for registration in a Sub-Registrar's office in Ghaziabad, Uttar Pradesh. He has the original document duly signed and stamped, but he has not brought a true copy of it. The registering officer refuses to accept the document. Is the officer's refusal justified?",
+    "answer": "Yes, the officer's refusal is justified. The Uttar Pradesh State Amendment has inserted Section 18A, which mandates that a Registering Officer shall refuse to register any document unless it is accompanied by a true copy thereof. The refusal is in accordance with this state-specific provision."
+    },
+    {
+    "question": "Two brothers, Sameer and Tushar, are co-owners of a property. A sale deed is presented for registration, purportedly signed by both. At the time of registration, Sameer appears and admits his signature. However, Tushar appears and flatly denies ever signing the document. What is the correct procedure for the Sub-Registrar?",
+    "answer": "The Sub-Registrar must refuse to register the document with respect to the person denying execution. According to Section 35(3)(a), if any person by whom the document purports to be executed denies its execution, the registering officer shall refuse to register it as to that person. The officer will record the refusal in Book No. 2."
+    },
+    {
+    "question": "The Karnataka Government, via a notification, declares that the registration of any document alienating land belonging to a specific ancient temple is opposed to public policy. A developer tries to register a sale deed for a piece of such land, claiming the deal is private and the government cannot interfere. Can the Sub-Registrar refuse registration?",
+    "answer": "Yes, the Sub-Registrar must refuse registration. The Karnataka State Amendment has inserted Section 22A, which empowers the State Government to declare certain classes of documents as being opposed to public policy. The registering officer is then bound to refuse to register any such notified document."
+    },
+    {
+    "question": "A sale deed is executed on March 1st. The buyer presents it for registration on July 15th, which is 15 days after the four-month deadline. The buyer has no valid reason like an accident or urgent necessity for the delay. Will the document be accepted for registration?",
+    "answer": "No, the document will not be accepted. Section 23 of the Act prescribes a strict four-month time limit for presenting a document for registration from its date of execution. As the deadline has passed and there is no ground for invoking the provision for unavoidable delay (Section 25), the registration will be refused."
+    },
+    {
+    "question": "In 2012, Farida entered into an 'Agreement to Sell' for a flat in Pune, which was written on stamp paper but not registered. In 2015, the seller refused to complete the sale. Can Farida use this unregistered document to enforce her rights under Section 53A of the Transfer of Property Act (part performance)?",
+    "answer": "No, she cannot. Section 17(1A) of the Registration Act, inserted by an amendment in 2001, mandates that any document containing a contract to transfer immovable property for the purposes of Section 53A of the Transfer of Property Act must be registered. Since her agreement from 2012 is unregistered, it has no effect for the purposes of Section 53A."
+    },
+    {
+    "question": "A sale deed for a rural property describes it as '5 acres of farmland owned by Sita Devi in Ramgarh village'. It lacks details of the survey number, boundaries, or adjacent properties. The Sub-Registrar refuses registration on the grounds of inadequate description. Is this action valid?",
+    "answer": "Yes, the Sub-Registrar's action is valid. Section 21 of the Act requires that a document relating to immovable property must contain a description sufficient to identify the property. The given description is vague and fails to meet this requirement, making the refusal to register justified."
+    },
+    {
+    "question": "A Sub-Registrar in a small town refuses to register a gift deed because he believes the transaction is undervalued to evade stamp duty, which is a ground other than denial of execution. What is the immediate legal remedy for the person who presented the document?",
+    "answer": "The immediate remedy is to file an appeal with the Registrar of the district to whom the Sub-Registrar is subordinate. According to Section 72, an appeal against a Sub-Registrar's refusal (on grounds other than denial of execution) must be filed within thirty days of the order of refusal."
+    },
+    {
+    "question": "In a registration office in Mysore, Karnataka, a document is admitted to registration. The officer, instead of manually copying the deed into a register, files a verified true copy of the document in Book 1 as per office procedure. The presenter later claims the registration is invalid because it wasn't 'copied' into the book. Is this claim correct?",
+    "answer": "No, the claim is not correct in Karnataka. The Karnataka State Amendment to Section 52(1)(c) has replaced the requirement of 'copying' the document with the procedure of 'filing' a true copy thereof in the appropriate book. The officer has followed the correct, amended procedure."
+    },
+    {
+    "question": "On June 1st, David orally agrees to sell his land to John and accepts an advance. On June 20th, David sells the same land to Mary through a registered sale deed. John files a case, claiming his oral agreement was first in time. Whose claim will succeed?",
+    "answer": "Mary's claim will succeed. Section 50 of the Act gives priority to a registered document relating to a property over any unregistered document (which includes an oral agreement) relating to the same property. The registered sale deed takes effect against the prior oral agreement."
+    },
+    {
+    "question": "A company in Delhi maintains its registration records on a secure, centralized server. A citizen requests a certified copy of a document from 2008. The office provides a digitally signed printout from the server. The citizen demands a manually prepared copy from a physical book. Is the provided printout a legally valid certified copy?",
+    "answer": "Yes, the provided printout is a legally valid certified copy. Section 16A, a central amendment, allows registration books to be kept in electronic form. Subsection (2) of 16A explicitly states that a copy or extract from such electronic books, given by the registering officer, is deemed to be a copy given under Section 57, making it admissible."
+    },
+    {
+    "question": "A clerk in a Sub-Registrar's office in Karnataka is tasked with filing true copies of documents. He is bribed to deliberately file an incorrect copy of a will, altering the name of a beneficiary to cause wrongful gain to another person. If caught, what penalty does he face under the Registration Act?",
+    "answer": "The clerk faces severe penalties. Under Section 81, as amended in Karnataka, any person employed in the registration office who is charged with endorsing, copying, or 'filing a true copy' and does so incorrectly with the intent to cause injury, is punishable with imprisonment for up to seven years, or with a fine, or with both."
+    },
+    {
+    "question": "A power of attorney is executed by a person residing in London, UK, to authorize his agent to sell property in India. The document is executed and authenticated before a Notary Public in London. Is this power of attorney recognizable for the purpose of presenting the sale deed for registration in India?",
+    "answer": "Yes, it is recognizable. As per Section 33(1)(c) of the Act, if the principal resides outside India, a power-of-attorney executed before and authenticated by a Notary Public, or any Court, Judge, Magistrate, Indian Consul or Vice-Consul is considered a valid power-of-attorney for the purposes of registration."
+    },
+    {
+    "question": "An elderly woman, unable to travel due to severe arthritis, needs to execute a power of attorney to allow her son to register a document on her behalf. Must she appear at the Sub-Registrar's office for authentication?",
+    "answer": "No, she is not required to appear at the office. The proviso to Section 33(1) exempts persons who are unable to attend without risk or serious inconvenience due to bodily infirmity. Under Section 33(2) and (3), the Registrar or Sub-Registrar can go to her house or issue a commission for her examination to satisfy themselves that the execution was voluntary."
+    },
+    {
+    "question": "A person in Kerala, without a license, regularly sits outside a registration office and, for a fee, drafts legal documents like sale deeds and gift deeds for the public. The State Government has framed rules under the Act for licensing of document writers. Is this person's activity permissible?",
+    "answer": "No, this activity is not permissible. The Kerala State Amendment to Section 69(1) inserts clause (bb), which empowers the Inspector-General to frame rules for 'the grant of licences to document writers'. Operating as a document writer for a fee without the prescribed license is a violation of these rules."
+    },
+    {
+    "question": "A document is presented for registration where the executant is present and admits execution. However, the registering officer has a reasonable doubt about the executant's identity as the photo on his ID card is blurry and does not match well. The officer asks for an additional witness to identify the executant. Is the officer acting within his powers?",
+    "answer": "Yes, the officer is acting within his powers. Section 34(3)(b) mandates that the registering officer must 'satisfy himself as to the identity of the persons appearing before him'. He has the discretion to conduct an enquiry, which can include asking for additional proof or witnesses to establish identity before proceeding with the registration."
+    },
+    {
+    "question": "A will is found after a person's death. The executor named in the will wants to have it registered. Is there a time limit for presenting a will for registration after the testator's death?",
+    "answer": "No, there is no time limit for presenting a will. Section 27 of the Act explicitly states that a will may be presented for registration or deposited at any time. The four-month rule applicable to other documents under Section 23 does not apply to wills."
+    },
+    {
+    "question": "After a court case, a 'Certificate of Sale' for an immovable property sold in a court auction is issued to the new owner. Does this certificate need to be sent to the registration office?",
+    "answer": "Yes. According to Section 89(2) of the Act, every Court granting a certificate of sale of immovable property under the Code of Civil Procedure, 1908, must send a copy of such certificate to the registering officer in whose jurisdiction the property is situated. The registering officer will then file this copy in his Book No. 1."
+    },
+    {
+        "question": "A sale deed for a flat in Pune is executed on 1st January but is presented for registration on 15th May without any application for condonation of delay. Can the Sub-Registrar register it?",
+        "answer": "No. Section 23 requires presentation within four months from execution. Beyond that, it can only be accepted with permission under Section 25 and payment of fine."
+    },
+    {
+        "question": "A property in Chennai is sold, but the sale deed is registered in Coimbatore where neither the property nor the executants are located. Is the registration valid?",
+        "answer": "No. Under Section 28, documents relating to immovable property must be registered in the sub-district where the property is situated."
+    },
+    {
+        "question": "An NRI executes a power of attorney before a notary in London for selling land in India, but it is not authenticated by an Indian Consul. Can it be used for registration?",
+        "answer": "No. Section 33 requires powers of attorney executed outside India to be authenticated by an Indian Consul or authorised officer."
+    },
+    {
+        "question": "A mortgage deed is executed by three co-owners on different dates. The last signature is obtained on 10th March. By when must it be presented for registration?",
+        "answer": "Under Section 24, it must be presented within four months from the date of the last execution — 10th July in this case."
+    },
+    {
+        "question": "A will is presented for registration five years after execution. Can the registrar refuse it for being late?",
+        "answer": "No. Section 27 states that wills may be presented for registration at any time."
+    },
+    {
+        "question": "During registration, the Sub-Registrar finds interlineations in the sale deed without signatures near them. Can he refuse registration?",
+        "answer": "Yes. Section 20 allows refusal unless alterations are attested by the executants."
+    },
+    {
+        "question": "A sale deed for agricultural land in Uttarakhand is presented without a map of surrounding properties. Can registration be denied?",
+        "answer": "Yes. Under the state amendment to Section 21, agricultural land documents must be accompanied by such a map."
+    },
+    {
+        "question": "A buyer submits a sale deed in Hindi in a district where the language of the office is Tamil, without providing a translation. Can it be registered?",
+        "answer": "No. Section 19 requires a true translation and copy if the document is in a language not understood by the registering officer."
+    },
+    {
+        "question": "The executant of a sale deed is bedridden and cannot attend the registrar's office. Can the registration still be completed?",
+        "answer": "Yes. Under Section 31, the registrar can attend at the executant's residence on special cause being shown."
+    },
+    {
+        "question": "A gift deed is presented for registration in Assam without a No Objection Certificate from the Deputy Commissioner. Can it be accepted?",
+        "answer": "No. Under Assam's amendment to Section 21A, such NOC is mandatory."
+    },
+    {
+        "question": "The buyer of a flat appears for registration, but the seller does not. Can the document be registered?",
+        "answer": "No. Under Section 35, if the executant denies or fails to admit execution, registration must be refused."
+    },
+    {
+        "question": "A lease deed is presented for registration but lacks passport-size photographs of the parties. Can the Sub-Registrar insist on them?",
+        "answer": "Yes. Section 32A mandates affixing photographs and fingerprints."
+    },
+    {
+        "question": "A sale deed for land in Odisha is presented for registration without proof of the seller's ownership. Can the registrar demand it?",
+        "answer": "Yes. Odisha's amendment to Section 22A(2) requires production of record-of-rights to prove ownership."
+    },
+    {
+        "question": "A buyer presents a registered sale deed for mutation purposes, but it contains an incorrect plot number. How can this be corrected?",
+        "answer": "By executing and registering a rectification deed with mutual consent."
+    },
+    {
+        "question": "A document is presented to a Sub-Registrar by a person without any authorisation from the executant. Can it be registered?",
+        "answer": "No. Section 32 requires presentation by the executant, claimant, or duly authorised agent."
+    },
+    {
+        "question": "A sale deed is registered, but later it is discovered that the person presenting it was not authorised. Can it be re-registered?",
+        "answer": "Yes. Section 23A allows re-registration within four months from discovering the invalid registration."
+    },
+    {
+        "question": "A settlement deed for property in Gujarat is presented without thumb impressions on each page. Can the registrar refuse registration?",
+        "answer": "Yes. Gujarat's amendment to Section 34(1A) allows refusal if required page-wise signatures or thumb impressions are missing."
+    },
+    {
+        "question": "A Sub-Registrar refuses to register a sale deed, stating it is ‘opposed to public policy' under a state notification. Is this permissible?",
+        "answer": "Yes. Section 22A allows the State Government to notify classes of documents whose registration is opposed to public policy."
+    },
+    {
+        "question": "A power of attorney is presented for registration without the principal being alive. Can it be accepted?",
+        "answer": "No. Powers of attorney lapse on the death of the principal, and Section 34 requires proof that the principal is alive if executed through an agent."
+    },
+    {
+        "question": "A buyer presents a document for registration after the four-month period, claiming postal delays. Can the registrar accept it?",
+        "answer": "Only if the delay is within an additional four months and permission with fine is granted under Section 25."
+    },
+    {
+        "question": "A registered will is stored at the Sub-Registrar's office. The testator wants to withdraw it. Is this allowed?",
+        "answer": "Yes. Under Section 44, the testator can apply for withdrawal of a will deposited for safe custody."
+    },
+    {
+        "question": "A sale deed is registered in Delhi but relates to property in Noida (U.P.). Is this valid?",
+        "answer": "No. Section 28 requires registration in the sub-district where the property is located."
+    },
+    {
+        "question": "A sale deed is presented without the required true copy in a state where such is mandatory. Can it be accepted?",
+        "answer": "No. State amendments like Section 18A in several states require a true copy for registration."
+    },
+    {
+        "question": "A lease deed is presented for registration in Rajasthan but is not properly stamped. Can the Sub-Registrar proceed?",
+        "answer": "No. The document must be duly stamped under the Indian Stamp Act before registration."
+    },
+    {
+        "question": "A partition deed is presented after four months because the parties were abroad. Can the registrar register it?",
+        "answer": "Yes, if it is presented within four months of its arrival in India and the registrar is satisfied under Section 26."
+    }
+]

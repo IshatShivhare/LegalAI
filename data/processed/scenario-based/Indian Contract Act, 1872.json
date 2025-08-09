@@ -1,0 +1,199 @@
+[
+    {
+        "question": "Ramesh, a shop owner in Bhopal, offers to sell 50 bags of rice to Suresh at ₹1,200 each via email. Suresh sends his acceptance by post the next day, but before the letter reaches Ramesh, he changes his mind and sends a telegram revoking the acceptance. The telegram reaches Ramesh before the acceptance letter. Is the revocation valid?",
+        "answer": "Yes. Under Section 5 of the Indian Contract Act, an acceptance may be revoked at any time before the communication of acceptance is complete as against the acceptor. Since Ramesh received the revocation before the acceptance letter, the revocation is valid."
+    },
+    {
+        "question": "Anita agrees to sell her old scooter to Deepak for ₹25,000. Before Deepak accepts, Anita dies, and Deepak comes to know about her death. Can Deepak accept the proposal from Anita's legal heirs?",
+        "answer": "No. As per Section 6(4), the death of the proposer, if known to the acceptor before acceptance, revokes the proposal. Deepak, knowing Anita's death, cannot accept the offer."
+    },
+    {
+        "question": "Ravi, a minor aged 16, enters into an agreement with a car dealer in Delhi to purchase a second-hand car for ₹2,00,000. The dealer delivers the car but Ravi refuses to pay. Can the dealer enforce the contract?",
+        "answer": "No. As per Section 11, a minor is not competent to contract, and any such agreement is void ab initio."
+    },
+    {
+        "question": "Ajay threatens Meena with physical harm if she does not sign a property sale agreement in his favour. Meena signs under fear. Is the contract enforceable?",
+        "answer": "No. As per Sections 14 and 15, consent obtained by coercion is not free consent, and such a contract is voidable at the option of the coerced party."
+    },
+    {
+        "question": "Kiran, an elderly patient, sells her land to her doctor Raghav at a price much below market value due to his influence. Is this transaction valid?",
+        "answer": "Likely not. Under Section 16, if one party dominates the will of another and gains an unfair advantage, it amounts to undue influence. Such contracts are voidable at the option of the influenced party."
+    },
+    {
+        "question": "Sohail sells a house to Priya, claiming it is free from encumbrances. In reality, it is mortgaged, and Sohail knew this. Can Priya avoid the contract?",
+        "answer": "Yes. As per Section 17, deliberate concealment of material facts amounts to fraud, making the contract voidable at Priya's option."
+    },
+    {
+        "question": "Rahul sells his factory to Neha, telling her it produces 1,000 units monthly, genuinely believing it is correct. In reality, it produces only 700 units. Can Neha void the contract?",
+        "answer": "No. Under Section 19, a misrepresentation without intent to deceive does not make a contract voidable if the other party had the means to verify the truth with ordinary diligence."
+    },
+    {
+        "question": "Vikram and Manoj agree to sell and buy a shipment of goods from Singapore, unaware that the ship carrying them had sunk two days earlier. Is the agreement valid?",
+        "answer": "No. Under Section 20, a mutual mistake of fact essential to the agreement renders it void."
+    },
+    {
+        "question": "Suresh agrees to pay Rohan ₹5 lakh if Rohan helps him smuggle gold into India. Can Rohan enforce this agreement?",
+        "answer": "No. As per Section 23, agreements with unlawful objects or consideration are void."
+    },
+    {
+        "question": "Arjun promises to pay his brother-in-law ₹1 lakh for natural love and affection, puts it in writing, and gets it registered. Is this agreement valid without consideration?",
+        "answer": "Yes. Under Section 25(1), a written and registered promise made out of natural love and affection between close relations is enforceable even without consideration."
+    },
+    {
+        "question": "Shivani agrees not to marry anyone for the next 10 years in exchange for ₹5 lakh from her friend. Is this agreement valid?",
+        "answer": "No. Under Section 26, any agreement in restraint of the marriage of a major is void."
+    },
+    {
+        "question": "Amit, after selling his bakery's goodwill, agrees not to start a bakery within 5 km for two years. Is this restraint valid?",
+        "answer": "Yes. Under Section 27, a seller may agree to refrain from competing within reasonable limits as part of a goodwill sale."
+    },
+    {
+        "question": "Two firms in Mumbai agree that neither will sue the other for any contract disputes and will forfeit all claims after six months. Is this valid?",
+        "answer": "No. As per Section 28, agreements restraining legal proceedings or limiting the time to enforce rights are void."
+    },
+    {
+        "question": "Nisha agrees to sell '100 litres of oil' to Ritu without specifying the type. Is this agreement valid?",
+        "answer": "No. Under Section 29, agreements with uncertain meaning are void unless the uncertainty can be resolved."
+    },
+    {
+        "question": "Karan bets ₹10,000 with a friend on the outcome of a cricket match. Can he sue to recover the money if he wins?",
+        "answer": "No. As per Section 30, wagering agreements are void and cannot be enforced."
+    },
+    {
+        "question": "Amit contracts to pay Sunita ₹1 lakh if Sunita's shop is destroyed by fire. Is this a valid contract?",
+        "answer": "Yes. Under Section 31, this is a contingent contract and is enforceable only if the specified event (fire) occurs."
+    },
+    {
+        "question": "Rohit agrees to deliver goods to Anil if a particular ship arrives in port. The ship sinks. Can Anil enforce the contract?",
+        "answer": "No. As per Section 32, a contingent contract based on an event becomes void if the event becomes impossible."
+    },
+    {
+        "question": "Asha agrees to pay ₹5 lakh to Ramesh if Ramesh does not open a competing shop within one year in their locality. Is this valid?",
+        "answer": "No. Under Section 27, such restraint of trade is void unless falling under the goodwill sale exception."
+    },
+    {
+        "question": "Sameer hires Pooja to sing at his café for a month, but Pooja fails to appear on the agreed days. Can Sameer terminate the contract?",
+        "answer": "Yes. Under Section 39, refusal to perform a promise wholly allows the promisee to terminate the contract."
+    },
+    {
+        "question": "Amit owes ₹50,000 to Bhavna. Charu, a friend, pays Bhavna ₹40,000 in full settlement, and Bhavna accepts. Can Bhavna later claim the balance from Amit?",
+        "answer": "No. Under Section 63, acceptance of part payment in full satisfaction discharges the whole debt."
+    },
+    {
+        "question": "Ravi agrees to sell his horse to Meera, but the horse dies before delivery without Ravi's fault. Is the contract enforceable?",
+        "answer": "No. Under Section 56, if performance becomes impossible, the contract becomes void."
+    },
+    {
+        "question": "Mohit promises to deliver either wheat or smuggled alcohol to Priya. Can Priya enforce delivery of wheat?",
+        "answer": "Yes. As per Section 58, in an alternative promise where one branch is illegal, the legal branch can still be enforced."
+    },
+    {
+        "question": "Anil contracts to perform a magic ritual to locate hidden treasure for Rajesh. Can Rajesh enforce the contract?",
+        "answer": "No. Under Section 56, agreements to perform impossible acts are void."
+    },
+    {
+        "question": "Sunil, a contractor, is prevented by the client from accessing the construction site despite being ready to start work. Can Sunil claim compensation?",
+        "answer": "Yes. Under Section 53, if one party prevents the other from performing, the latter may treat the contract as voidable and claim compensation."
+    },
+    {
+        "question": "Ayan, a software developer in Bangalore, offers to sell his vintage motorcycle to Priya for ₹1,50,000 via an email sent on Monday at 10 AM. Priya sees the email on Monday at 1 PM. She replies with her acceptance via email on Tuesday at 11 AM. Ayan reads her acceptance email on Tuesday at 3 PM. At what point is the communication of acceptance complete as against Ayan?",
+        "answer": "According to Section 4 of the Indian Contract Act, 1872, the communication of an acceptance is complete as against the proposer (Ayan) when it is put in a course of transmission to him, so as to be out of the power of the acceptor. In this case, the acceptance is complete against Ayan on Tuesday at 11 AM, the moment Priya sends her acceptance email."
+    },
+    {
+        "question": "Sameer offers to sell his apartment to Rohan for ₹50 lakhs. Rohan replies, 'I accept, but I will only pay ₹48 lakhs.' Is this a valid acceptance that creates a binding contract?",
+        "answer": "No, this is not a valid acceptance. As per Section 7(1) of the Indian Contract Act, 1872, an acceptance must be 'absolute and unqualified'. Rohan's reply is a counter-offer, not an acceptance, because it modifies the original terms of the proposal. A binding contract is not formed."
+    },
+    {
+        "question": "An elderly woman, Mrs. Sharma, is dependent on her caregiver, Ravi. Ravi persuades her to sell her valuable antique painting to him for a fraction of its market value. When Mrs. Sharma's son discovers this, he wants to challenge the contract. On what grounds can he do so, and who has the burden of proof?",
+        "answer": "The contract can be challenged on the grounds of 'undue influence' under Section 16. Ravi, as a caregiver, stands in a fiduciary relation to Mrs. Sharma and is in a position to dominate her will. Since the transaction appears unconscionable on its face, Section 16(3) places the burden of proving that the contract was not induced by undue influence upon Ravi, the person in the position to dominate."
+    },
+    {
+        "question": "A company, 'Innovate Ltd.', agrees to buy a specific patent from 'Tech Solutions' for ₹1 crore. Unknown to both parties, the patent had been invalidated by a court order the day before they signed the agreement. Is the agreement valid?",
+        "answer": "No, the agreement is void. According to Section 20 of the Indian Contract Act, 1872, where both parties to an agreement are under a mistake as to a matter of fact essential to the agreement, the agreement is void. The existence and validity of the patent is a fact essential to the agreement, and both parties were mistaken about it."
+    },
+    {
+        "question": "Priya promises to pay Arjun ₹50,000 if he successfully hacks into a rival company's server to retrieve confidential data. Arjun completes the task and demands payment. Can he legally enforce Priya's promise?",
+        "answer": "No, Arjun cannot legally enforce the promise. Under Section 23 of the Indian Contract Act, 1872, an agreement is void if its object is fraudulent or involves injury to the property of another. Hacking is a criminal and unlawful act. Therefore, the consideration and object of the agreement are unlawful, making the entire agreement void."
+    },
+    {
+        "question": "A renowned bakery in Chennai, 'Sweet Delights', is sold by its owner, Mr. Kumar, to Ms. Anjali. The sale agreement includes a clause preventing Mr. Kumar from opening another bakery anywhere in India for the next 10 years. Is this clause enforceable?",
+        "answer": "The clause is partially enforceable but likely void to the extent of its unreasonable restrictions. Section 27 states that every agreement in restraint of trade is void. However, Exception 1 allows the seller of a business's goodwill to agree to refrain from carrying on a similar business within specified local limits. The court would find a restriction covering the whole of India for 10 years to be unreasonable. The clause would be void, but a more reasonable restriction (e.g., within Chennai for a few years) might have been upheld."
+    },
+    {
+        "question": "An event management company contracts with a famous singer, Rohan, to perform at a concert for a fee of ₹10 lakhs, paid in advance. A week before the concert, Rohan is hospitalized with a severe illness and is medically advised not to perform. The contract becomes impossible to perform. What are the legal consequences?",
+        "answer": "The contract becomes void under Section 56, as the act of performing has become impossible due to an event Rohan could not prevent (his illness). According to Section 65, Rohan is not liable to compensate the company for loss of profits, but he is bound to restore the advantage he received. Therefore, he must refund the ₹10 lakhs advance payment to the event management company."
+    },
+    {
+        "question": "Arun lends his car to his friend, Ben, for a weekend trip, knowing that the brakes are faulty but doesn't inform Ben. The brakes fail, and Ben meets with an accident, sustaining injuries and damaging the car. Is Arun liable for Ben's injuries?",
+        "answer": "Yes, Arun is liable for the damage sustained by Ben. As per Section 150 of the Indian Contract Act, 1872, a bailor (Arun) is bound to disclose to the bailee (Ben) faults in the goods bailed of which he is aware and which expose the bailee to extraordinary risks. Since Arun knew the brakes were faulty and did not disclose it, he is responsible for the damage arising directly from this fault."
+    },
+    {
+        "question": "A startup, 'QuickDeliver', hires a logistics company, 'FastTrack', to transport a fragile consignment of glass sculptures from Jaipur to Mumbai. The contract specifies that the delivery must be made by May 10th for an exhibition. 'FastTrack' delays the delivery until May 15th, causing 'QuickDeliver' to miss the exhibition and lose a major contract. Can 'QuickDeliver' claim compensation for the lost contract?",
+        "answer": "QuickDeliver can claim compensation for the loss that naturally arose from the breach. However, to claim for the loss of the specific major contract, it must be proven that FastTrack knew, at the time of making the contract, that this specific loss was likely to result from the breach. As per Section 73 and Illustration (k), if the special circumstances (the exhibition and the major contract) were not communicated to FastTrack, they would only be liable for the ordinary loss caused by the delay, not the loss of the specific contract."
+    },
+    {
+        "question": "Riya owes Meena ₹5,000. The debt becomes time-barred under the Limitation Act. A year later, Riya feels a moral obligation and gives Meena a written and signed note promising to pay ₹2,500 on account of the old debt. Is this promise enforceable?",
+        "answer": "Yes, this promise is an enforceable contract. According to Section 25(3) of the Indian Contract Act, 1872, an agreement made without consideration is not void if it is a promise, made in writing and signed by the person, to pay a debt of which the creditor might have enforced payment but for the law for the limitation of suits. Riya's written and signed promise to pay a part of the time-barred debt is a valid contract."
+    },
+    {
+        "question": "A construction company agrees to build a house for Mr. Sharma for ₹80 lakhs. The contract stipulates a penalty of ₹10 lakhs if the construction is not completed by December 31st. The company delays completion by one month, causing Mr. Sharma an actual loss of ₹2 lakhs. How much compensation can Mr. Sharma claim?",
+        "answer": "Mr. Sharma is entitled to receive reasonable compensation not exceeding the amount stipulated. As per Section 74, when a sum is named as a penalty for breach, the party complaining is entitled to reasonable compensation, whether or not actual damage is proved, but not exceeding the penalty amount. The court will likely award him the actual loss of ₹2 lakhs, as that is the reasonable compensation in this case, and it is well below the ₹10 lakh penalty."
+    },
+    {
+        "question": "Sunita gives her expensive silk saree to 'Perfect Dry Cleaners'. The dry cleaner, without Sunita's consent, mixes her saree with other rough fabrics using a harsh chemical, causing the silk to be damaged. Can Sunita claim compensation?",
+        "answer": "Yes, Sunita is entitled to compensation. This scenario involves a bailment. If the goods are mixed without the bailor's consent and cannot be separated, the bailee is liable to compensate the bailor for the loss of the goods, as per Section 157. Even if they could be separated, the bailee is bound to bear the expense of separation and any damage arising from the mixture under Section 156. The dry cleaner (bailee) is liable for the damage."
+    },
+    {
+        "question": "Ajay, an agent for a foreign merchant, contracts with a local supplier, 'Bharat Textiles', for the purchase of 1,000 meters of fabric. Ajay does not disclose his principal's name. 'Bharat Textiles' supplies the fabric, but payment is not made. Who can 'Bharat Textiles' sue for the payment?",
+        "answer": "Bharat Textiles can sue Ajay personally. According to the presumption laid out in Section 230(2), an agent is personally bound by a contract where they do not disclose the name of their principal. Since Ajay did not disclose the principal's name, he is personally liable for the payment."
+    },
+    {
+        "question": "A company director, Mr. Verma, instructs his subordinate, Mr. Rao, to create a false financial report to deceive investors. He promises to indemnify Mr. Rao against any legal consequences. The fraud is discovered, and Mr. Rao is fined. Can Mr. Rao enforce Mr. Verma's promise of indemnity?",
+        "answer": "No, Mr. Rao cannot enforce the promise. Under Section 224 of the Indian Contract Act, 1872, where one person employs another to do an act which is criminal, the employer is not liable to indemnify the agent against the consequences of that act. Creating a false financial report is a criminal act of fraud, so the indemnity agreement is void."
+    },
+    {
+        "question": "Rahul, a 17-year-old, enters into a contract to sell his laptop to his adult neighbor, Sameer. After receiving the payment, Rahul refuses to deliver the laptop. Can Sameer sue Rahul for breach of contract?",
+        "answer": "No, Sameer cannot sue Rahul for breach of contract. According to Section 11 of the Indian Contract Act, 1872, only a person who is of the age of majority is competent to contract. Since Rahul is a minor (17 years old), the agreement is void ab initio (void from the beginning). Therefore, no legal contract exists to be breached."
+    },
+    {
+        "question": "A farmer, Ram, agrees to sell his entire season's crop of mangoes to a fruit merchant, Shyam. A week before the harvest, a severe and unexpected cyclone destroys the entire orchard. Can Shyam sue Ram for non-delivery of the mangoes?",
+        "answer": "No, Shyam cannot sue Ram for non-delivery. The contract has become void. As per Section 56, a contract to do an act which, after the contract is made, becomes impossible to perform by reason of some event which the promisor could not prevent, becomes void. The destruction of the subject matter (the mango crop) by a cyclone makes performance impossible."
+    },
+    {
+        "question": "Priya agrees to sell her car to Geeta for ₹5 lakhs. Geeta pays a deposit of ₹50,000. Later, Priya refuses to sell the car. Geeta has to buy a similar car from another seller for ₹5.5 lakhs. What compensation is Geeta entitled to from Priya?",
+        "answer": "Geeta is entitled to compensation for the loss caused by the breach. According to Section 73, she can recover the loss which naturally arose from the breach. This would be the difference between the contract price (₹5 lakhs) and the market price of a similar car at the time of the breach (₹5.5 lakhs). So, she can claim ₹50,000 in damages. She is also entitled to the return of her ₹50,000 deposit."
+    },
+    {
+        "question": "A, B, and C jointly promise to pay D ₹9,000. D compels A to pay the entire amount. B is insolvent and can only pay ₹1,000. How much can A recover from C?",
+        "answer": "A can recover ₹4,000 from C. As per Section 43, joint promisors must contribute equally to the performance. The total debt is ₹9,000, so each is liable for ₹3,000. Since B is insolvent and can only contribute ₹1,000, there is a loss of ₹2,000 from his share. This loss must be borne equally by the remaining promisors, A and C. So, A and C are each responsible for an additional ₹1,000. C's total liability is his original share (₹3,000) plus his share of the loss (₹1,000), totaling ₹4,000, which A can recover from him."
+    },
+    {
+        "question": "Anand gives a piece of raw gold to a jeweler, Bhushan, to make a ring. Bhushan makes the ring but refuses to deliver it until Anand pays his son's outstanding grocery bill, which is unrelated to the ring. Is Bhushan's action justified?",
+        "answer": "No, Bhushan's action is not justified. Under Section 170, a bailee has a 'particular lien', meaning he can retain the specific goods bailed until he receives due remuneration for the services rendered *in respect of those goods*. He cannot retain the ring for a general balance of account or an unrelated debt. He can only retain it for the cost of making the ring."
+    },
+    {
+        "question": "A company, 'Zenith Corp', appoints 'Creative Ads' to run a marketing campaign. The CEO of Zenith, without the knowledge of Creative Ads, secretly promises a bonus to the lead designer at Creative Ads to prioritize their project. Is this a valid contract?",
+        "answer": "This agreement is likely void. As per Section 23 and Illustration (g), an agreement is void if it implies a fraud by concealment on a principal. The secret bonus to the designer, without the knowledge of his employer ('Creative Ads'), is a fraud on the employer. The agreement for the bonus is therefore void as its object is unlawful."
+    },
+    {
+        "question": "Ravi agrees to sell his house to Suresh. The agreement contains a clause that if any dispute arises, Suresh is completely barred from approaching any court of law. Is this clause valid?",
+        "answer": "No, this clause is void. According to Section 28(a) of the Indian Contract Act, 1872, every agreement by which any party is restricted absolutely from enforcing his rights by the usual legal proceedings in the ordinary tribunals is void to that extent. The clause is an absolute restraint on legal proceedings and is therefore unenforceable."
+    },
+    {
+        "question": "A courier company accepts a parcel from Sameer. The receipt contains a clause in fine print stating that the company's liability for loss of the parcel is limited to ₹100, regardless of its actual value. Sameer's parcel, worth ₹10,000, is lost due to the negligence of the company's employee. Can the company limit its liability to ₹100?",
+        "answer": "This depends on whether the clause is considered reasonable and not against public policy. While parties can contractually limit liability, a court may view a clause that seeks to absolve a party from the consequences of its own negligence as being opposed to public policy under Section 23. If the loss was due to negligence, it is likely the court would not allow the company to limit its liability to a mere ₹100 for a ₹10,000 loss, despite the printed clause."
+    },
+    {
+        "question": "Aman agrees to sell '100 liters of oil' to Binod. Aman deals in multiple types of oil, including coconut, mustard, and sunflower oil. The agreement does not specify the type of oil. Is this a valid contract?",
+        "answer": "No, this agreement is void for uncertainty. As per Section 29 and Illustration (a), agreements, the meaning of which is not certain, or capable of being made certain, are void. Since the type of oil is not specified and there is no context to make it certain, the agreement is void."
+    },
+    {
+        "question": "Deepa hires a car from a rental agency for a trip to Manali. The agency is unaware that the car has a latent manufacturing defect in its axle. During the trip, the axle breaks, causing an accident in which Deepa is injured. Is the rental agency liable?",
+        "answer": "Yes, the rental agency is liable. According to the second paragraph of Section 150, if goods are bailed for hire, the bailor is responsible for damage arising from faults in the goods, 'whether he was or was not aware of the existence of such faults'. Since this was a bailment for hire, the agency is responsible for the damages caused by the defect, even if they were unaware of it."
+    },
+    {
+        "question": "Karan borrows ₹1 lakh from a lender, with his friend, Arjun, acting as a surety. Later, without Arjun's consent, Karan and the lender agree to change the interest rate from 10% to 12% per annum. If Karan defaults, is Arjun still liable as a surety?",
+        "answer": "No, Arjun is discharged from his liability as a surety. According to Section 133 of the Indian Contract Act, 1872, any variance made without the surety's consent in the terms of the contract between the principal debtor and the creditor discharges the surety as to transactions subsequent to the variance. The change in the interest rate is a material variance, and since it was done without Arjun's consent, his guarantee is discharged."
+    }
+
+]
