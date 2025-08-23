@@ -151,10 +151,6 @@ The output must be a JSON array, where each element is another array containing 
         """Process a chunk of Q&A pairs to generate paraphrases"""
         chunk_pairs = []
         
-        # Add original Q&A pairs first (preserve original context if exists)
-        for qna in chunk:
-            chunk_pairs.append(qna)
-        
         # Generate paraphrases for the chunk
         paraphrases = self._generate_chunk_paraphrases(chunk)
         

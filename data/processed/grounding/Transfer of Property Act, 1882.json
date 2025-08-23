@@ -1,0 +1,140 @@
+[
+  {
+    "id": "TPA1882_Q001",
+    "question": "Rohan verbally agrees to sell his apartment in Mumbai, valued at ₹50 lakhs, to Priya. Priya pays the full amount and Rohan gives her the keys. Is this a legally valid sale of the apartment under the Transfer of Property Act?",
+    "answer": "No, this is not a valid sale. For a tangible immoveable property of a value of one hundred rupees and upwards, the transfer of ownership can only be made by a registered instrument.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "54"
+    ],
+    "exact_section_texts": [
+      "\"Sale\" defined.—\"Sale” is a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised.",
+      "Sale how made.—Such transfer, in the case of tangible immoveable property of the value of one hundred rupees and upwards, or in the case of a reversion or other intangible thing, can be made only by a registered instrument."
+    ],
+    "rationale": "Section 54 explicitly requires that the sale of tangible immovable property valued at ₹100 or more must be effected through a registered instrument. A verbal agreement, even if accompanied by payment and delivery of possession, does not constitute a valid sale for such property.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "TPA1882_Q002",
+    "question": "Amar is the only son of a wealthy businessman, Bhim. While Bhim is still alive, Amar enters into a contract to sell a specific property from his father's estate to Chandan, expecting to inherit it upon Bhim's death. Is this transfer legally valid?",
+    "answer": "No, the transfer is not valid. The chance of an heir-apparent succeeding to an estate is a mere possibility of a like nature which cannot be transferred.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "6"
+    ],
+    "exact_section_texts": [
+      "What may be transferred.—Property of any kind may be transferred, except as otherwise provided by this Act or by any other law for the time being in force.",
+      "(a) The chance of an heir-apparent succeeding to an estate, the chance of a relation obtaining a legacy on the death of a kinsman, or any other mere possibility of a like nature, cannot be transferred."
+    ],
+    "rationale": "Section 6(a) explicitly prohibits the transfer of the chance of an heir-apparent succeeding to an estate, as it is not a present property right but a mere future possibility. Amar's expected inheritance falls directly under this prohibition.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "TPA1882_Q003",
+    "question": "A lawsuit is pending in a competent court between Sameer and Tara regarding the ownership of a plot of land. During the pendency of this suit, Sameer sells the plot to Usha without the court's permission. The court ultimately rules in favour of Tara. Is Tara's right to the property affected by the sale to Usha?",
+    "answer": "No, the transfer of the property to Usha by Sameer will not affect Tara's rights under the court's decree. The property cannot be transferred by a party to the suit so as to affect the rights of any other party, except with the court's authority.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "52"
+    ],
+    "exact_section_texts": [
+      "Transfer of property pending suit relating thereto.—During the [pendency] in any Court having authority [...] of [any] suit or proceeding [which is not collusive and] in which any right to immoveable property is directly and specifically in question, the property cannot be transferred or otherwise dealt with by any party to the suit or proceeding so as to affect the rights of any other party thereto under any decree or order which may be made therein, except under the authority of the Court and on such terms as it may impose."
+    ],
+    "rationale": "Section 52, embodying the doctrine of lis pendens, prevents any party to a pending lawsuit from transferring the disputed property in a way that harms the rights of another party as determined by the final court decree. Since the sale to Usha was made during the suit's pendency, it is subject to the final outcome, and Tara's rights as decreed by the court remain unaffected.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": "This assumes the suit is not collusive, as specified in the section."
+  },
+  {
+    "id": "TPA1882_Q004",
+    "question": "Anjali wishes to gift her house to her nephew, Vikram. She writes a letter stating her intention, which she signs. Two of her friends also sign the letter as witnesses. Vikram accepts the gift. However, the letter is never registered. Is the gift of the house legally valid?",
+    "answer": "No, the gift is not legally valid. A gift of immoveable property must be effected by a registered instrument signed by or on behalf of the donor and attested by at least two witnesses.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "123"
+    ],
+    "exact_section_texts": [
+      "Transfer how effected.—For the purpose of making a gift of immoveable property, the transfer must be effected by a registered instrument signed by or on behalf of the donor, and attested by at least two witnesses."
+    ],
+    "rationale": "Section 123 lays down two mandatory conditions for a valid gift of immovable property: it must be made through a registered instrument, and that instrument must be attested by at least two witnesses. Since the letter was not registered, the gift is void.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "TPA1882_Q005",
+    "question": "Radha, who lives abroad, allows her brother, Mohan, to manage her flat in Delhi. With Radha's implied consent, all property documents and utility bills are put in Mohan's name, making him appear as the owner. Mohan sells the flat to Suresh for a fair price. Suresh, after checking the documents in Mohan's name, buys the property in good faith. Can Radha later have the transfer declared invalid on the grounds that Mohan was not the real owner?",
+    "answer": "No, the transfer shall not be voidable on the ground that Mohan was not authorized to make it, provided that Suresh, the transferee, acted in good faith and took reasonable care to ascertain that Mohan had the power to make the transfer.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "41"
+    ],
+    "exact_section_texts": [
+      "Transfer by ostensible owner.—Where, with the consent, express or implied, of the persons interested in immoveable property, a person is the ostensible owner of such property and transfers the same for consideration, the transfer shall not be violable on the ground that the transferor was not authorised to make it: Provided that the transferee, after taking reasonable care to ascertain that the transferor had power to make the transfer, has acted in good faith."
+    ],
+    "rationale": "Section 41 protects a bona fide transferee for consideration who purchases property from an 'ostensible owner'. Since Radha allowed Mohan to hold himself out as the owner (ostensible owner) and Suresh acted in good faith after taking reasonable care, the transfer is protected and cannot be voided by Radha.",
+    "confidence": "high",
+    "difficulty": "advanced",
+    "adjudication_needed": true,
+    "notes": "The final outcome depends on a court's determination of the factual questions of 'reasonable care' and 'good faith' on the part of Suresh."
+  },
+  {
+    "id": "TPA1882_Q006",
+    "question": "Mr. Sharma sells a plot of land to Mr. Gupta. The sale deed includes a condition that Mr. Gupta or any of his successors are absolutely forbidden from ever selling, mortgaging, or leasing the property to anyone. Is this condition legally enforceable?",
+    "answer": "No, the condition is void. Where property is transferred subject to a condition or limitation that absolutely restrains the transferee from disposing of his interest, the condition is void.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "10"
+    ],
+    "exact_section_texts": [
+      "Condition restraining alienation.—Where property is transferred subject to a condition or limitation absolutely restraining the transferee or any person claiming under him from parting with or disposing of his interest in the property, the condition or limitation is void, except in the case of a lease where the condition is for the benefit of the lessor or those claiming under him..."
+    ],
+    "rationale": "Section 10 invalidates any condition that imposes an absolute restraint on the transferee's right to alienate the property. The right to dispose of property is a fundamental incident of ownership, and such a condition is considered repugnant to the interest created by the transfer.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "TPA1882_Q007",
+    "question": "A landlord rents out a shop for commercial use on a month-to-month basis. There is no written contract specifying a notice period for termination. The landlord now wants the tenant to vacate. What is the minimum notice period the landlord must provide under the Act?",
+    "answer": "In the absence of a contract or local law or usage to the contrary, the lease is deemed to be a lease from month to month, terminable by fifteen days' notice.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "106"
+    ],
+    "exact_section_texts": [
+      "106. Duration of certain leases in absence of written contract or local usage.—(1) In the absence of a contract or local law or usage to the contrary, a lease of immovable property for agricultural or manufacturing purposes shall be deemed to be a lease from year to year, terminable, on the part of either lessor or lessee, by six months' notice; and a lease of immovable property for any other purpose shall be deemed to be a lease from month to month, terminable, on the part of either lessor or lessee, by fifteen days' notice."
+    ],
+    "rationale": "Section 106(1) provides the default notice periods for terminating leases where no contract or local custom exists. For a lease of immovable property for any purpose other than agricultural or manufacturing (such as a commercial shop), it is considered a month-to-month lease requiring a fifteen-day notice for termination.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "TPA1882_Q008",
+    "question": "Ajay enters into a written agreement, signed by him, to sell his land to Bimal for ₹10 lakhs. Bimal pays ₹8 lakhs, takes possession of the land, and builds a boundary wall. However, the final sale deed is never executed or registered. Can Ajay later file a suit to evict Bimal from the land on the grounds that the title never passed?",
+    "answer": "No, Ajay is debarred from enforcing any right against Bimal in respect of the property, including the right to evict him, provided Bimal has performed or is willing to perform his part of the contract.",
+    "act": "The Transfer of Property Act, 1882",
+    "sections_cited": [
+      "53A"
+    ],
+    "exact_section_texts": [
+      "53A. Part performance.—Where any person contracts to transfer for consideration any immoveable property by writing signed by him or on his behalf from which the terms necessary to constitute the transfer can be ascertained with reasonable certainty, and the transferee has, in part performance of the contract, taken possession of the property or any part thereof, or the transferee, being already in possession, continues in possession in part performance of the contract and has done some act in furtherance of the contract, and the transferee has performed or is willing to perform his part of the contract, then, notwithstanding that [...] the transfer has not been completed in the manner prescribed therefor by the law for the time being in force, the transferor or any person claiming under him shall be debarred from enforcing against the transferee and persons claiming under him any right in respect of the property of which the transferee has taken or continued in possession, other than a right expressly provided by the terms of the contract"
+    ],
+    "rationale": "Section 53A, the doctrine of part performance, provides a shield to the transferee. Since Bimal has a written contract, has paid part of the consideration, taken possession, and acted in furtherance of the contract, Ajay (the transferor) is prevented from evicting him, as long as Bimal is ready to fulfill his remaining obligations (like paying the balance amount).",
+    "confidence": "high",
+    "difficulty": "advanced",
+    "adjudication_needed": true,
+    "notes": "A court would need to verify the facts, including Bimal's willingness to pay the remaining consideration."
+  }
+]

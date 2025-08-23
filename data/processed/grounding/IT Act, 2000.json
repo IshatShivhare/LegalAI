@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ITA2000_Q001",
+    "question": "Two business partners wish to create a legally binding power-of-attorney document entirely in electronic form, signed using their electronic signatures. Is such an electronic power-of-attorney legally valid and enforceable under the Information Technology Act, 2000?",
+    "answer": "No, the Information Technology Act, 2000, does not apply to a power-of-attorney. Therefore, an electronic power-of-attorney is not granted legal validity under this Act.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "1",
+      "THE FIRST SCHEDULE"
+    ],
+    "exact_section_texts": [
+      "1. Short title, extent, commencement and application.— ... (4) Nothing in this Act shall apply to documents or transactions specified in the First Schedule:",
+      "THE FIRST SCHEDULE [See sub-section (4) of section 1] DOCUMENTS OR TRANSACTIONS TO WHICH THE ACT SHALL NOT APPLY ... 2. A power-of-attorney as defined in section 1A of the Powers-of-Attorney Act, 1882 (7 of 1882)."
+    ],
+    "rationale": "Section 1(4) explicitly states that the Act does not apply to the documents listed in the First Schedule. The First Schedule, at item 2, lists a power-of-attorney as one such excluded document.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ITA2000_Q002",
+    "question": "A company sends a job offer via email. A candidate replies to the email stating their acceptance of the terms. The company later argues that no valid contract was formed because the entire exchange was electronic and not on paper. Is the contract unenforceable solely on this ground?",
+    "answer": "No, the contract shall not be deemed to be unenforceable solely on the ground that an electronic form or means was used for its formation, including the communication and acceptance of the proposal.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "10A"
+    ],
+    "exact_section_texts": [
+      "10A. Validity of contracts formed through electronic means.—Where in a contract formation, the communication of proposals, the acceptance of proposals, the revocation of proposals and acceptances, as the case may be, are expressed in electronic form or by means of an electronic records, such contract shall not be deemed to be unenforceable solely on the ground that such electronic form or means was used for that purpose."
+    ],
+    "rationale": "Section 10A explicitly provides for the validity of contracts formed through electronic means, stating they cannot be considered unenforceable just because an electronic form was used.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ITA2000_Q003",
+    "question": "A company has a policy that all official communication must be sent to an employee's designated company email address. The company sends a termination notice to an employee's designated email at 5 PM on Friday. The employee only accesses their email and reads the notice on Monday morning. According to the IT Act, when is the termination notice deemed to have been received?",
+    "answer": "The termination notice is deemed to have been received at 5 PM on Friday, which is the time when the electronic record entered the designated computer resource (the employee's company email server). The time of retrieval by the addressee is not the determining factor in this case.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "13"
+    ],
+    "exact_section_texts": [
+      "13. Time and place of despatch and receipt of electronic record.— ... (2) Save as otherwise agreed between the originator and the addressee, the time of receipt of an electronic record shall be determined as follows, namely:— (a) if the addressee has designated a computer resource for the purpose of receiving electronic records,- (i) receipt occurs at the time when the electronic record enters the designated computer resource;"
+    ],
+    "rationale": "Section 13(2)(a)(i) specifies that if an addressee has designated a computer resource for receiving electronic records, receipt occurs at the moment the record enters that resource, regardless of when it is actually accessed or read.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ITA2000_Q004",
+    "question": "A financial services company, which is a 'body corporate', stores sensitive personal data of its clients. Due to the company's negligence in maintaining reasonable security procedures, a data breach occurs, leading to a client suffering wrongful financial loss. Is the company liable to compensate the affected client?",
+    "answer": "Yes. If a body corporate is negligent in implementing and maintaining reasonable security practices and procedures while handling sensitive personal data, and this causes wrongful loss to any person, the body corporate is liable to pay damages by way of compensation to the person so affected.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "43A"
+    ],
+    "exact_section_texts": [
+      "43A. Compensation for failure to protect data.–Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain to any person, such body corporate shall be liable to pay damages by way of compensation to the person so affected."
+    ],
+    "rationale": "Section 43A directly imposes liability on a body corporate to pay compensation for damages caused by its negligence in protecting sensitive personal data.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication would be needed to determine the factual questions of what constitutes 'sensitive personal data', whether the company was 'negligent', and what 'reasonable security practices and procedures' are in the specific context."
+  },
+  {
+    "id": "ITA2000_Q005",
+    "question": "An individual dishonestly uses another person's unique electronic signature to authenticate a financial transaction for their own benefit. What offence, if any, has been committed under the Information Technology Act, 2000?",
+    "answer": "The individual has committed the offence of identity theft, which is punishable with imprisonment for up to three years and a fine of up to one lakh rupees.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "66C"
+    ],
+    "exact_section_texts": [
+      "66C. Punishment for identity theft.-Whoever, fraudulently or dishonestly make use of the electronic signature, password or any other unique identification feature of any other person, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to rupees one lakh."
+    ],
+    "rationale": "Section 66C explicitly criminalizes the fraudulent or dishonest use of another person's electronic signature, password, or other unique identification feature.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication would be needed to prove the act was done 'fraudulently or dishonestly'."
+  },
+  {
+    "id": "ITA2000_Q006",
+    "question": "A person uses a hidden camera to knowingly capture a video of another individual's private area while they are changing in a gym's locker room, a place where they have a reasonable expectation of privacy. The person then transmits this video to others. Have they committed an offence under the IT Act?",
+    "answer": "Yes. This act constitutes a violation of privacy under the IT Act. The person has intentionally captured and transmitted the image of a private area of another person without their consent, under circumstances violating their privacy.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "66E"
+    ],
+    "exact_section_texts": [
+      "66E. Punishment for violation of privacy.-Whoever, intentionally or knowingly captures, publishes or transmits the image of a private area of any person without his or her consent, under circumstances violating the privacy of that person, shall be punished with imprisonment which may extend to three years or with fine not exceeding two lakh rupees, or with both.",
+      "Explanation.-For the purposes of this section- ... (c) \"private area\" means the naked or undergarment clad genitals, public area, buttocks or female breast: ... (e) \"under circumstances violating privacy” means circumstances in which a person can have a reasonable expectation that- (i) he or she could disrobe in privacy, without being concerned that an image of his private area was being captured; or (ii) any part of his or her private area would not be visible to the public, regardless of whether that person is in a public or private place."
+    ],
+    "rationale": "Section 66E directly criminalizes the act of capturing and transmitting an image of a person's private area without consent in a situation where privacy is reasonably expected. The explanation of the section clearly defines 'private area' and 'circumstances violating privacy' in a way that covers this scenario.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed to establish the facts: that the act was intentional or knowing, that no consent was given, and that the circumstances indeed violated privacy as defined."
+  },
+  {
+    "id": "ITA2000_Q007",
+    "question": "A social media platform, acting as an intermediary, is notified by a government agency that a specific user-generated post on its platform is being used to commit an unlawful act. The platform, however, fails to expeditiously remove or disable access to that post. Can the platform claim exemption from liability for this third-party information?",
+    "answer": "No, the platform cannot claim exemption from liability in this case. The safe harbour protection for intermediaries does not apply if, upon receiving actual knowledge or being notified by the appropriate Government or its agency, the intermediary fails to expeditiously remove or disable access to the unlawful material.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "79"
+    ],
+    "exact_section_texts": [
+      "79. Exemption from liability of intermediary in certain cases.-(1) Notwithstanding anything contained in any law for the time being in force but subject to the provisions of sub-sections (2) and (3), an intermediary shall not be liable for any third party information, data, or communication link made available or hosted by him.",
+      "(3) The provisions of sub-section (1) shall not apply if— ... (b) upon receiving actual knowledge, or on being notified by the appropriate Government or its agency that any information, data or communication link residing in or connected to a computer resource controlled by the intermediary is being used to commit the unlawful act, the intermediary fails to expeditiously remove or disable access to that material on that resource without vitiating the evidence in any manner."
+    ],
+    "rationale": "Section 79(1) provides a general exemption for intermediaries, but Section 79(3)(b) carves out a crucial exception. This exception removes the exemption if the intermediary, after being notified by a government agency about unlawful content, fails to act expeditiously to remove it.",
+    "confidence": "high",
+    "difficulty": "advanced",
+    "adjudication_needed": true,
+    "notes": "Adjudication would be required to determine if the notification was valid and whether the intermediary's failure to act was not 'expeditious'."
+  },
+  {
+    "id": "ITA2000_Q008",
+    "question": "A person located in Germany knowingly destroys data on a computer network located in India, an act which constitutes an offence under the Information Technology Act, 2000. Can this person be prosecuted under this Indian law?",
+    "answer": "Yes. The provisions of the Information Technology Act, 2000 apply to any offence or contravention committed outside India by any person, provided the act or conduct involves a computer, computer system, or computer network located in India.",
+    "act": "The Information Technology Act, 2000",
+    "sections_cited": [
+      "1",
+      "75"
+    ],
+    "exact_section_texts": [
+      "1. Short title, extent, commencement and application.— ... (2) It shall extend to the whole of India and, save as otherwise provided in this Act, it applies also to any offence or contravention thereunder committed outside India by any person.",
+      "75. Act to apply for offence or contravention committed outside India. ... (2) For the purposes of sub-section (1), this Act shall apply to an offence or contravention committed outside India by any person if the act or conduct constituting the offence or contravention involves a computer, computer system or computer network located in India."
+    ],
+    "rationale": "Section 1(2) establishes the extraterritorial application of the Act. Section 75(2) further clarifies this by specifying that the Act applies to offences committed by any person outside India if the computer, computer system, or network affected is located within India.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  }
+]

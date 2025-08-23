@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ISA1899_Q001",
+    "question": "An individual files a lawsuit to recover a loan and wants to submit an unstamped promissory note as the primary evidence of the debt. Can the court accept this document as evidence?",
+    "answer": "No, the instrument cannot be admitted in evidence for any purpose by a person having authority to receive evidence, nor can it be acted upon, registered, or authenticated by such person or any public officer, unless it is duly stamped. However, it may be admitted in evidence upon payment of the required stamp duty along with a penalty.",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "35"
+    ],
+    "exact_section_texts": [
+      "Section 35. Instruments not duly stamped inadmissible in evidence, etc. — No instrument chargeable with duty shall be admitted in evidence for any purpose by any person having by law or consent of parties authority to receive evidence, or shall be acted upon, registered or authenticated by any such person or by any public officer, unless such instrument is duly stamped : Provided that— (a) any such instrument shall be admitted in evidence on payment of the duty with which the same is chargeable, or, in the case of any instrument insufficiently stamped, of the amount required to make up such duty, together with a penalty of five rupees, or, when ten times the amount of the proper duty or deficient portion thereof exceeds five rupees, of a sum equal to ten times such duty or portion;"
+    ],
+    "rationale": "Section 35 explicitly bars the admission of any instrument chargeable with duty from being admitted in evidence for any purpose unless it is duly stamped. The proviso (a) to this section creates an exception, allowing the instrument to be admitted if the deficient duty and a specified penalty are paid to the court.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ISA1899_Q002",
+    "question": "A landlord and a tenant are drafting a lease agreement for a residential property. They have not made any specific agreement about who will bear the cost of the stamp paper. According to the Indian Stamp Act, who is responsible for paying for the stamp duty?",
+    "answer": "In the absence of an agreement to the contrary, the expense of providing the proper stamp for a lease or an agreement to lease shall be borne by the lessee or intended lessee (the tenant).",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "29"
+    ],
+    "exact_section_texts": [
+      "Section 29. Duties by whom payable. —In the absence of an agreement to the contrary, the expense of providing the proper stamp shall be borne— ... (c) in the case of a conveyance (including are-conveyance of mortgaged property:) by the grantee: in the case of a lease or agreement to lease—by the lessee or intended lessee:"
+    ],
+    "rationale": "Section 29 provides default rules for who bears the expense of stamp duty when there is no agreement stating otherwise. Clause (c) specifically assigns this responsibility to the lessee (tenant) in the case of a lease.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ISA1899_Q003",
+    "question": "A sale deed for a property located in Mumbai was executed in London on January 1, 2023. The executed document was first received in Mumbai on March 15, 2023. What is the latest date by which this sale deed must be stamped in India to be considered valid?",
+    "answer": "The sale deed, being an instrument executed out of India, must be stamped within three months after it has been first received in India. Therefore, it must be stamped on or before June 14, 2023.",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "18"
+    ],
+    "exact_section_texts": [
+      "Section 18. Instruments other than bills and notes executed out of India.—(1) Every instrument chargeable with duty executed only out of [India], and not being a bill of exchange or promissory note, may be stamped within three months after it has been first received in [India]."
+    ],
+    "rationale": "Section 18(1) sets the time limit for stamping instruments that are executed outside India. The clock starts from the date the instrument is first received in India, and the period allowed is three months.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ISA1899_Q004",
+    "question": "An individual affixes an adhesive stamp on a document as required by law but fails to cancel it by writing his name or initials on it. What is the legal status of this document in terms of stamping?",
+    "answer": "The instrument is considered to be unstamped. Any instrument bearing an adhesive stamp that has not been cancelled in a manner that prevents its reuse is, so far as such stamp is concerned, deemed to be unstamped.",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "12"
+    ],
+    "exact_section_texts": [
+      "Section 12. Cancellation of adhesive stamps — (1) (a) Whoever affixes any adhesive stamp to any instrument chargeable with duty which has been executed by any person shall, when affixing such stamp, cancel the same so that it cannot be used again; and (b) whoever executes any instrument on any paper bearing an adhesive stamp shall, at the time of execution, unless such stamp has been already cancelled in manner aforesaid, cancel the same so that it cannot be used again. (2) Any instrument bearing an adhesive stamp which has not been cancelled so that it cannot be used again, shall, so far as such stamp is concerned, be deemed to be unstamped."
+    ],
+    "rationale": "Section 12 mandates the cancellation of adhesive stamps at the time of affixing or execution to prevent their reuse. Subsection (2) explicitly states that failure to do so renders the instrument 'deemed to be unstamped'.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ISA1899_Q005",
+    "question": "A single legal instrument is drafted to both transfer ownership of a warehouse (a conveyance) and create a mortgage on that same warehouse in favour of the seller for the unpaid purchase price. How should the stamp duty for this single instrument be calculated?",
+    "answer": "Where an instrument is framed to come within two or more descriptions in Schedule I, and the duties for these descriptions are different, the instrument shall be chargeable only with the highest of such duties.",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "6"
+    ],
+    "exact_section_texts": [
+      "Section 6. Instruments coming within several descriptions in Schedule I. — Subject to the provisions of the last preceding section, an instrument so framed as to come within two or more of the descriptions in Schedule I, shall, where the duties chargeable thereunder are different, be chargeable only with the highest of such duties:"
+    ],
+    "rationale": "This scenario involves an instrument falling under multiple descriptions (conveyance and mortgage). Section 6 provides the rule for such cases, stating that the instrument will be charged with the single highest duty applicable among the different categories it falls into, rather than the aggregate of all duties.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed to determine the specific duties for 'conveyance' and 'mortgage' as per Schedule I and identify which is higher, as the Schedule is not fully provided."
+  },
+  {
+    "id": "ISA1899_Q006",
+    "question": "To save on stamp duty, a buyer and seller of a property worth Rs. 1 crore agree to state the consideration in the sale deed as only Rs. 70 lakhs. The seller's accountant, who prepared the deed, knowingly omitted the true consideration. What are the consequences for the accountant under the Indian Stamp Act?",
+    "answer": "The accountant, being a person employed in the preparation of the instrument who neglects or omits to fully and truly set forth all facts and circumstances required by Section 27 with intent to defraud the Government, shall be punishable with a fine which may extend to five thousand rupees.",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "27",
+      "64"
+    ],
+    "exact_section_texts": [
+      "Section 27. Facts affecting duty to be set forth in instrument. -The consideration (if any) and all other facts and circumstances affecting the chargeability of any instrument with duty, or the amount of the duty with which it its chargeable, shall be fully and truly set forth therein.",
+      "Section 64. Penalty for omission to comply with provisions of section 27. — Any person who, with intent to defraud the Government,— ... (b) being employed or concerned in or about the preparation of any instrument, neglects or omits fully and truly to set forth therein all such facts and circumstances; or (c) does any other act calculated to deprive the Government of any duty or penalty under this Act; shall be punishable with fine which may extend to five thousand rupees."
+    ],
+    "rationale": "Section 27 mandates the full and true disclosure of consideration in an instrument. Section 64(b) specifically penalizes any person involved in the preparation of an instrument who, with an intent to defraud the government, omits such facts. The accountant's actions fall directly under this provision.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ISA1899_Q007",
+    "question": "A company is executing a complex merger document and is uncertain about the correct amount of stamp duty payable. To avoid future legal disputes and penalties, what formal procedure can the company follow under the Stamp Act to get a binding opinion on the required duty before the document is acted upon?",
+    "answer": "The company can bring the instrument, whether executed or not, to the Collector and apply to have the Collector's opinion on the duty with which it is chargeable. The company must pay a fee for this service. The Collector will then determine the duty, and upon payment of that duty, will certify by endorsement on the instrument that the full duty has been paid. This instrument will then be deemed to be duly stamped.",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "31",
+      "32"
+    ],
+    "exact_section_texts": [
+      "Section 31. Adjudication as to proper stamp. —(1) When any instrument, whether executed or not and whether previously stamped or not, is brought to the Collector, and the person bringing it applies to have the opinion of that officer as to the duty (if any) with which it is chargeable, and pays a fee of such amount (not exceeding five rupees and not less than [fifty naye paise]) as the Collector may in each case direct, the Collector shall determine the duty (if any) with which, in his judgment, the instrument is chargeable.",
+      "Section 32. Certificate by Collector. — (1) When an instrument brought to the Collector under section 31 is, in his opinion, one of a description chargeable with duty, and ... (b) the duty determined by the Collector under section 31 ... has been paid, the Collector shall certify by endorsement on such instrument that the full duty (stating the amount) with which it is chargeable has been paid. ... (3) Any instrument upon which an endorsement has been made under this section, shall be deemed to be duly stamped or not chargeable with duty, as the case may be; and, if chargeable with duty, shall be receivable in evidence or otherwise, and may be acted upon and registered as if it had been originally duly stamped:"
+    ],
+    "rationale": "Section 31 provides a formal mechanism, known as adjudication, for any person to obtain a definitive opinion from the Collector regarding the stamp duty on an instrument. Section 32 outlines the process of certification by the Collector once the determined duty is paid, which gives the instrument legal finality regarding its stamping.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ISA1899_Q008",
+    "question": "A person purchases a property through a transaction that involves multiple documents: a main sale deed and an ancillary agreement for access rights. How is the stamp duty liability distributed across these instruments?",
+    "answer": "For a single transaction of sale completed using several instruments, only the principal instrument is chargeable with the full duty prescribed for the conveyance. Each of the other ancillary instruments is chargeable with a duty of one rupee. The parties involved may determine for themselves which instrument shall be deemed the principal instrument.",
+    "act": "The Indian Stamp Act, 1899",
+    "sections_cited": [
+      "4"
+    ],
+    "exact_section_texts": [
+      "Section 4. Several instruments used in single transaction of sale, mortgage or settlement. — (1) Where, in the case of any sale, mortgage or settlement, several instruments are employed for completing the transaction, the principal instrument only shall be chargeable with the duty prescribed in Schedule I, for the conveyance, mortgage or settlement, and each of the other instruments shall be chargeable with a duty of one rupee instead of the duty (if any) prescribed for it in that Schedule. (2) The parties may determine for themselves which of the instrument so employed shall, for the purposes of sub-section (1), be deemed to be the principal instrument: Provided that the duty chargeable on the instrument so determined shall be the highest duty which would be chargeable in respect of any of the said instruments employed."
+    ],
+    "rationale": "Section 4 directly addresses scenarios where a single transaction is effected through multiple instruments. It establishes the 'principal instrument' rule, where full ad valorem duty is paid on one document, and a nominal fixed duty is paid on all other related documents, thus avoiding multiple full duty payments for the same transaction.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  }
+]

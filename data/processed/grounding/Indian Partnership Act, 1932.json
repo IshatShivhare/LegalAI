@@ -1,0 +1,140 @@
+[
+  {
+    "id": "IPA1932_Q001",
+    "question": "Anjali and Ben co-own a commercial building and share the rental income equally. Does this arrangement automatically make them partners in a business under the Indian Partnership Act, 1932?",
+    "answer": "No. The mere sharing of profits or gross returns from a property held under a joint or common interest does not, by itself, establish a partnership. To determine if a partnership exists, the real relationship between the parties, considering all relevant facts, must be examined.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "6"
+    ],
+    "exact_section_texts": [
+      "6. Mode of determining existence of partnership.—In determining whether a group of persons is or is not a firm, or whether a person is or is not a partner in a firm, regard shall be had to the real relation between the parties, as shown by all relevant facts taken together.",
+      "Explanation 1.—The sharing of profits or of gross returns arising from property by persons holding a joint or common interest in that property does not of itself make such persons partners."
+    ],
+    "rationale": "Section 6, particularly Explanation 1, explicitly states that sharing profits or returns from a joint property is not sufficient on its own to create a partnership. The overall relationship and all facts must be considered to determine if a partnership was intended.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": true,
+    "notes": "The final determination of whether a partnership exists would require a court to examine all relevant facts beyond just the sharing of rental income."
+  },
+  {
+    "id": "IPA1932_Q002",
+    "question": "Rohan is a partner in a consulting firm, 'Apex Consultants'. He uses the firm's client list and brand name to secure a private consulting project for himself without informing his partners. Is he required to give the profits from this project to the firm?",
+    "answer": "Yes. If a partner derives any profits for himself from any transaction of the firm, or from the use of the property or business connection of the firm or the firm name, he is obligated to account for that profit and pay it to the firm.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "16"
+    ],
+    "exact_section_texts": [
+      "16. Personal profits earned by partners.—Subject to contract between the partners,— (a) if a partner derives any profits for himself from any transaction of the firm, or from the use of the property or business connection of the firm or the firm name, he shall account for that profit and pay it to the firm;"
+    ],
+    "rationale": "Section 16(a) establishes a clear duty for partners not to make personal profits by using the firm's resources, such as its business connections or name. Any profit so earned belongs to the firm.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IPA1932_Q003",
+    "question": "A partner in a trading firm, without any specific authorization from the other partners, unilaterally decides to sell the firm's main office building to a third party. Is this sale binding on the firm?",
+    "answer": "No. In the absence of any usage or custom of trade to the contrary, the implied authority of a partner does not empower him to transfer immovable property belonging to the firm. Therefore, the sale is not binding on the firm based on the partner's implied authority alone.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "19"
+    ],
+    "exact_section_texts": [
+      "19. Implied authority of partner as agent of the firm.— ... (2) In the absence of any usage or custom of trade to the contrary, the implied authority of a partner does not empower him to— ... (h) transfer immovable property belonging to the firm, or"
+    ],
+    "rationale": "Section 19(2)(h) explicitly excludes the transfer of a firm's immovable property from a partner's implied authority. Such an act requires specific authorization to be binding on the firm.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": "The OCR of the Act has a non-standard ordering of subsections in Section 19(2), but the text for subsection (h) is clear and supports the answer."
+  },
+  {
+    "id": "IPA1932_Q004",
+    "question": "A 16-year-old, Priya, is admitted to the benefits of a partnership firm with the consent of all partners. The firm later takes a loan which it cannot repay. Can the creditors hold Priya personally liable for the firm's debt?",
+    "answer": "No. A minor admitted to the benefits of a partnership is not personally liable for any act of the firm. However, the minor's share in the property and profits of the firm is liable for the acts of the firm.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "30"
+    ],
+    "exact_section_texts": [
+      "30. Minors admitted to the benefits of partnership.—(1) A person who is a minor according to the law to which he is subject may not be a partner in a firm, but, with the consent of all the partners for the time being, he may be admitted to the benefits of partnership.",
+      "(3) Such minor's share is liable for the acts of the firm, but the minor is not personally liable for any such act."
+    ],
+    "rationale": "Section 30(1) allows a minor to be admitted to the benefits of a partnership, and Section 30(3) explicitly shields the minor from personal liability for the firm's debts, limiting liability to their share in the firm's property and profits.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IPA1932_Q005",
+    "question": "Arjun retired from a partnership firm on June 1st. No public notice of his retirement was given. On July 15th, the firm took a loan from a bank that was aware Arjun was a partner before his retirement and was not informed of the retirement. Is Arjun liable to the bank for this new loan?",
+    "answer": "Yes. A retired partner continues to be liable as a partner to third parties for any act done by the firm after his retirement, which would have been an act of the firm if done before retirement, until a public notice of the retirement is given. The only exception is if the third party did not know he was a partner, which is not the case here.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "32"
+    ],
+    "exact_section_texts": [
+      "32. Retirement of a partner.— ... (3) Notwithstanding the retirement of a partner from a firm, he and the partners continue to be liable as partners to third parties for any act done by any of them which would have been an act of the firm if done before the retirement, until public notice is given of the retirement: Provided that a retired partner is not liable to any third party who deals with the firm without knowing that he was a partner."
+    ],
+    "rationale": "Section 32(3) imposes continuing liability on a retired partner towards third parties until public notice is given. Since the bank knew Arjun was a partner and no notice was given, he remains liable for the loan taken after his retirement.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IPA1932_Q006",
+    "question": "A partnership firm has three partners: A, B, and C. The partnership agreement does not contain any clause regarding the expulsion of a partner. Partners A and B, holding a majority, decide they no longer wish to work with C and vote to expel him from the firm. Is this expulsion legally valid?",
+    "answer": "No. A partner cannot be expelled from a firm by a majority of partners unless the power to do so is explicitly conferred by a contract between the partners and is exercised in good faith. Since the partnership agreement lacks such a clause, the expulsion is not valid.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "33"
+    ],
+    "exact_section_texts": [
+      "33. Expulsion of a partner.—(1) A partner may not be expelled from a firm by any majority of the partners, save in the exercise in good faith of powers conferred by contract between the partners."
+    ],
+    "rationale": "Section 33(1) provides a strict rule that expulsion is only possible if it is based on a power granted in the partnership contract. Without such a contractual power, a majority vote is insufficient to expel a partner.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IPA1932_Q007",
+    "question": "In a two-person partnership running a restaurant, one partner, Sameer, consistently embezzles funds from the daily cash earnings, in breach of their partnership agreement. Can the other partner, Karan, file a suit to have the firm dissolved by the Court?",
+    "answer": "Yes. A partner can sue for dissolution of the firm by the Court on the ground that another partner wilfully or persistently commits a breach of the partnership agreements, or otherwise conducts himself in a way that makes it not reasonably practicable for the other partners to carry on the business in partnership with him.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "44"
+    ],
+    "exact_section_texts": [
+      "44. Dissolution by the Court.—At the suit of a partner, the Court may dissolve a firm on any of the following grounds, namely:— ... (d) that a partner, other than the partner suing, wilfully or persistently commits breach of agreements relating to the management of the affairs of the firm or the conduct of its business, or otherwise so conducts himself in matters relating to the business that it is not reasonably practicable for the other partners to carry on the business in partnership with him;"
+    ],
+    "rationale": "Section 44(d) provides a legal remedy for a partner when another partner's misconduct, such as embezzlement, makes it unfeasible to continue the partnership. This allows the aggrieved partner to seek a court-ordered dissolution.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed for the court to determine if the partner's conduct was a 'wilful or persistent breach' and if it made it 'not reasonably practicable' to continue the business."
+  },
+  {
+    "id": "IPA1932_Q008",
+    "question": "'Creative Designs', an unregistered partnership firm, completed a project for a client who now refuses to pay the final invoice of INR 2,00,000. Can 'Creative Designs' file a lawsuit against the client to recover this payment?",
+    "answer": "No. A suit to enforce a right arising from a contract cannot be instituted in any Court by or on behalf of a firm against any third party unless the firm is registered and the persons suing are, or have been, shown in the Register of Firms as partners in the firm.",
+    "act": "The Indian Partnership Act, 1932",
+    "sections_cited": [
+      "69"
+    ],
+    "exact_section_texts": [
+      "69. Effect of non-registration.— ... (2) No suit to enforce a tight arising from a contract shall be instituted in any Court by or on behalf of a firm against any third party unless the firm is registered and the persons suing are or have been shown in the Register of Firms as partners in the firm."
+    ],
+    "rationale": "Section 69(2) creates a statutory bar on unregistered firms from filing suits to enforce contractual rights against third parties. Since 'Creative Designs' is unregistered, it cannot sue the client for the unpaid invoice.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": "The OCR text contains a typo ('tight' instead of 'right'), which has been preserved in the `exact_section_texts` as required by the instructions."
+  }
+]

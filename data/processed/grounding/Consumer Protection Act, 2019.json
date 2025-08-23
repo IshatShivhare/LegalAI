@@ -1,0 +1,142 @@
+[
+  {
+    "id": "CPA2019_Q001",
+    "question": "Rohan buys a high-end printer for his small, home-based printing business, which is his only source of income. The printer turns out to be defective. Can Rohan file a complaint as a 'consumer' under the Consumer Protection Act, 2019?",
+    "answer": "Yes. Although the printer is used for a commercial purpose, Rohan can be considered a 'consumer' because the Act specifies that the term 'commercial purpose' does not include the use of goods by a person exclusively for the purpose of earning their livelihood by means of self-employment.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "2(7)"
+    ],
+    "exact_section_texts": [
+      "\"consumer\" means any person who— (i) buys any goods for a consideration which has been paid or promised or partly paid and partly promised, or under any system of deferred payment and includes any user of such goods other than the person who buys such goods for consideration paid or promised or partly paid or partly promised, or under any system of deferred payment, when such use is made with the approval of such person, but does not include a person who obtains such goods for resale or for any commercial purpose; or ... Explanation.—For the purposes of this clause, — (a) the expression “commercial purpose\" does not include use by a person of goods bought and used by him exclusively for the purpose of earning his livelihood, by means of self-employment;"
+    ],
+    "rationale": "The Explanation to Section 2(7) carves out an exception to the 'commercial purpose' exclusion, allowing individuals who buy and use goods exclusively for earning their livelihood through self-employment to be considered consumers.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "CPA2019_Q002",
+    "question": "Priya, who lives in Mumbai, bought a laptop online from a company whose head office is in Bengaluru. The company also has a branch office in Pune. The laptop was delivered to her in Mumbai and it malfunctioned there. Where can Priya file a complaint with the District Commission, assuming the value is within its jurisdiction?",
+    "answer": "Priya can file a complaint with the District Commission within the local limits of whose jurisdiction any of the following is situated: (a) Bengaluru, where the opposite party (the company) ordinarily carries on business; (b) Pune, where the company has a branch office; (c) Mumbai, where the cause of action, wholly or in part, arose (as the defective product was delivered and malfunctioned there); or (d) Mumbai, where she, the complainant, resides.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "34(2)"
+    ],
+    "exact_section_texts": [
+      "A complaint shall be instituted in a District Commission within the local limits of whose jurisdiction,— (a) the opposite party or each of the opposite parties, where there are more than one, at the time of the institution of the complaint, ordinarily resides or carries on business or has a branch office or personally works for gain; or (b) any of the opposite parties, where there are more than one, at the time of the institution of the complaint, actually and voluntarily resides, or carries on business or has a branch office, or personally works for gain, provided that in such case the permission of the District Commission is given; or (c) the cause of action, wholly or in part, arises; or (d) the complainant resides or personally works for gain."
+    ],
+    "rationale": "Section 34(2) provides multiple options for territorial jurisdiction, giving the complainant flexibility to file a case where the opposite party resides or has a branch office, where the cause of action arises, or where the complainant resides.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "CPA2019_Q003",
+    "question": "A consumer purchased a defective mobile phone on June 1, 2020. The defect became apparent on June 15, 2020. He wants to file a complaint with the District Commission on July 1, 2022. Will the Commission admit his complaint?",
+    "answer": "Ordinarily, the Commission will not admit the complaint because it must be filed within two years from the date the cause of action arose (June 15, 2020). However, the Act allows the Commission to entertain the complaint if the consumer can satisfy the Commission that he had 'sufficient cause' for not filing it within the two-year period. If the Commission decides to condone the delay, it must record its reasons for doing so.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "69"
+    ],
+    "exact_section_texts": [
+      "69. Limitation period.—(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen. (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period: Provided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay."
+    ],
+    "rationale": "Section 69(1) establishes a two-year limitation period for filing a complaint. Section 69(2) provides a discretionary power to the Commission to accept a complaint after this period, but only if the complainant proves there was a sufficient cause for the delay.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "The final decision on whether to admit the complaint depends on the Commission's assessment of the 'sufficient cause' provided by the complainant for the delay."
+  },
+  {
+    "id": "CPA2019_Q004",
+    "question": "The District Commission ordered a company to refund Rs. 50,000 to a consumer for a deficient service. The company has ignored the order and has not paid the amount. What are the potential consequences for the company for failing to comply with the order?",
+    "answer": "According to the Act, any person or entity that fails to comply with an order of the District Commission shall be punishable with imprisonment for a term which shall not be less than one month, but which may extend to three years, or with a fine which shall not be less than twenty-five thousand rupees, but which may extend to one lakh rupees, or with both.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "72(1)"
+    ],
+    "exact_section_texts": [
+      "72. Penalty for non-compliance of order.—(1) Whoever fails to comply with any order made by the District Commission or the State Commission or the National Commission, as the case may be, shall be punishable with imprisonment for a term which shall not be less than one month, but which may extend to three years, or with fine, which shall not be less than twenty-five thousand rupees, but which may extend to one lakh rupees, or with both."
+    ],
+    "rationale": "Section 72(1) explicitly specifies the penalties, including mandatory minimum imprisonment and fine, for non-compliance with an order from any of the Consumer Commissions, ensuring that the orders are enforceable.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "CPA2019_Q005",
+    "question": "A new electric kettle purchased by a consumer explodes during its first use, causing burns to the consumer. An investigation reveals a fault in the heating element's assembly, which is a deviation from the company's own manufacturing specifications. Can the consumer bring a product liability action against the manufacturer?",
+    "answer": "Yes, the consumer can bring a product liability action against the product manufacturer. The Act states that a product manufacturer shall be liable in a product liability action if the product contains a manufacturing defect or if there is a deviation from manufacturing specifications, and the consumer has suffered harm as a result.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "83",
+      "84(1)"
+    ],
+    "exact_section_texts": [
+      "83. Product liability action.—A product liability action may be brought by a complainant against a product manufacturer or a product service provider or a product seller, as the case may be, for any harm caused to him on account of a defective product.",
+      "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or ... (c) there is a deviation from manufacturing specifications; or (d) the product does not conform to the express warranty; or (e) the product fails to contain adequate instructions of correct usage to prevent any harm or any warning regarding improper or incorrect usage."
+    ],
+    "rationale": "Section 83 allows a complainant to bring a product liability action for harm caused by a defective product. Section 84(1)(c) specifically establishes the manufacturer's liability when the product deviates from its manufacturing specifications, which directly applies to this scenario.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "CPA2019_Q006",
+    "question": "Ankur bought a new hairdryer. He modified it by removing the safety grill to increase the airflow. Subsequently, his hair got caught in the fan, causing injury. Can Ankur successfully bring a product liability action against the product seller?",
+    "answer": "No, a product liability action cannot be brought against the product seller in this case. The Act specifies that such an action cannot be brought if, at the time of harm, the product was misused, altered, or modified by the consumer.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "87(1)"
+    ],
+    "exact_section_texts": [
+      "87. Exceptions to product liability action.—(1) A product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified."
+    ],
+    "rationale": "Section 87(1) provides a clear and absolute defense for a product seller in a product liability action if the consumer has altered or modified the product, which is what Ankur did.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "CPA2019_Q007",
+    "question": "A company manufacturing a health drink runs an advertisement claiming it can increase a child's height by 6 inches in 3 months, a claim that has no scientific basis. What is the penalty the company could face for this first-time offence under the Act?",
+    "answer": "For causing a false or misleading advertisement to be made which is prejudicial to the interest of consumers, the manufacturer shall be punished with imprisonment for a term which may extend to two years and with a fine which may extend to ten lakh rupees. For every subsequent offence, the penalty increases.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "89"
+    ],
+    "exact_section_texts": [
+      "89. Punishment for false or misleading advertisement.—Any manufacturer or service provider who causes a false or misleading advertisement to be made which is prejudicial to the interest of consumers shall be punished with imprisonment for a term which may extend to two years and with fine which may extend to ten lakh rupees; and for every subsequent offence, be punished with imprisonment for a term which may extend to five years and with fine which may extend to fifty lakh rupees."
+    ],
+    "rationale": "Section 89 directly provides for the criminal punishment for a manufacturer who makes a false or misleading advertisement. The penalty for a first offence is imprisonment up to two years and a fine up to ten lakh rupees.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": "This is separate from penalties that may be imposed by the Central Authority under Section 21, which can include a penalty up to ten lakh rupees and directions to discontinue the advertisement."
+  },
+  {
+    "id": "CPA2019_Q008",
+    "question": "A consumer signs a gym membership contract which states that if the consumer cancels the membership at any time, they must pay 90% of the remaining annual fee as a penalty, even though the gym's actual loss is minimal. Can this contract term be challenged under the Consumer Protection Act, 2019?",
+    "answer": "Yes, this term can be challenged as part of an 'unfair contract'. The Act defines an unfair contract as one having terms that cause a significant change in consumer rights, including a term that imposes a penalty on the consumer for a breach of contract which is 'wholly disproportionate' to the loss that occurred. A consumer can file a complaint against such an unfair contract before the appropriate Consumer Commission.",
+    "act": "The Consumer Protection Act, 2019",
+    "sections_cited": [
+      "2(46)(ii)",
+      "47(1)(a)(ii)"
+    ],
+    "exact_section_texts": [
+      "\"unfair contract” means a contract between a manufacturer or trader or service provider on one hand, and a consumer on the other, having such terms which cause significant change in the rights of such consumer, including the following, namely:— ... (ii) imposing any penalty on the consumer, for the breach of contract thereof which is wholly disproportionate to the loss occurred due to such breach to the other party to the contract;",
+      "47. Jurisdiction of State Commission.—(1) Subject to the other provisions of this Act, the State Commission shall have jurisdiction— (a) to entertain— ... (ii) complaints against unfair contracts, where the value of goods or services paid as consideration does not exceed ten crore rupees;"
+    ],
+    "rationale": "Section 2(46)(ii) defines a contract term imposing a disproportionate penalty as an element of an unfair contract. Section 47(1)(a)(ii) (and corresponding sections for other commissions) grants jurisdiction to hear complaints against such contracts, allowing a consumer to seek relief.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Whether the penalty is 'wholly disproportionate' is a question of fact that would be determined by the Consumer Commission based on the evidence presented by both parties."
+  }
+]

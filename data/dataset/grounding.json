@@ -1,0 +1,1319 @@
+[
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q001",
+    "question": "Two companies, 'Innovate Corp' and 'BuildIt Ltd', exchanged a series of emails to finalize a supply contract. In one email, Innovate Corp's director wrote, 'To avoid lengthy court battles, let's agree that any dispute arising from this supply agreement shall be resolved by a sole arbitrator in New Delhi.' BuildIt Ltd's director replied, 'We agree to the arbitration clause.' Does this email exchange constitute a valid arbitration agreement under the Act?",
+    "answer": "Yes, an arbitration agreement is considered to be in writing if it is contained in an exchange of letters, telex, telegrams, or other means of telecommunication, including electronic communication, which provide a record of the agreement. The email exchange between the two companies fulfills this requirement.",
+    "sections_cited": [
+      "7"
+    ],
+    "exact_section_texts": [
+      "Section 7(3): An arbitration agreement shall be in writing.",
+      "Section 7(4): An arbitration agreement is in writing if it is contained in— (b) an exchange of letters, telex, telegrams or other means of telecommunication [including communication through electronic means] which provide a record of the agreement;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q002",
+    "question": "A software development agreement between 'CodeCrafters Inc.' and 'Client Solutions' contains a clause for arbitration of all disputes. A dispute over payment arose, and Client Solutions filed a civil suit against CodeCrafters Inc. What is the latest point in the court proceeding by which CodeCrafters Inc. can request the court to refer the matter to arbitration?",
+    "answer": "CodeCrafters Inc. must apply to the judicial authority (the court) to refer the parties to arbitration not later than the date of submitting its first statement on the substance of the dispute. If it fails to do so by this deadline, it may lose its right to have the matter referred to arbitration.",
+    "sections_cited": [
+      "8"
+    ],
+    "exact_section_texts": [
+      "Section 8(1): A judicial authority, before which an action is brought in a matter which is the subject of an arbitration agreement shall, if a party to the arbitration agreement or any person claiming through or under him, so applies not later than the date of submitting his first statement on the substance of the dispute, then, notwithstanding any judgment, decree or order of the Supreme Court or any Court, refer the parties to arbitration unless it finds that prima facie no valid arbitration agreement exists."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q003",
+    "question": "A dispute arose between two Indian companies over a shipment of perishable goods. The contract has an arbitration clause. Before the arbitral tribunal could be constituted, one party discovered that the other was not storing the goods at the required temperature, risking their complete spoilage. Can the aggrieved party approach a court for an urgent order to ensure proper storage of the goods?",
+    "answer": "Yes, a party may, before the commencement of arbitral proceedings, apply to a Court for an interim measure of protection for the preservation of the goods which are the subject-matter of the arbitration agreement. If the Court grants such an order, the arbitral proceedings must be commenced within ninety days from the date of the order.",
+    "sections_cited": [
+      "9"
+    ],
+    "exact_section_texts": [
+      "Section 9(1): A party may, before or during arbitral proceedings or at any time after the making of the arbitral award but before it is enforced in accordance with section 36, apply to a court— (ii) for an interim measure of protection in respect of any of the following matters, namely:— (a) the preservation, interim custody or sale of any goods which are the subject-matter of the arbitration agreement;",
+      "Section 9(2): Where, before the commencement of the arbitral proceedings, a Court passes an order for any interim measure of protection under sub-section (1), the arbitral proceedings shall be commenced within a period of ninety days from the date of such order or within such further time as the Court may determine."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q004",
+    "question": "In an arbitration between 'Alpha Corp' and 'Beta LLC', the parties must appoint a three-member tribunal. Alpha Corp appoints its arbitrator. Beta LLC receives a formal request from Alpha Corp to appoint its arbitrator but fails to do so within 30 days. What recourse does Alpha Corp have?",
+    "answer": "Alpha Corp may request the High Court (or the Supreme Court in an international commercial arbitration) or any person or institution designated by such Court to make the appointment of the second arbitrator on behalf of Beta LLC.",
+    "sections_cited": [
+      "11"
+    ],
+    "exact_section_texts": [
+      "Section 11(3): Failing any agreement referred to in sub-section (2), in an arbitration with three arbitrators, each party shall appoint one arbitrator, and the two appointed arbitrators shall appoint the third arbitrator who shall act as the presiding arbitrator.",
+      "Section 11(4): If the appointment procedure in sub-section (3) applies and— (a) a party fails to appoint an arbitrator within thirty days from the receipt of a request to do so from the other party;... the appointment shall be made, upon request of a party, by [the Supreme Court or, as the case may be, the High Court or any person or institution designated by such Court];"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q005",
+    "question": "A person is approached to be an arbitrator in a dispute. He realizes that his brother is a director in one of the corporate parties to the dispute. According to the Act, does this relationship create justifiable doubts about his impartiality and require disclosure?",
+    "answer": "Yes. The grounds listed in the Fifth Schedule are to be used as a guide to determine whether circumstances exist which give rise to justifiable doubts as to an arbitrator's independence or impartiality. The Fifth Schedule, under item 9, specifies that having a close family relationship with a person in the management of one of the parties constitutes such a ground. A brother is considered a 'close family member' per Explanation 1 of the schedule.",
+    "sections_cited": [
+      "12",
+      "The Fifth Schedule"
+    ],
+    "exact_section_texts": [
+      "Section 12(1): When a person is approached in connection with his possible appointment as an arbitrator, he shall disclose in writing any circumstances,— (a) such as the existence either direct or indirect, of any past or present relationship with or interest in any of the parties or in relation to the subject-matter in dispute, whether financial, business, professional or other kind, which is likely to give rise to justifiable doubts as to his independence or impartiality;",
+      "Explanation 1.—The grounds stated in the Fifth Schedule shall guide in determining whether circumstances exist which give rise to justifiable doubts as to the independence or impartiality of an arbitrator.",
+      "The Fifth Schedule, Item 9: The arbitrator has a close family relationship with one of the parties and in the case of companies with the persons in the management and controlling the company.",
+      "The Fifth Schedule, Explanation 1.—The term “close family member” refers to a spouse, sibling, child, parent or life partner."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q006",
+    "question": "During a domestic arbitration, the claimant fails to submit their statement of claim within the time period determined by the arbitral tribunal, without providing any valid reason. What action must the arbitral tribunal take?",
+    "answer": "Unless the parties have agreed otherwise, if the claimant fails to communicate his statement of claim in accordance with Section 23(1) without showing sufficient cause, the arbitral tribunal is required to terminate the proceedings.",
+    "sections_cited": [
+      "25"
+    ],
+    "exact_section_texts": [
+      "Section 25: Default of a party.—Unless otherwise agreed by the parties, where, without showing sufficient cause,— (a) the claimant fails to communicate his statement of claim in accordance with sub-section (1) of section 23, the arbitral tribunal shall terminate the proceedings;"
+    ],
+    "notes": "Adjudication is needed to determine if the claimant has shown 'sufficient cause' for the delay, which is a factual assessment."
+  },
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q007",
+    "question": "An arbitral award was passed on January 1, 2023, and received by a company on January 5, 2023. The company wants to challenge the award in court. What is the absolute latest date by which it can file an application to set aside the award, assuming it can prove it was prevented by a sufficient cause from applying earlier?",
+    "answer": "The company must file the application for setting aside the award within three months from January 5, 2023 (the date of receipt). If the court is satisfied that the company was prevented by sufficient cause from making the application within that period, it may entertain the application within a further period of thirty days, but not thereafter. Therefore, the absolute deadline is three months plus an additional thirty days from the date of receipt of the award.",
+    "sections_cited": [
+      "34"
+    ],
+    "exact_section_texts": [
+      "Section 34(3): An application for setting aside may not be made after three months have elapsed from the date on which the party making that application had received the arbitral award or, if a request had been made under section 33, from the date on which that request had been disposed of by the arbitral tribunal: Provided that if the Court is satisfied that the applicant was prevented by sufficient cause from making the application within the said period of three months it may entertain the application within a further period of thirty days, but not thereafter."
+    ],
+    "notes": "Adjudication is needed for the court to determine if the applicant was 'prevented by sufficient cause', which is a factual and discretionary finding."
+  },
+  {
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "id": "ARB1996_Q008",
+    "question": "An arbitral award directs a party to pay a sum of money but is silent on the issue of post-award interest. Is the winning party entitled to any interest on the awarded amount from the date of the award to the date of payment?",
+    "answer": "Yes. Unless the arbitral award directs otherwise, a sum directed to be paid by an award will carry interest at a rate two per cent higher than the current rate of interest prevalent on the date of the award, from the date of the award to the date of payment.",
+    "sections_cited": [
+      "31"
+    ],
+    "exact_section_texts": [
+      "Section 31(7)(b): A sum directed to be paid by an arbitral award shall, unless the award otherwise directs, carry interest at the rate of two per cent. higher than the current rate of interest prevalent on the date of award, from the date of award to the date of payment."
+    ],
+    "notes": "Adjudication would be needed to determine the 'current rate of interest' prevalent on the date of the award, which is a question of fact."
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q001",
+    "question": "Rohan buys a high-end printer for his small, home-based printing business, which is his only source of income. The printer turns out to be defective. Can Rohan file a complaint as a 'consumer' under the Consumer Protection Act, 2019?",
+    "answer": "Yes. Although the printer is used for a commercial purpose, Rohan can be considered a 'consumer' because the Act specifies that the term 'commercial purpose' does not include the use of goods by a person exclusively for the purpose of earning their livelihood by means of self-employment.",
+    "sections_cited": [
+      "2(7)"
+    ],
+    "exact_section_texts": [
+      "\"consumer\" means any person who— (i) buys any goods for a consideration which has been paid or promised or partly paid and partly promised, or under any system of deferred payment and includes any user of such goods other than the person who buys such goods for consideration paid or promised or partly paid or partly promised, or under any system of deferred payment, when such use is made with the approval of such person, but does not include a person who obtains such goods for resale or for any commercial purpose; or ... Explanation.—For the purposes of this clause, — (a) the expression “commercial purpose\" does not include use by a person of goods bought and used by him exclusively for the purpose of earning his livelihood, by means of self-employment;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q002",
+    "question": "Priya, who lives in Mumbai, bought a laptop online from a company whose head office is in Bengaluru. The company also has a branch office in Pune. The laptop was delivered to her in Mumbai and it malfunctioned there. Where can Priya file a complaint with the District Commission, assuming the value is within its jurisdiction?",
+    "answer": "Priya can file a complaint with the District Commission within the local limits of whose jurisdiction any of the following is situated: (a) Bengaluru, where the opposite party (the company) ordinarily carries on business; (b) Pune, where the company has a branch office; (c) Mumbai, where the cause of action, wholly or in part, arose (as the defective product was delivered and malfunctioned there); or (d) Mumbai, where she, the complainant, resides.",
+    "sections_cited": [
+      "34(2)"
+    ],
+    "exact_section_texts": [
+      "A complaint shall be instituted in a District Commission within the local limits of whose jurisdiction,— (a) the opposite party or each of the opposite parties, where there are more than one, at the time of the institution of the complaint, ordinarily resides or carries on business or has a branch office or personally works for gain; or (b) any of the opposite parties, where there are more than one, at the time of the institution of the complaint, actually and voluntarily resides, or carries on business or has a branch office, or personally works for gain, provided that in such case the permission of the District Commission is given; or (c) the cause of action, wholly or in part, arises; or (d) the complainant resides or personally works for gain."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q003",
+    "question": "A consumer purchased a defective mobile phone on June 1, 2020. The defect became apparent on June 15, 2020. He wants to file a complaint with the District Commission on July 1, 2022. Will the Commission admit his complaint?",
+    "answer": "Ordinarily, the Commission will not admit the complaint because it must be filed within two years from the date the cause of action arose (June 15, 2020). However, the Act allows the Commission to entertain the complaint if the consumer can satisfy the Commission that he had 'sufficient cause' for not filing it within the two-year period. If the Commission decides to condone the delay, it must record its reasons for doing so.",
+    "sections_cited": [
+      "69"
+    ],
+    "exact_section_texts": [
+      "69. Limitation period.—(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen. (2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period: Provided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay."
+    ],
+    "notes": "The final decision on whether to admit the complaint depends on the Commission's assessment of the 'sufficient cause' provided by the complainant for the delay."
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q004",
+    "question": "The District Commission ordered a company to refund Rs. 50,000 to a consumer for a deficient service. The company has ignored the order and has not paid the amount. What are the potential consequences for the company for failing to comply with the order?",
+    "answer": "According to the Act, any person or entity that fails to comply with an order of the District Commission shall be punishable with imprisonment for a term which shall not be less than one month, but which may extend to three years, or with a fine which shall not be less than twenty-five thousand rupees, but which may extend to one lakh rupees, or with both.",
+    "sections_cited": [
+      "72(1)"
+    ],
+    "exact_section_texts": [
+      "72. Penalty for non-compliance of order.—(1) Whoever fails to comply with any order made by the District Commission or the State Commission or the National Commission, as the case may be, shall be punishable with imprisonment for a term which shall not be less than one month, but which may extend to three years, or with fine, which shall not be less than twenty-five thousand rupees, but which may extend to one lakh rupees, or with both."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q005",
+    "question": "A new electric kettle purchased by a consumer explodes during its first use, causing burns to the consumer. An investigation reveals a fault in the heating element's assembly, which is a deviation from the company's own manufacturing specifications. Can the consumer bring a product liability action against the manufacturer?",
+    "answer": "Yes, the consumer can bring a product liability action against the product manufacturer. The Act states that a product manufacturer shall be liable in a product liability action if the product contains a manufacturing defect or if there is a deviation from manufacturing specifications, and the consumer has suffered harm as a result.",
+    "sections_cited": [
+      "83",
+      "84(1)"
+    ],
+    "exact_section_texts": [
+      "83. Product liability action.—A product liability action may be brought by a complainant against a product manufacturer or a product service provider or a product seller, as the case may be, for any harm caused to him on account of a defective product.",
+      "84. Liability of product manufacturer.—(1) A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or ... (c) there is a deviation from manufacturing specifications; or (d) the product does not conform to the express warranty; or (e) the product fails to contain adequate instructions of correct usage to prevent any harm or any warning regarding improper or incorrect usage."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q006",
+    "question": "Ankur bought a new hairdryer. He modified it by removing the safety grill to increase the airflow. Subsequently, his hair got caught in the fan, causing injury. Can Ankur successfully bring a product liability action against the product seller?",
+    "answer": "No, a product liability action cannot be brought against the product seller in this case. The Act specifies that such an action cannot be brought if, at the time of harm, the product was misused, altered, or modified by the consumer.",
+    "sections_cited": [
+      "87(1)"
+    ],
+    "exact_section_texts": [
+      "87. Exceptions to product liability action.—(1) A product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q007",
+    "question": "A company manufacturing a health drink runs an advertisement claiming it can increase a child's height by 6 inches in 3 months, a claim that has no scientific basis. What is the penalty the company could face for this first-time offence under the Act?",
+    "answer": "For causing a false or misleading advertisement to be made which is prejudicial to the interest of consumers, the manufacturer shall be punished with imprisonment for a term which may extend to two years and with a fine which may extend to ten lakh rupees. For every subsequent offence, the penalty increases.",
+    "sections_cited": [
+      "89"
+    ],
+    "exact_section_texts": [
+      "89. Punishment for false or misleading advertisement.—Any manufacturer or service provider who causes a false or misleading advertisement to be made which is prejudicial to the interest of consumers shall be punished with imprisonment for a term which may extend to two years and with fine which may extend to ten lakh rupees; and for every subsequent offence, be punished with imprisonment for a term which may extend to five years and with fine which may extend to fifty lakh rupees."
+    ],
+    "notes": "This is separate from penalties that may be imposed by the Central Authority under Section 21, which can include a penalty up to ten lakh rupees and directions to discontinue the advertisement."
+  },
+  {
+    "act": "The Consumer Protection Act, 2019",
+    "id": "CPA2019_Q008",
+    "question": "A consumer signs a gym membership contract which states that if the consumer cancels the membership at any time, they must pay 90% of the remaining annual fee as a penalty, even though the gym's actual loss is minimal. Can this contract term be challenged under the Consumer Protection Act, 2019?",
+    "answer": "Yes, this term can be challenged as part of an 'unfair contract'. The Act defines an unfair contract as one having terms that cause a significant change in consumer rights, including a term that imposes a penalty on the consumer for a breach of contract which is 'wholly disproportionate' to the loss that occurred. A consumer can file a complaint against such an unfair contract before the appropriate Consumer Commission.",
+    "sections_cited": [
+      "2(46)(ii)",
+      "47(1)(a)(ii)"
+    ],
+    "exact_section_texts": [
+      "\"unfair contract” means a contract between a manufacturer or trader or service provider on one hand, and a consumer on the other, having such terms which cause significant change in the rights of such consumer, including the following, namely:— ... (ii) imposing any penalty on the consumer, for the breach of contract thereof which is wholly disproportionate to the loss occurred due to such breach to the other party to the contract;",
+      "47. Jurisdiction of State Commission.—(1) Subject to the other provisions of this Act, the State Commission shall have jurisdiction— (a) to entertain— ... (ii) complaints against unfair contracts, where the value of goods or services paid as consideration does not exceed ten crore rupees;"
+    ],
+    "notes": "Whether the penalty is 'wholly disproportionate' is a question of fact that would be determined by the Consumer Commission based on the evidence presented by both parties."
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q001",
+    "question": "A 16-year-old, who is subject to the Indian Majority Act, 1875, agrees to sell his laptop to his 25-year-old friend. Is the 16-year-old legally competent to enter into this contract?",
+    "answer": "No, a person who has not attained the age of majority according to the law to which he is subject is not competent to contract.",
+    "sections_cited": [
+      "11"
+    ],
+    "exact_section_texts": [
+      "11. Who are competent to contract.—Every person is competent to contract who is of the age of majority according to the law to which he is subject, and who is of sound mind, and is not disqualified from contracting by any law to which he is subject."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q002",
+    "question": "Rohan owes Priya Rs. 50,000, but the debt is now barred by the law for the limitation of suits. Rohan later signs a written document promising to pay Priya Rs. 25,000 on account of this old debt. Is this new promise a valid contract?",
+    "answer": "Yes, this is a valid contract. An agreement made without consideration is not void if it is a promise, made in writing and signed by the person to be charged, to pay a debt of which the creditor might have enforced payment but for the law for the limitation of suits.",
+    "sections_cited": [
+      "25"
+    ],
+    "exact_section_texts": [
+      "25. Agreement without consideration, void, unless... (3) it is a promise, made in writing and signed by the person to be charged therewith, or by his agent generally or specially authorized in that behalf, to pay wholly or in part a debt of which the creditor might have enforced payment but for the law for the limitation of suits. In any of these cases, such an agreement is a contract."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q003",
+    "question": "An IT company includes a clause in its employment contract stating that the employee cannot work for any competing IT company for two years after leaving the job. The employee was not involved in the sale of the company's goodwill. Is this clause enforceable?",
+    "answer": "No, this clause is void to the extent that it restrains the employee from exercising a lawful profession. The only exception provided is for agreements related to the sale of good-will, which does not apply here.",
+    "sections_cited": [
+      "27"
+    ],
+    "exact_section_texts": [
+      "27. Agreement in restraint of trade, void.—Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void.",
+      "Exception 1.—Saving of agreement not to carry on business of which good-will is sold.—One who sells the good-will of a business may agree with the buyer to refrain from carrying on a similar business, within specified local limits, so long as the buyer, or any person deriving title to the good-will from him, carries on a like business therein, provided that such limits appear to the Court reasonable, regard being had to the nature of the business."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q004",
+    "question": "A caterer was contracted to deliver food for a wedding reception by 7 PM, and the contract specified that time was of the essence. The caterer delivered the food at 9 PM. The wedding host accepted the late delivery but did not give notice to the caterer of his intention to claim compensation at that moment. Can the host later claim compensation for the loss caused by the delay?",
+    "answer": "No. According to the Act, if the promisee accepts performance at a time other than that agreed upon, the promisee cannot claim compensation for any loss from the non-performance at the agreed time, unless, at the time of such acceptance, he gives notice to the promisor of his intention to do so.",
+    "sections_cited": [
+      "55"
+    ],
+    "exact_section_texts": [
+      "55. Effect of acceptance of performance at time other than that agreed upon.—If, in case of a contract voidable on account of the promisor's failure to perform his promise at the time agreed, the promisee accepts performance of such promise at any time other than that agreed, the promisee cannot claim compensation for any loss occasioned by the non-performance of the promise at the time agreed, unless, at the time of such acceptance, he gives notice to the promisor of his intention to do so."
+    ],
+    "notes": "The answer would differ in Uttar Pradesh due to the state amendment to Section 55, but based on the central Act, this is the correct answer."
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q005",
+    "question": "Ajay pays Bhushan Rs. 50,000 in advance for Bhushan to perform a magical ritual to discover treasure. They both later realize that such an agreement is impossible and therefore void. Is Bhushan required to return the Rs. 50,000 to Ajay?",
+    "answer": "Yes. When an agreement is discovered to be void, any person who has received any advantage under such agreement is bound to restore it, or to make compensation for it, to the person from whom he received it. The agreement to discover treasure by magic is void.",
+    "sections_cited": [
+      "56",
+      "65"
+    ],
+    "exact_section_texts": [
+      "56. Agreement to do impossible act.—An agreement to do an act impossible in itself is void.",
+      "Illustration (a) A agrees with B to discover treasure by magic. The agreement is void.",
+      "65. Obligation of person who has received advantage under void agreement, or contract that becomes void.—When an agreement is discovered to be void, or when a contract becomes void, any person who has received any advantage under such agreement or contract is bound to restore it, or to make compensation for it to the person from whom he received it."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q006",
+    "question": "Arjun takes a loan of Rs. 100,000 from a lender, with a contract clause stating that if he fails to repay on the due date, he must pay a sum of Rs. 150,000. Arjun defaults. Is the lender automatically entitled to the full Rs. 150,000?",
+    "answer": "No. When a contract has been broken and a sum is named as the amount to be paid in case of such breach, the party complaining of the breach is entitled to receive reasonable compensation not exceeding the amount so named. The lender is not automatically entitled to the full Rs. 150,000.",
+    "sections_cited": [
+      "74"
+    ],
+    "exact_section_texts": [
+      "74. Compensation for breach of contract where penalty stipulated for.—When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for."
+    ],
+    "notes": "Adjudication is needed because what constitutes 'reasonable compensation' is a question of fact and law for a court to decide."
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q007",
+    "question": "A sold and delivered a car to B on credit. A week later, C, B's friend, promises A in writing that he will pay for the car if B defaults. A provides no new benefit or promise to B at the time of C's promise. Is C's guarantee contract valid?",
+    "answer": "No, the agreement is void. For a guarantee to be valid, there must be consideration. In this case, the sale and delivery of the car had already occurred, and nothing new was done for the benefit of the principal debtor (B) at the time of the surety's (C's) promise.",
+    "sections_cited": [
+      "127"
+    ],
+    "exact_section_texts": [
+      "127. Consideration for guarantee.—Anything done, or any promise made, for the benefit of the principal debtor, may be a sufficient consideration to the surety for giving the guarantee.",
+      "Illustration (c) A sells and delivers goods to B. C afterwards, without consideration, agrees to pay for them in default of B. The agreement is void."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Contract Act, 1872",
+    "id": "ICA1872_Q008",
+    "question": "Priya appoints Arjun as her agent to sell a painting. Arjun, in order to make a sale to Chloe, falsely claims the painting is an original by a famous artist, a misrepresentation Priya did not authorize him to make. Chloe buys the painting based on this statement. Can Chloe void the contract with Priya?",
+    "answer": "Yes, the contract is voidable at the option of Chloe. Misrepresentations made by agents acting in the course of their business for their principals have the same effect on agreements as if such misrepresentations had been made by the principals themselves.",
+    "sections_cited": [
+      "238"
+    ],
+    "exact_section_texts": [
+      "238. Effect, on agreement, of misrepresentation of fraud, by agent.—Misrepresentation made, or frauds committed, by agents acting in the course of their business for their principals, have the same effect on agreements made by such agents as if such misrepresentations or frauds had been made or committed by the principals; but misrepresentations made, or frauds committed, by agents, in matters which do not fall within their authority, do not affect their principals.",
+      "Illustration (a) A, being B's agent for the sale of goods, induces C to buy them by a misrepresentation, which he was not authorized by B to make. The contract is voidable, as between B and C, at the option of C."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q001",
+    "question": "An accused, while in police custody for murder, tells the investigating officer, 'I killed the victim with a knife, and I have hidden that knife under the bridge near my house.' The police subsequently recover the knife from that exact location. In court, can the officer testify about the accused's entire statement?",
+    "answer": "No. The officer cannot testify about the entire statement. Under the Act, so much of the information as relates distinctly to the fact thereby discovered may be proved. Therefore, the part of the statement that led to the discovery of the knife (e.g., 'the knife is hidden under the bridge') is admissible, but the part that amounts to a direct confession of guilt ('I killed the victim') is not, as it was made to a police officer while in custody.",
+    "sections_cited": [
+      "25",
+      "26",
+      "27"
+    ],
+    "exact_section_texts": [
+      "Section 25. Confession to police-officer not to be proved.—No confession made to a police-officer, shall be proved as against a person accused of any offence.",
+      "Section 26. Confession by accused while in custody of police not to be proved against him.—No confession made by any person whilst he is in the custody of a police-officer, unless it be made in the immediate presence of a Magistrate, shall be proved as against such person.",
+      "Section 27. How much of information received from accused may be proved.—Provided that, when any fact is deposed to as discovered inconsequence of information received from a person accused of any offence, in the custody of a police-officer, so much of such information, whether it amounts to a confession or not, as relates distinctly to the fact thereby discovered, may be proved."
+    ],
+    "notes": "Adjudication is needed to determine precisely which part of the statement 'relates distinctly' to the discovery."
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q002",
+    "question": "A child is born to a married couple, Priya and Rohan, during their marriage. Rohan later seeks to disown the child, claiming he is not the biological father. Can the court declare the child illegitimate if the birth occurred during a valid marriage?",
+    "answer": "No, the court cannot declare the child illegitimate on the basis of the father's claim alone. The fact that the child was born during the continuance of a valid marriage is conclusive proof of legitimacy, unless it can be shown that the parties to the marriage had no access to each other at any time when the child could have been begotten.",
+    "sections_cited": [
+      "112"
+    ],
+    "exact_section_texts": [
+      "Section 112. Birth during marriage, conclusive proof of legitimacy. - The fact that any person was born during the continuance of a valid marriage between his mother and any man, or within two hundred and eighty days after its dissolution, the mother remaining unmarried, shall be conclusive proof that he is the legitimate son of that man, unless it can be shown that the parties to the marriage had no access to each other at any time when he could have been begotten."
+    ],
+    "notes": "Adjudication is needed for the factual determination of whether 'no access' can be proven by the party asserting it."
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q003",
+    "question": "Ajay and Bina sign a detailed written agreement for the sale of a property for Rs. 50 lakhs. Later, in a dispute over payment, Ajay claims that there was a separate verbal agreement at the time of signing that Bina would also pay for the registration charges, a term not mentioned in the written document. Can Ajay introduce evidence of this oral agreement in court?",
+    "answer": "No. When the terms of a contract have been reduced to the form of a document, the law prohibits the admission of evidence of any oral agreement for the purpose of adding to its terms, as between the parties to that document.",
+    "sections_cited": [
+      "92"
+    ],
+    "exact_section_texts": [
+      "Section 92. Exclusion of evidence of oral agreement. — When the terms of any such contract, grant or other disposition of property, or any matter required by law to be reduced to the form of a document, have been proved according to the last section, no evidence of any oral agreement or statement shall be admitted, as between the parties to any such instrument or their representatives in interest, for the purpose of contradicting, varying, adding to, or subtracting from, its terms:"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q004",
+    "question": "A man is stabbed and is taken to the hospital. Before dying, he tells the attending nurse that his business partner, Ramesh, was the one who stabbed him. In the murder trial against Ramesh, is the nurse's testimony about the deceased's statement admissible as evidence?",
+    "answer": "Yes. The statement made by the deceased person as to the cause of his death is a relevant fact and is admissible in a proceeding where the cause of his death is in question. This is true even if the deceased was not under the expectation of death when he made the statement.",
+    "sections_cited": [
+      "32"
+    ],
+    "exact_section_texts": [
+      "Section 32. Cases in which statement of relevant fact by person who is dead or cannot be found, etc., is relevant. — Statements, written or verbal, of relevant facts made by a person who is dead... are themselves relevant facts in the following cases: — (1) When it relates to cause of death.—When the statement is made by a person as to the cause of his death, or as to any of the circumstances of the transaction which resulted in his death, in cases in which the cause of that person's death comes into question. Such statements are relevant whether the person who made them was or was not, at the time when they were made, under expectation of death, and whatever may be the nature of the proceeding in which the cause of his death comes into question."
+    ],
+    "notes": "While the statement is admissible, its credibility and weight are matters for the court to decide."
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q005",
+    "question": "A company wants to use a computer-generated printout of its financial ledgers as evidence in a civil suit. To do so, the company's IT manager provides a signed certificate stating that the computer system was operating properly and the data was fed in the ordinary course of business. Is this printout admissible without producing the original server or hard drive?",
+    "answer": "Yes. A computer printout is deemed a document and is admissible in proceedings without the production of the original electronic record, provided the conditions in Section 65B(2) are met and a certificate under Section 65B(4) is furnished. The certificate must identify the electronic record, describe how it was produced, and confirm that the computer was operating correctly and the information was regularly fed into it.",
+    "sections_cited": [
+      "65A",
+      "65B"
+    ],
+    "exact_section_texts": [
+      "Section 65A. Special provisions as to evidence relating to electronic record. —The contents of electronic records may be proved in accordance with the provisions of section 65B.",
+      "Section 65B. Admissibility of electronic records. — (1) Notwithstanding anything contained in this Act, any information contained in an electronic record which is printed on a paper, stored, recorded or copied in optical or magnetic media produced by a computer (hereinafter referred to as the computer output) shall be deemed to be also a document, if the conditions mentioned in this section are satisfied in relation to the information and computer in question and shall be admissible in any proceedings, without further proof or production of the original, as evidence or any contents of the original or of any fact stated therein of which direct evidence would be admissible.",
+      "Section 65B(4) In any proceedings where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things, that is to say,— (a) identifying the electronic record containing the statement and describing the manner in which it was produced; (b) giving such particulars of any device involved in the production of that electronic record as may be appropriate for the purpose of showing that the electronic record was produced by a computer; (c) dealing with any of the matters to which the conditions mentioned in sub-section (2) relate, and purporting to be signed by a person occupying a responsible official position in relation to the operation of the relevant device or the management of the relevant activities (whichever is appropriate) shall be evidence of any matter stated in the certificate..."
+    ],
+    "notes": "Adjudication is needed to confirm that the certificate is valid and that the person signing it occupies a 'responsible official position'."
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q006",
+    "question": "A woman dies from burn injuries two years after her marriage. Her parents provide evidence that her husband had been harassing her for a car and money shortly before her death. In the trial for dowry death, what will the court presume?",
+    "answer": "If it is shown that soon before her death the woman was subjected to cruelty or harassment by her husband for, or in connection with, any demand for dowry, the court shall presume that the husband caused the dowry death.",
+    "sections_cited": [
+      "113B"
+    ],
+    "exact_section_texts": [
+      "Section 113B. Presumption as to dowry death. —When the question is whether a person has committed the dowry death of a woman and it is shown that soon before her death such woman had been subjected by such person to cruelty or harassment for, or in connection with, any demand for dowry, the court shall presume that such person had caused the dowry death."
+    ],
+    "notes": "Adjudication is needed for the court to be satisfied that the prerequisite facts, particularly that the harassment occurred 'soon before her death', have been proven by the prosecution."
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q007",
+    "question": "A man is on trial for fraud. The prosecution wants to compel his wife to testify about a conversation they had during their marriage, in which he admitted to the fraudulent scheme. The husband objects. Can the wife be forced to testify about this conversation?",
+    "answer": "No. The wife cannot be compelled to disclose any communication made to her by her husband during their marriage. Furthermore, she is not permitted to disclose it without her husband's consent, as the case does not fall under the exceptions of being a suit between them or a crime committed by one against the other.",
+    "sections_cited": [
+      "122"
+    ],
+    "exact_section_texts": [
+      "Section 122. Communications during marriage.—No person who is or has been married, shall be compelled to disclose any communication made to him during marriage by any person to whom he is or has been married; nor shall he be permitted to disclose any such communication, unless the person who made it, or his representative in interest, consents, except in suits between married persons, or proceedings in which one married person is prosecuted for any crime committed against the other."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Evidence Act, 1872",
+    "id": "IEA1872_Q008",
+    "question": "Mr. Gupta went on a trek in the Himalayas eight years ago and has not been seen or heard from by his family or friends since. His son now wishes to take control of his father's estate. In a legal proceeding, what is the presumption regarding Mr. Gupta's status, and who has the burden of proof?",
+    "answer": "Since it is proved that Mr. Gupta has not been heard of for seven years by those who would naturally have heard of him if he had been alive (his family and friends), the burden of proving that he is still alive shifts to the person who affirms it. In the absence of any such proof, the court may presume he is dead.",
+    "sections_cited": [
+      "107",
+      "108"
+    ],
+    "exact_section_texts": [
+      "Section 107. Burden of proving death of person known to have been alive within thirty years. — When the question is whether a man is alive or dead, and it is shown that he was alive within thirty years, the burden of proving that he is dead is on the person who affirms it.",
+      "Section 108. Burden of proving that person is alive who has not been heard of for seven years. — [Provided that when] the question is whether a man is alive or dead, and it is proved that he has not been heard of for seven years by those who would naturally have heard of him if he had been alive, the burden of proving that he is alive is [shifted to] the person who affirms it."
+    ],
+    "notes": "Adjudication is needed to establish the foundational fact that the person has indeed not been heard of for seven years by those who would naturally have heard from him."
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q001",
+    "question": "Anjali and Ben co-own a commercial building and share the rental income equally. Does this arrangement automatically make them partners in a business under the Indian Partnership Act, 1932?",
+    "answer": "No. The mere sharing of profits or gross returns from a property held under a joint or common interest does not, by itself, establish a partnership. To determine if a partnership exists, the real relationship between the parties, considering all relevant facts, must be examined.",
+    "sections_cited": [
+      "6"
+    ],
+    "exact_section_texts": [
+      "6. Mode of determining existence of partnership.—In determining whether a group of persons is or is not a firm, or whether a person is or is not a partner in a firm, regard shall be had to the real relation between the parties, as shown by all relevant facts taken together.",
+      "Explanation 1.—The sharing of profits or of gross returns arising from property by persons holding a joint or common interest in that property does not of itself make such persons partners."
+    ],
+    "notes": "The final determination of whether a partnership exists would require a court to examine all relevant facts beyond just the sharing of rental income."
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q002",
+    "question": "Rohan is a partner in a consulting firm, 'Apex Consultants'. He uses the firm's client list and brand name to secure a private consulting project for himself without informing his partners. Is he required to give the profits from this project to the firm?",
+    "answer": "Yes. If a partner derives any profits for himself from any transaction of the firm, or from the use of the property or business connection of the firm or the firm name, he is obligated to account for that profit and pay it to the firm.",
+    "sections_cited": [
+      "16"
+    ],
+    "exact_section_texts": [
+      "16. Personal profits earned by partners.—Subject to contract between the partners,— (a) if a partner derives any profits for himself from any transaction of the firm, or from the use of the property or business connection of the firm or the firm name, he shall account for that profit and pay it to the firm;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q003",
+    "question": "A partner in a trading firm, without any specific authorization from the other partners, unilaterally decides to sell the firm's main office building to a third party. Is this sale binding on the firm?",
+    "answer": "No. In the absence of any usage or custom of trade to the contrary, the implied authority of a partner does not empower him to transfer immovable property belonging to the firm. Therefore, the sale is not binding on the firm based on the partner's implied authority alone.",
+    "sections_cited": [
+      "19"
+    ],
+    "exact_section_texts": [
+      "19. Implied authority of partner as agent of the firm.— ... (2) In the absence of any usage or custom of trade to the contrary, the implied authority of a partner does not empower him to— ... (h) transfer immovable property belonging to the firm, or"
+    ],
+    "notes": "The OCR of the Act has a non-standard ordering of subsections in Section 19(2), but the text for subsection (h) is clear and supports the answer."
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q004",
+    "question": "A 16-year-old, Priya, is admitted to the benefits of a partnership firm with the consent of all partners. The firm later takes a loan which it cannot repay. Can the creditors hold Priya personally liable for the firm's debt?",
+    "answer": "No. A minor admitted to the benefits of a partnership is not personally liable for any act of the firm. However, the minor's share in the property and profits of the firm is liable for the acts of the firm.",
+    "sections_cited": [
+      "30"
+    ],
+    "exact_section_texts": [
+      "30. Minors admitted to the benefits of partnership.—(1) A person who is a minor according to the law to which he is subject may not be a partner in a firm, but, with the consent of all the partners for the time being, he may be admitted to the benefits of partnership.",
+      "(3) Such minor's share is liable for the acts of the firm, but the minor is not personally liable for any such act."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q005",
+    "question": "Arjun retired from a partnership firm on June 1st. No public notice of his retirement was given. On July 15th, the firm took a loan from a bank that was aware Arjun was a partner before his retirement and was not informed of the retirement. Is Arjun liable to the bank for this new loan?",
+    "answer": "Yes. A retired partner continues to be liable as a partner to third parties for any act done by the firm after his retirement, which would have been an act of the firm if done before retirement, until a public notice of the retirement is given. The only exception is if the third party did not know he was a partner, which is not the case here.",
+    "sections_cited": [
+      "32"
+    ],
+    "exact_section_texts": [
+      "32. Retirement of a partner.— ... (3) Notwithstanding the retirement of a partner from a firm, he and the partners continue to be liable as partners to third parties for any act done by any of them which would have been an act of the firm if done before the retirement, until public notice is given of the retirement: Provided that a retired partner is not liable to any third party who deals with the firm without knowing that he was a partner."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q006",
+    "question": "A partnership firm has three partners: A, B, and C. The partnership agreement does not contain any clause regarding the expulsion of a partner. Partners A and B, holding a majority, decide they no longer wish to work with C and vote to expel him from the firm. Is this expulsion legally valid?",
+    "answer": "No. A partner cannot be expelled from a firm by a majority of partners unless the power to do so is explicitly conferred by a contract between the partners and is exercised in good faith. Since the partnership agreement lacks such a clause, the expulsion is not valid.",
+    "sections_cited": [
+      "33"
+    ],
+    "exact_section_texts": [
+      "33. Expulsion of a partner.—(1) A partner may not be expelled from a firm by any majority of the partners, save in the exercise in good faith of powers conferred by contract between the partners."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q007",
+    "question": "In a two-person partnership running a restaurant, one partner, Sameer, consistently embezzles funds from the daily cash earnings, in breach of their partnership agreement. Can the other partner, Karan, file a suit to have the firm dissolved by the Court?",
+    "answer": "Yes. A partner can sue for dissolution of the firm by the Court on the ground that another partner wilfully or persistently commits a breach of the partnership agreements, or otherwise conducts himself in a way that makes it not reasonably practicable for the other partners to carry on the business in partnership with him.",
+    "sections_cited": [
+      "44"
+    ],
+    "exact_section_texts": [
+      "44. Dissolution by the Court.—At the suit of a partner, the Court may dissolve a firm on any of the following grounds, namely:— ... (d) that a partner, other than the partner suing, wilfully or persistently commits breach of agreements relating to the management of the affairs of the firm or the conduct of its business, or otherwise so conducts himself in matters relating to the business that it is not reasonably practicable for the other partners to carry on the business in partnership with him;"
+    ],
+    "notes": "Adjudication is needed for the court to determine if the partner's conduct was a 'wilful or persistent breach' and if it made it 'not reasonably practicable' to continue the business."
+  },
+  {
+    "act": "The Indian Partnership Act, 1932",
+    "id": "IPA1932_Q008",
+    "question": "'Creative Designs', an unregistered partnership firm, completed a project for a client who now refuses to pay the final invoice of INR 2,00,000. Can 'Creative Designs' file a lawsuit against the client to recover this payment?",
+    "answer": "No. A suit to enforce a right arising from a contract cannot be instituted in any Court by or on behalf of a firm against any third party unless the firm is registered and the persons suing are, or have been, shown in the Register of Firms as partners in the firm.",
+    "sections_cited": [
+      "69"
+    ],
+    "exact_section_texts": [
+      "69. Effect of non-registration.— ... (2) No suit to enforce a tight arising from a contract shall be instituted in any Court by or on behalf of a firm against any third party unless the firm is registered and the persons suing are or have been shown in the Register of Firms as partners in the firm."
+    ],
+    "notes": "The OCR text contains a typo ('tight' instead of 'right'), which has been preserved in the `exact_section_texts` as required by the instructions."
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q001",
+    "question": "Two business partners wish to create a legally binding power-of-attorney document entirely in electronic form, signed using their electronic signatures. Is such an electronic power-of-attorney legally valid and enforceable under the Information Technology Act, 2000?",
+    "answer": "No, the Information Technology Act, 2000, does not apply to a power-of-attorney. Therefore, an electronic power-of-attorney is not granted legal validity under this Act.",
+    "sections_cited": [
+      "1",
+      "THE FIRST SCHEDULE"
+    ],
+    "exact_section_texts": [
+      "1. Short title, extent, commencement and application.— ... (4) Nothing in this Act shall apply to documents or transactions specified in the First Schedule:",
+      "THE FIRST SCHEDULE [See sub-section (4) of section 1] DOCUMENTS OR TRANSACTIONS TO WHICH THE ACT SHALL NOT APPLY ... 2. A power-of-attorney as defined in section 1A of the Powers-of-Attorney Act, 1882 (7 of 1882)."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q002",
+    "question": "A company sends a job offer via email. A candidate replies to the email stating their acceptance of the terms. The company later argues that no valid contract was formed because the entire exchange was electronic and not on paper. Is the contract unenforceable solely on this ground?",
+    "answer": "No, the contract shall not be deemed to be unenforceable solely on the ground that an electronic form or means was used for its formation, including the communication and acceptance of the proposal.",
+    "sections_cited": [
+      "10A"
+    ],
+    "exact_section_texts": [
+      "10A. Validity of contracts formed through electronic means.—Where in a contract formation, the communication of proposals, the acceptance of proposals, the revocation of proposals and acceptances, as the case may be, are expressed in electronic form or by means of an electronic records, such contract shall not be deemed to be unenforceable solely on the ground that such electronic form or means was used for that purpose."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q003",
+    "question": "A company has a policy that all official communication must be sent to an employee's designated company email address. The company sends a termination notice to an employee's designated email at 5 PM on Friday. The employee only accesses their email and reads the notice on Monday morning. According to the IT Act, when is the termination notice deemed to have been received?",
+    "answer": "The termination notice is deemed to have been received at 5 PM on Friday, which is the time when the electronic record entered the designated computer resource (the employee's company email server). The time of retrieval by the addressee is not the determining factor in this case.",
+    "sections_cited": [
+      "13"
+    ],
+    "exact_section_texts": [
+      "13. Time and place of despatch and receipt of electronic record.— ... (2) Save as otherwise agreed between the originator and the addressee, the time of receipt of an electronic record shall be determined as follows, namely:— (a) if the addressee has designated a computer resource for the purpose of receiving electronic records,- (i) receipt occurs at the time when the electronic record enters the designated computer resource;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q004",
+    "question": "A financial services company, which is a 'body corporate', stores sensitive personal data of its clients. Due to the company's negligence in maintaining reasonable security procedures, a data breach occurs, leading to a client suffering wrongful financial loss. Is the company liable to compensate the affected client?",
+    "answer": "Yes. If a body corporate is negligent in implementing and maintaining reasonable security practices and procedures while handling sensitive personal data, and this causes wrongful loss to any person, the body corporate is liable to pay damages by way of compensation to the person so affected.",
+    "sections_cited": [
+      "43A"
+    ],
+    "exact_section_texts": [
+      "43A. Compensation for failure to protect data.–Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain to any person, such body corporate shall be liable to pay damages by way of compensation to the person so affected."
+    ],
+    "notes": "Adjudication would be needed to determine the factual questions of what constitutes 'sensitive personal data', whether the company was 'negligent', and what 'reasonable security practices and procedures' are in the specific context."
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q005",
+    "question": "An individual dishonestly uses another person's unique electronic signature to authenticate a financial transaction for their own benefit. What offence, if any, has been committed under the Information Technology Act, 2000?",
+    "answer": "The individual has committed the offence of identity theft, which is punishable with imprisonment for up to three years and a fine of up to one lakh rupees.",
+    "sections_cited": [
+      "66C"
+    ],
+    "exact_section_texts": [
+      "66C. Punishment for identity theft.-Whoever, fraudulently or dishonestly make use of the electronic signature, password or any other unique identification feature of any other person, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to rupees one lakh."
+    ],
+    "notes": "Adjudication would be needed to prove the act was done 'fraudulently or dishonestly'."
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q006",
+    "question": "A person uses a hidden camera to knowingly capture a video of another individual's private area while they are changing in a gym's locker room, a place where they have a reasonable expectation of privacy. The person then transmits this video to others. Have they committed an offence under the IT Act?",
+    "answer": "Yes. This act constitutes a violation of privacy under the IT Act. The person has intentionally captured and transmitted the image of a private area of another person without their consent, under circumstances violating their privacy.",
+    "sections_cited": [
+      "66E"
+    ],
+    "exact_section_texts": [
+      "66E. Punishment for violation of privacy.-Whoever, intentionally or knowingly captures, publishes or transmits the image of a private area of any person without his or her consent, under circumstances violating the privacy of that person, shall be punished with imprisonment which may extend to three years or with fine not exceeding two lakh rupees, or with both.",
+      "Explanation.-For the purposes of this section- ... (c) \"private area\" means the naked or undergarment clad genitals, public area, buttocks or female breast: ... (e) \"under circumstances violating privacy” means circumstances in which a person can have a reasonable expectation that- (i) he or she could disrobe in privacy, without being concerned that an image of his private area was being captured; or (ii) any part of his or her private area would not be visible to the public, regardless of whether that person is in a public or private place."
+    ],
+    "notes": "Adjudication is needed to establish the facts: that the act was intentional or knowing, that no consent was given, and that the circumstances indeed violated privacy as defined."
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q007",
+    "question": "A social media platform, acting as an intermediary, is notified by a government agency that a specific user-generated post on its platform is being used to commit an unlawful act. The platform, however, fails to expeditiously remove or disable access to that post. Can the platform claim exemption from liability for this third-party information?",
+    "answer": "No, the platform cannot claim exemption from liability in this case. The safe harbour protection for intermediaries does not apply if, upon receiving actual knowledge or being notified by the appropriate Government or its agency, the intermediary fails to expeditiously remove or disable access to the unlawful material.",
+    "sections_cited": [
+      "79"
+    ],
+    "exact_section_texts": [
+      "79. Exemption from liability of intermediary in certain cases.-(1) Notwithstanding anything contained in any law for the time being in force but subject to the provisions of sub-sections (2) and (3), an intermediary shall not be liable for any third party information, data, or communication link made available or hosted by him.",
+      "(3) The provisions of sub-section (1) shall not apply if— ... (b) upon receiving actual knowledge, or on being notified by the appropriate Government or its agency that any information, data or communication link residing in or connected to a computer resource controlled by the intermediary is being used to commit the unlawful act, the intermediary fails to expeditiously remove or disable access to that material on that resource without vitiating the evidence in any manner."
+    ],
+    "notes": "Adjudication would be required to determine if the notification was valid and whether the intermediary's failure to act was not 'expeditious'."
+  },
+  {
+    "act": "The Information Technology Act, 2000",
+    "id": "ITA2000_Q008",
+    "question": "A person located in Germany knowingly destroys data on a computer network located in India, an act which constitutes an offence under the Information Technology Act, 2000. Can this person be prosecuted under this Indian law?",
+    "answer": "Yes. The provisions of the Information Technology Act, 2000 apply to any offence or contravention committed outside India by any person, provided the act or conduct involves a computer, computer system, or computer network located in India.",
+    "sections_cited": [
+      "1",
+      "75"
+    ],
+    "exact_section_texts": [
+      "1. Short title, extent, commencement and application.— ... (2) It shall extend to the whole of India and, save as otherwise provided in this Act, it applies also to any offence or contravention thereunder committed outside India by any person.",
+      "75. Act to apply for offence or contravention committed outside India. ... (2) For the purposes of sub-section (1), this Act shall apply to an offence or contravention committed outside India by any person if the act or conduct constituting the offence or contravention involves a computer, computer system or computer network located in India."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q001",
+    "question": "Ayan executes a written deed gifting his apartment, valued at ₹75 lakhs, to his sister, Zara. To avoid registration fees, they do not get the deed registered. Is this transfer of ownership legally valid under the Registration Act, 1908?",
+    "answer": null,
+    "sections_cited": [
+      "17"
+    ],
+    "exact_section_texts": [
+      "17. Documents of which registration is compulsory.—(1) The following documents shall be registered, if the property to which they relate is situate in a district in which, and if they have been executed on or after the date on which, Act No. XVI of 1864, or the Indian Registration Act, 1866, or the Indian Registration Act, 1871, or the Indian Registration Act, 1877, or this Act came or comes into force, namely:— (a) instruments of gift of immovable property;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q002",
+    "question": "Rohan sells a piece of land to Priya for ₹20 lakhs through a sale deed. The deed is not registered. A year later, Rohan sells the same land to Sameer through a registered sale deed. Does Priya's unregistered deed have legal standing against Sameer's registered deed?",
+    "answer": null,
+    "sections_cited": [
+      "17",
+      "49",
+      "50"
+    ],
+    "exact_section_texts": [
+      "17. (1) The following documents shall be registered... (b) other non-testamentary instruments which purport or operate to create, declare, assign, limit or extinguish, whether in present or in future, any right, title or interest, whether vested or contingent, of the value of one hundred rupees and upwards, to or in immovable property;",
+      "49. Effect of non-registration of documents required to be registered.—No document required by section 17... to be registered shall— (a) affect any immovable property comprised therein...",
+      "50. Certain registered documents relating to land to take effect against unregistered documents.—(1) Every document of the kinds mentioned in clauses (a), (b), (c) and (d) of section 17, sub-section (1), and clauses (a) and (b) of section 18, shall, if duly registered, take effect as regards the property comprised therein, against every unregistered document relating to the same property, and not being a decree or order, whether such unregistered document be of the same nature as the registered document or not."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q003",
+    "question": "A sale deed for a property was executed on March 1, 2023. The buyer presents it for registration on August 10, 2023, which is more than four months but less than eight months from the execution date. He claims the delay was due to an unavoidable family emergency. Can the Registrar accept the document for registration?",
+    "answer": null,
+    "sections_cited": [
+      "23",
+      "25"
+    ],
+    "exact_section_texts": [
+      "23. Time for presenting documents.—Subject to the provisions contained in sections 24, 25 and 26, no document other than a will shall be accepted for registration unless presented for that purpose to the proper officer within four months from the date of its execution:",
+      "25. Provision where delay in presentation is unavoidable.—(1) If, owing to urgent necessity or unavoidable accident, any document executed... is not presented for registration till after the expiration of the time hereinbefore prescribed in that behalf, the Registrar, in cases where the delay in presentation does not exceed four months, may direct that, on payment of a fine not exceeding ten times the amount of the proper registration-fee, such document shall be accepted for registration."
+    ],
+    "notes": "The final outcome depends on the Registrar's factual determination of whether the reason provided constitutes 'urgent necessity or unavoidable accident'."
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q004",
+    "question": "Mr. Kapoor, a resident of Mumbai, owns a plot of land located entirely within the jurisdiction of the Pune sub-district. He executes a sale deed in Mumbai. For his convenience, can he present this sale deed for registration at the Sub-Registrar's office in Mumbai?",
+    "answer": null,
+    "sections_cited": [
+      "28"
+    ],
+    "exact_section_texts": [
+      "28. Place for registering documents relating to land.—Save as in this Part otherwise provided, every document mentioned in section 17, sub-section (1), clauses (a), (b), (c) [, (d) and (e), section 17, sub-section (2), insofar as such document affects immovable property,] and section 18, clauses (a), (b) [(c) and (cc),] shall be presented for registration in the office of a Sub-Registrar within whose sub-district the whole or some portion of the property to which such document relates is situate."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q005",
+    "question": "Anjali presents a lease deed for registration. The Sub-Registrar refuses to register it on the grounds that the property description is vague and does not comply with Section 21. The Sub-Registrar makes an order of refusal and records the reasons. What is Anjali's immediate legal remedy under this Act?",
+    "answer": null,
+    "sections_cited": [
+      "71",
+      "72"
+    ],
+    "exact_section_texts": [
+      "71. Reasons for refusal to register to be recorded.—(1) Every Sub-Registrar refusing to register a document, except on the ground that the property to which it relates is not situate within his sub-district, shall make an order of refusal and record his reasons for such order in his Book No. 2...",
+      "72. Appeal to Registrar from orders of Sub-Registrar refusing registration on ground other than denial of execution.—(1) Except where the refusal is made on the ground of denial of execution, an appeal shall lie against an order of a Sub-Registrar refusing to admit a document to registration... to the Registrar to whom such Sub-Registrar is subordinate, if presented to such Registrar within thirty days from the date of the order; and the Registrar may reverse or alter such order."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q006",
+    "question": "A sale deed is presented for registration. One of the executing parties, Mr. Verma, appears before the Sub-Registrar but denies having signed the document. Consequently, the Sub-Registrar refuses registration. What specific recourse does the person claiming under the document have?",
+    "answer": null,
+    "sections_cited": [
+      "35",
+      "73"
+    ],
+    "exact_section_texts": [
+      "35. Procedure on admission and denial of execution respectively.— ... (3) (a) If any person by whom the document purports to be executed denies its execution... the registering officer shall refuse to register the document as to the person so denying...",
+      "73. Application to Registrar where Sub-Registrar refuses to register on ground of denial of execution.—(1) When a Sub-Registrar has refused to register a document on the ground that any person by whom it purports to be executed, or his representative or assign, denies its execution, any person claiming under such document... may, within thirty days after the making of the order of refusal, apply to the Registrar to whom such Sub-Registrar is subordinate in order to establish his right to have the document registered."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q007",
+    "question": "A person is bedridden due to a severe illness and cannot travel to the registration office to execute a power-of-attorney for the sale of his property. Does the Registration Act provide a way for this power-of-attorney to be authenticated without him personally attending the Sub-Registrar's office?",
+    "answer": null,
+    "sections_cited": [
+      "33"
+    ],
+    "exact_section_texts": [
+      "33. Power-of-attorney recognisable for purposes of section 32.—(1) For the purposes of section 32, the following powers-of-attorney shall alone be recognized, namely:— ... Provided that the following persons shall not be required to attend at any registration-office or Court for the purpose of executing any such power-of-attorney as is mentioned in clauses (a) and (b) of this section, namely:— (i) persons who by reason of bodily infirmity are unable without risk or serious inconvenience so to attend; ... (2) In the case of every such person the Registrar or Sub-Registrar or Magistrate, as the case may be, if satisfied that the power-of-attorney has been voluntarily executed by the person purporting to be the principal, may attest the same without requiring his personal attendance at the office or Court aforesaid. (3) To obtain evidence as to the voluntary nature of the execution, the Registrar or Sub-Registrar or Magistrate may either himself go to the house of the person purporting to be the principal... and examine him, or issue a commission for his examination."
+    ],
+    "notes": "The process is subject to the Registrar/Sub-Registrar being satisfied about the bodily infirmity and the voluntary execution of the document."
+  },
+  {
+    "act": "The Registration Act, 1908",
+    "id": "REG1908_Q008",
+    "question": "During an inquiry before a registering officer, a witness intentionally gives a false statement under oath regarding the identity of a person executing a document. What is the penalty for this act under the Registration Act, 1908?",
+    "answer": null,
+    "sections_cited": [
+      "82"
+    ],
+    "exact_section_texts": [
+      "82. Penalty for making false statements, delivering false copies or translations, false personation, and abetment.—Whoever— (a) intentionally makes any false statement, whether on oath or not, and whether it has been recorded or not, before any officer acting in execution of this Act, in any proceeding or enquiry under this Act; ... shall be punishable with imprisonment for a term which may extend to seven years, or with fine, or with both."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q001",
+    "question": "Ayan agrees to buy a specific vintage car from a collector, Bhairav. They sign a contract. However, unknown to both, the car was destroyed in a garage fire the night before the contract was made. Is the contract between Ayan and Bhairav valid?",
+    "answer": "No, the contract is void.",
+    "sections_cited": [
+      "7"
+    ],
+    "exact_section_texts": [
+      "7. Goods perishing before making of contract.—Where there is a contract for the sale of specific goods, the contract is void if the goods without the knowledge of the seller have, at the time when the contract was made, perished or become so damaged as no longer to answer to their description in the contract."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q002",
+    "question": "Priya visits a specialty outdoor gear shop and tells the owner she needs a tent specifically for a high-altitude winter trek, emphasizing that it must withstand sub-zero temperatures and high winds. The owner, who is an experienced mountaineer and deals in such equipment, recommends a particular model. Priya buys it, but during the trek, the tent's fabric tears in moderate wind, proving unfit for the conditions she described. Does Priya have a claim against the shop owner?",
+    "answer": "Yes. Where a buyer makes known the particular purpose for which goods are required, relying on the seller's skill and judgment, and the goods are of a description that the seller supplies in their business, there is an implied condition that the goods will be reasonably fit for that purpose. Since the tent was not fit for the specified purpose, this condition has been breached.",
+    "sections_cited": [
+      "16"
+    ],
+    "exact_section_texts": [
+      "16. Implied conditions as to quality or fitness.—(1) Where the buyer, expressly or by implication, makes known to the seller the particular purpose for which the goods are required, so as to show that the buyer relies on the seller's skill or judgment, and the goods are of a description which it is in the course of the seller's business to supply (whether he is the manufacturer or producer or not), there is an implied condition that the goods shall be reasonably fit for such purpose:"
+    ],
+    "notes": "Adjudication would be needed to determine as a matter of fact whether the buyer did rely on the seller's skill and whether the goods were 'reasonably fit'."
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q003",
+    "question": "A furniture store agrees to sell a specific, ready-to-use dining table from its showroom floor to a customer. The contract is signed and payment is made, with delivery scheduled for the next day. Overnight, before delivery, a fire destroys the showroom and the table. Does the customer or the store bear the loss of the table?",
+    "answer": "The customer bears the loss. According to the Act, in an unconditional contract for the sale of specific goods in a deliverable state, the property in the goods passes to the buyer when the contract is made. The risk of loss follows the transfer of property. Therefore, the goods are at the buyer's risk even if delivery has not been made.",
+    "sections_cited": [
+      "20",
+      "26"
+    ],
+    "exact_section_texts": [
+      "20. Specific goods in a deliverable state.— Where there is an unconditional contract for the sale of specific goods in a deliverable state, the property in the goods passes to the buyer when the contract is made, and it is immaterial whether the time of payment of the price or the time of delivery of the goods, or both, is postponed.",
+      "26. Risk prima facie passes with property.—Unless otherwise agreed, the goods remain at the seller's risk until the property therein is transferred to the buyer, but when the property therein is transferred to the buyer, the goods are at the buyer's risk whether delivery has been made or not:"
+    ],
+    "notes": "This assumes the contract was 'unconditional' and did not contain any clauses to the contrary."
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q004",
+    "question": "Karan gives his motorcycle to 'Auto Deals', a second-hand vehicle dealer, for servicing. The owner of Auto Deals, a mercantile agent, fraudulently sells Karan's motorcycle to Sunita, who is unaware of the fraud and buys it in good faith. Does Sunita acquire legal ownership of the motorcycle?",
+    "answer": "Yes, Sunita acquires a good title to the motorcycle. Although the seller was not the owner, the seller was a mercantile agent in possession of the goods with the consent of the owner. The sale is valid provided the agent acted in the ordinary course of business and the buyer acted in good faith without notice that the seller lacked authority.",
+    "sections_cited": [
+      "27"
+    ],
+    "exact_section_texts": [
+      "27. Sale by person not the owner.—Subject to the provisions of this Act and of any other law for the time being in force, where goods are sold by a person who is not the owner thereof and who does not sell them under the authority or with the consent of the owner, the buyer acquires no better title to the goods than the seller had, unless the owner of the goods is by his conduct precluded from denying the seller's authority to sell: Provided that, where a mercantile agent is, with the consent of the owner, in possession of the goods or of a document of title to the goods, any sale made by him, when acting in the ordinary course of business of a mercantile agent, shall be as valid as if he were expressly authorised by the owner of the goods to make the same; provided that the buyer acts in good faith and has not at the time of the contract of sale notice that the seller has not authority to sell."
+    ],
+    "notes": "Adjudication is needed to factually verify that the dealer qualifies as a 'mercantile agent', was acting in the 'ordinary course of business', and that Sunita acted in 'good faith' and without 'notice'."
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q005",
+    "question": "A wholesaler contracts to sell 500 kg of rice to a retailer. The wholesaler delivers 550 kg by mistake. What are the retailer's legal options upon receiving the excess quantity?",
+    "answer": "The retailer has three options: 1) Accept the 500 kg of rice that was part of the contract and reject the remaining 50 kg. 2) Reject the entire delivery of 550 kg. 3) Accept the entire delivery of 550 kg and pay for the full quantity at the contract rate.",
+    "sections_cited": [
+      "37"
+    ],
+    "exact_section_texts": [
+      "37. Delivery of wrong quantity.—(2) Where the seller delivers to the buyer a quantity of goods larger than he contracted to sell, the buyer may accept the goods included in the contract and reject the rest, or he may reject the whole. If the buyer accepts the whole of the goods so delivered, he shall pay for them at the contract rate."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q006",
+    "question": "A manufacturer in Chennai sells and ships a consignment of goods to a buyer in Kolkata via a transport company. While the goods are still with the transporter, the manufacturer learns that the buyer has been declared insolvent. Can the manufacturer legally prevent the delivery of the goods to the buyer?",
+    "answer": "Yes. As an unpaid seller, upon learning of the buyer's insolvency, the manufacturer has the right to stop the goods in transit. This means the manufacturer can resume possession of the goods as long as they are in the course of transit and can retain them until payment is tendered.",
+    "sections_cited": [
+      "46",
+      "50"
+    ],
+    "exact_section_texts": [
+      "46. Unpaid seller's sights.—(1) Subject to the provisions of this Act and of any law for the time being in force, notwithstanding that the property in the goods may have passed to the buyer, the unpaid seller of goods, as such, has by implication of law— (b) in case of the insolvency of the buyer a right of stopping the goods in transit after he has parted with the possession of them;",
+      "50. Right of stoppage in transit.—Subject to the provisions of this Act, when the buyer of goods becomes insolvent, the unpaid seller who has parted with the possession of the goods has the right of stopping them in transit, that is to say, he may resume possession of the goods as long as they are in the course of transit, and may retain them until payment or tender of the price."
+    ],
+    "notes": "This assumes the seller is 'unpaid' as defined in Section 45."
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q007",
+    "question": "A buyer purchases a new car which comes with a written warranty for the air conditioning system. The AC stops working a month later due to a manufacturing defect, which is a clear breach of the warranty. Can the buyer return the car and demand a full refund?",
+    "answer": "No, the buyer is not entitled to reject the car and get a refund solely for a breach of warranty. The buyer's remedies are to either (a) set up the breach of warranty against the seller to reduce or extinguish the price of the car, or (b) sue the seller for damages resulting from the breach of warranty.",
+    "sections_cited": [
+      "12",
+      "59"
+    ],
+    "exact_section_texts": [
+      "12. Condition and warranty.—(3) A warranty is a stipulation collateral to the main purpose of the contract, the breach of which gives rise to a claim for damages but not to a right to reject the goods and treat the contract as repudiated.",
+      "59. Remedy for breach of warranty.—(1) Where there is a breach of warranty by the seller, or where the buyer elects or is compelled to treat any breach of a condition on the part of the seller as a breach of warranty, the buyer is not by reason only of such breach of warranty entitled to reject the goods; but he may— (a) set up against the seller the breach of warranty in diminution or extinction of the price; or (b) sue the seller for damages for breach of warranty."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Sale of Goods Act, 1930",
+    "id": "SOGA1930_Q008",
+    "question": "During a public auction of antique furniture, Priya makes the highest bid for a chair. Just as the auctioneer is about to strike the hammer to finalize the sale, she has second thoughts and shouts, 'I withdraw my bid!' Is her withdrawal legally effective?",
+    "answer": "Yes, her withdrawal is legally effective. A sale by auction is complete only when the auctioneer announces its completion, such as by the fall of the hammer. Until that announcement is made, any bidder may retract their bid.",
+    "sections_cited": [
+      "64"
+    ],
+    "exact_section_texts": [
+      "64. Auction sale.—In the case of a sale by auction— (2) the sale is complete when the auctioneer announces its completion by the fall of the hammer or in other customary manner; and, until such announcement is made, any bidder may retract his bid;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q001",
+    "question": "A tenant is forcefully evicted from his rented apartment by the landlord without any court order. The eviction happened four months ago. Can the tenant file a suit to get possession back, even if his lease might have been invalid?",
+    "answer": "Yes, a person who is dispossessed of immovable property without their consent and otherwise than in due course of law may, by suit, recover possession. This is permissible notwithstanding any other title that may be set up in the suit. However, such a suit must be brought within six months from the date of dispossession. The suit cannot be brought against the Government.",
+    "sections_cited": [
+      "6"
+    ],
+    "exact_section_texts": [
+      "Section 6(1): If any person is dispossessed without his consent of immovable property otherwise than in due course of law, he or any person through whom he has been in possession or any person claiming through him may, by suit, recover possession thereof, notwithstanding any other title that may be set up in such suit.",
+      "Section 6(2): No suit under this section shall be brought— (a) after the expiry of six months from the date of dispossession; or (b) against the Government."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q002",
+    "question": "An art collector lends a rare, ancestral idol to a museum for a temporary exhibition. The museum, which is acting as a trustee for the idol, refuses to return it after the exhibition, offering to pay a large sum of money instead. Can the collector legally compel the museum to return the specific idol?",
+    "answer": "Yes. Any person having the possession or control of a particular article of movable property, of which he is not the owner, may be compelled specifically to deliver it to the person entitled to its immediate possession when the thing claimed is held by the defendant as the agent or trustee of the plaintiff, or when compensation in money would not afford adequate relief. The court will presume that monetary compensation is not adequate relief for the loss of such an article.",
+    "sections_cited": [
+      "8"
+    ],
+    "exact_section_texts": [
+      "Section 8: Any person having the possession or control of a particular article of movable property, of which he is not the owner, may be compelled specifically to deliver it to the person entitled to its immediate possession, in any of the following cases:— (a) when the thing claimed is held by the defendant as the agent or trustee of the plaintiff; (b) when compensation in money would not afford the plaintiff adequate relief for the loss of the thing claimed;",
+      "Explanation.—Unless and until the contrary is proved, the court shall, in respect of any article of movable property claimed under clause (b) or clause (c) of this section, presume— (a) that compensation in money would not afford the plaintiff adequate relief for the loss of the thing claimed, or, as the case may be;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q003",
+    "question": "A agrees to sell a plot of land measuring 1000 square meters to B. It is later discovered that A only owns 700 square meters and cannot transfer the remaining 300 square meters, which forms a considerable part of the property. B is willing to buy the 700 square meters for the full original price, without any reduction. Can B compel A to sell the 700 square meters?",
+    "answer": "Yes. Where a party to a contract is unable to perform the whole of his part, and the part which must be left unperformed forms a considerable part of the whole, the party in default is not entitled to obtain a decree for specific performance. However, the other party (B) may, at his suit, direct the party in default (A) to perform specifically so much of his part of the contract as he can perform, provided that the other party (B) pays the consideration for the whole of the contract without any abatement and relinquishes all claims to the performance of the remaining part and all right to compensation.",
+    "sections_cited": [
+      "12"
+    ],
+    "exact_section_texts": [
+      "Section 12(3): Where a party to a contract is unable to perform the whole of his part of it, and the part which must be left unperformed either— (a) forms a considerable part of the whole, though admitting of compensation in money; or (b) does not admit of compensation in money; he is not entitled to obtain a decree for specific performance; but the court may, at the suit of the other party, direct the party in default to perform specifically so much of his part of the contract as he can perform, if the other party— (i) in a case falling under clause (a), pays or has paid the agreed consideration for the whole of the contract reduced by the consideration for the part which must be left unperformed and in a case falling under clause (b) pays or has paid the consideration for the whole of the contract without any abatement; and (ii) in either case, relinquishes all claims to the performance of the remaining part of the contract and all right to compensation, either for the deficiency or for the loss or damage sustained by him through the default of the defendant."
+    ],
+    "notes": "Adjudication is needed to confirm if the 300 sq. meters 'forms a considerable part of the whole' and to ensure the plaintiff formally relinquishes other claims."
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q004",
+    "question": "A famous author signs a contract with a publisher to write a new novel. After receiving the advance, the author refuses to write the book. Can the publisher obtain a court order for specific performance to compel the author to write the novel?",
+    "answer": "No, a contract which is so dependent on the personal qualifications of the parties that the court cannot enforce specific performance of its material terms cannot be specifically enforced.",
+    "sections_cited": [
+      "14"
+    ],
+    "exact_section_texts": [
+      "Section 14: The following contracts cannot be specifically enforced, namely:— ... (c) a contract which is so dependent on the personal qualifications of the parties that the court cannot enforce specific performance of its material terms; and"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q005",
+    "question": "A company, 'BuildFast Ltd', breaches its contract to construct a warehouse for 'StoreSafe Inc'. StoreSafe Inc. gives a 30-day written notice to BuildFast Ltd to complete the construction, but they fail to do so. StoreSafe Inc. then hires another firm to complete the warehouse and sues BuildFast Ltd for the costs. Can StoreSafe Inc. also file a suit for specific performance against BuildFast Ltd?",
+    "answer": "No. Where a party suffering from a breach of contract has got the contract performed through a third party or by his own agency after giving the required notice, he shall not be entitled to claim relief of specific performance against the party in breach. Specific performance also cannot be enforced in favour of a person who has obtained substituted performance of the contract.",
+    "sections_cited": [
+      "16",
+      "20"
+    ],
+    "exact_section_texts": [
+      "Section 16: Specific performance of a contract cannot be enforced in favour of a person— (a) who has obtained substituted performance of contract under section 20; or",
+      "Section 20(3): Where the party suffering breach of contract has got the contract performed through a third party or by his own agency after giving notice under sub-section (1), he shall not be entitled to claim relief of specific performance against the party in breach."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q006",
+    "question": "A contract for the sale of a house contains a clause stating that if the seller breaches the contract, he must pay the buyer Rs. 5,00,000 as damages. The seller breaches the contract and is willing to pay the stipulated amount. Can the buyer still sue for specific performance to get the house, or is he limited to claiming the Rs. 5,00,000?",
+    "answer": "The buyer may still be able to sue for specific performance. A contract may be specifically enforced even if a sum is named in it as the amount to be paid in case of breach, provided the court is satisfied that the sum was named only for the purpose of securing performance of the contract and not for giving the party in default an option of paying money in lieu of specific performance. If the court does enforce specific performance, it will not also decree the payment of the sum named in the contract.",
+    "sections_cited": [
+      "23"
+    ],
+    "exact_section_texts": [
+      "Section 23(1): A contract, otherwise proper to be specifically enforced, may be so enforced, though a sum be named in it as the amount to be paid in case of its breach and the party in default is willing to pay the same, if the court, having regard to the terms of the contract and other attending circumstances, is satisfied that the sum was named only for the purpose of securing performance of the contract and not for the purpose of giving to the party in default an option of paying money in lieu of specific performance.",
+      "Section 23(2): When enforcing specific performance under this section, the court shall not also decree payment of the sum so named in the contract."
+    ],
+    "notes": "Adjudication is necessary for the court to interpret the terms of the contract and attending circumstances to determine the purpose of the penalty clause."
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q007",
+    "question": "Due to a mutual mistake by both parties, a written sale agreement for a plot incorrectly records the plot number as '15B' instead of the intended '15A'. The seller now refuses to execute the sale deed for plot 15A. Can the buyer file a single suit to first correct the plot number in the agreement and then enforce the corrected agreement?",
+    "answer": "Yes. When, through a mutual mistake of the parties, a contract in writing does not express their real intention, either party may institute a suit to have the instrument rectified. If the court finds that the instrument does not express the real intention, it may direct rectification. The party claiming rectification may pray in his pleading that the contract be specifically enforced after rectification, and the court may grant this if it thinks fit.",
+    "sections_cited": [
+      "26"
+    ],
+    "exact_section_texts": [
+      "Section 26(1): When, through fraud or a mutual mistake of the parties, a contract or other instrument in writing ... does not express their real intention, then— (a) either party or his representative in interest may institute a suit to have the instrument rectified;",
+      "Section 26(2): If, in any suit in which a contract or other instrument is sought to be rectified under sub-section (1), the court finds that the instrument, through fraud or mistake, does not express the real intention of the parties, the court may, in its discretion, direct rectification of the instrument so as to express that intention...",
+      "Section 26(3): A contract in writing may first be rectified, and then if the party claiming rectification has so prayed in his pleading and the court thinks fit, may be specifically enforced."
+    ],
+    "notes": "Adjudication is needed for the court to determine if there was a genuine mutual mistake and whether it is fit to grant specific performance."
+  },
+  {
+    "act": "The Specific Relief Act, 1963",
+    "id": "SRA1963_Q008",
+    "question": "A construction company has a contract for a metro rail project, which is listed as an infrastructure project in the Schedule of the Act. A dispute arises with a subcontractor who then files a suit seeking an injunction to halt all work on a critical section of the project. Can the court grant such an injunction?",
+    "answer": "No. The court shall not grant an injunction in a suit under this Act involving a contract relating to an infrastructure project specified in the Schedule, where granting the injunction would cause an impediment or delay in the progress or completion of such an infrastructure project. An injunction also cannot be granted if it would impede or delay the progress or completion of any infrastructure project.",
+    "sections_cited": [
+      "20A",
+      "41"
+    ],
+    "exact_section_texts": [
+      "Section 20A(1): No injunction shall be granted by a court in a suit under this Act involving a contract relating to an infrastructure project specified in the Schedule, where granting injunction would cause impediment or delay in the progress or completion of such infrastructure project.",
+      "Section 41: An injunction cannot be granted— ... (ha) if it would impede or delay the progress or completion of any infrastructure project or interfere with the continued provision of relevant facility related thereto or services being the subject matter of such project."
+    ],
+    "notes": "The answer assumes the metro rail project falls under the categories listed in the Schedule, such as 'Urban Public Transport'."
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q001",
+    "question": "An individual files a lawsuit to recover a loan and wants to submit an unstamped promissory note as the primary evidence of the debt. Can the court accept this document as evidence?",
+    "answer": "No, the instrument cannot be admitted in evidence for any purpose by a person having authority to receive evidence, nor can it be acted upon, registered, or authenticated by such person or any public officer, unless it is duly stamped. However, it may be admitted in evidence upon payment of the required stamp duty along with a penalty.",
+    "sections_cited": [
+      "35"
+    ],
+    "exact_section_texts": [
+      "Section 35. Instruments not duly stamped inadmissible in evidence, etc. — No instrument chargeable with duty shall be admitted in evidence for any purpose by any person having by law or consent of parties authority to receive evidence, or shall be acted upon, registered or authenticated by any such person or by any public officer, unless such instrument is duly stamped : Provided that— (a) any such instrument shall be admitted in evidence on payment of the duty with which the same is chargeable, or, in the case of any instrument insufficiently stamped, of the amount required to make up such duty, together with a penalty of five rupees, or, when ten times the amount of the proper duty or deficient portion thereof exceeds five rupees, of a sum equal to ten times such duty or portion;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q002",
+    "question": "A landlord and a tenant are drafting a lease agreement for a residential property. They have not made any specific agreement about who will bear the cost of the stamp paper. According to the Indian Stamp Act, who is responsible for paying for the stamp duty?",
+    "answer": "In the absence of an agreement to the contrary, the expense of providing the proper stamp for a lease or an agreement to lease shall be borne by the lessee or intended lessee (the tenant).",
+    "sections_cited": [
+      "29"
+    ],
+    "exact_section_texts": [
+      "Section 29. Duties by whom payable. —In the absence of an agreement to the contrary, the expense of providing the proper stamp shall be borne— ... (c) in the case of a conveyance (including are-conveyance of mortgaged property:) by the grantee: in the case of a lease or agreement to lease—by the lessee or intended lessee:"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q003",
+    "question": "A sale deed for a property located in Mumbai was executed in London on January 1, 2023. The executed document was first received in Mumbai on March 15, 2023. What is the latest date by which this sale deed must be stamped in India to be considered valid?",
+    "answer": "The sale deed, being an instrument executed out of India, must be stamped within three months after it has been first received in India. Therefore, it must be stamped on or before June 14, 2023.",
+    "sections_cited": [
+      "18"
+    ],
+    "exact_section_texts": [
+      "Section 18. Instruments other than bills and notes executed out of India.—(1) Every instrument chargeable with duty executed only out of [India], and not being a bill of exchange or promissory note, may be stamped within three months after it has been first received in [India]."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q004",
+    "question": "An individual affixes an adhesive stamp on a document as required by law but fails to cancel it by writing his name or initials on it. What is the legal status of this document in terms of stamping?",
+    "answer": "The instrument is considered to be unstamped. Any instrument bearing an adhesive stamp that has not been cancelled in a manner that prevents its reuse is, so far as such stamp is concerned, deemed to be unstamped.",
+    "sections_cited": [
+      "12"
+    ],
+    "exact_section_texts": [
+      "Section 12. Cancellation of adhesive stamps — (1) (a) Whoever affixes any adhesive stamp to any instrument chargeable with duty which has been executed by any person shall, when affixing such stamp, cancel the same so that it cannot be used again; and (b) whoever executes any instrument on any paper bearing an adhesive stamp shall, at the time of execution, unless such stamp has been already cancelled in manner aforesaid, cancel the same so that it cannot be used again. (2) Any instrument bearing an adhesive stamp which has not been cancelled so that it cannot be used again, shall, so far as such stamp is concerned, be deemed to be unstamped."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q005",
+    "question": "A single legal instrument is drafted to both transfer ownership of a warehouse (a conveyance) and create a mortgage on that same warehouse in favour of the seller for the unpaid purchase price. How should the stamp duty for this single instrument be calculated?",
+    "answer": "Where an instrument is framed to come within two or more descriptions in Schedule I, and the duties for these descriptions are different, the instrument shall be chargeable only with the highest of such duties.",
+    "sections_cited": [
+      "6"
+    ],
+    "exact_section_texts": [
+      "Section 6. Instruments coming within several descriptions in Schedule I. — Subject to the provisions of the last preceding section, an instrument so framed as to come within two or more of the descriptions in Schedule I, shall, where the duties chargeable thereunder are different, be chargeable only with the highest of such duties:"
+    ],
+    "notes": "Adjudication is needed to determine the specific duties for 'conveyance' and 'mortgage' as per Schedule I and identify which is higher, as the Schedule is not fully provided."
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q006",
+    "question": "To save on stamp duty, a buyer and seller of a property worth Rs. 1 crore agree to state the consideration in the sale deed as only Rs. 70 lakhs. The seller's accountant, who prepared the deed, knowingly omitted the true consideration. What are the consequences for the accountant under the Indian Stamp Act?",
+    "answer": "The accountant, being a person employed in the preparation of the instrument who neglects or omits to fully and truly set forth all facts and circumstances required by Section 27 with intent to defraud the Government, shall be punishable with a fine which may extend to five thousand rupees.",
+    "sections_cited": [
+      "27",
+      "64"
+    ],
+    "exact_section_texts": [
+      "Section 27. Facts affecting duty to be set forth in instrument. -The consideration (if any) and all other facts and circumstances affecting the chargeability of any instrument with duty, or the amount of the duty with which it its chargeable, shall be fully and truly set forth therein.",
+      "Section 64. Penalty for omission to comply with provisions of section 27. — Any person who, with intent to defraud the Government,— ... (b) being employed or concerned in or about the preparation of any instrument, neglects or omits fully and truly to set forth therein all such facts and circumstances; or (c) does any other act calculated to deprive the Government of any duty or penalty under this Act; shall be punishable with fine which may extend to five thousand rupees."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q007",
+    "question": "A company is executing a complex merger document and is uncertain about the correct amount of stamp duty payable. To avoid future legal disputes and penalties, what formal procedure can the company follow under the Stamp Act to get a binding opinion on the required duty before the document is acted upon?",
+    "answer": "The company can bring the instrument, whether executed or not, to the Collector and apply to have the Collector's opinion on the duty with which it is chargeable. The company must pay a fee for this service. The Collector will then determine the duty, and upon payment of that duty, will certify by endorsement on the instrument that the full duty has been paid. This instrument will then be deemed to be duly stamped.",
+    "sections_cited": [
+      "31",
+      "32"
+    ],
+    "exact_section_texts": [
+      "Section 31. Adjudication as to proper stamp. —(1) When any instrument, whether executed or not and whether previously stamped or not, is brought to the Collector, and the person bringing it applies to have the opinion of that officer as to the duty (if any) with which it is chargeable, and pays a fee of such amount (not exceeding five rupees and not less than [fifty naye paise]) as the Collector may in each case direct, the Collector shall determine the duty (if any) with which, in his judgment, the instrument is chargeable.",
+      "Section 32. Certificate by Collector. — (1) When an instrument brought to the Collector under section 31 is, in his opinion, one of a description chargeable with duty, and ... (b) the duty determined by the Collector under section 31 ... has been paid, the Collector shall certify by endorsement on such instrument that the full duty (stating the amount) with which it is chargeable has been paid. ... (3) Any instrument upon which an endorsement has been made under this section, shall be deemed to be duly stamped or not chargeable with duty, as the case may be; and, if chargeable with duty, shall be receivable in evidence or otherwise, and may be acted upon and registered as if it had been originally duly stamped:"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Indian Stamp Act, 1899",
+    "id": "ISA1899_Q008",
+    "question": "A person purchases a property through a transaction that involves multiple documents: a main sale deed and an ancillary agreement for access rights. How is the stamp duty liability distributed across these instruments?",
+    "answer": "For a single transaction of sale completed using several instruments, only the principal instrument is chargeable with the full duty prescribed for the conveyance. Each of the other ancillary instruments is chargeable with a duty of one rupee. The parties involved may determine for themselves which instrument shall be deemed the principal instrument.",
+    "sections_cited": [
+      "4"
+    ],
+    "exact_section_texts": [
+      "Section 4. Several instruments used in single transaction of sale, mortgage or settlement. — (1) Where, in the case of any sale, mortgage or settlement, several instruments are employed for completing the transaction, the principal instrument only shall be chargeable with the duty prescribed in Schedule I, for the conveyance, mortgage or settlement, and each of the other instruments shall be chargeable with a duty of one rupee instead of the duty (if any) prescribed for it in that Schedule. (2) The parties may determine for themselves which of the instrument so employed shall, for the purposes of sub-section (1), be deemed to be the principal instrument: Provided that the duty chargeable on the instrument so determined shall be the highest duty which would be chargeable in respect of any of the said instruments employed."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q001",
+    "question": "An individual is employed in a supervisory role at a factory and earns a monthly wage of ₹12,000. His duties are primarily managerial in nature, involving significant decision-making and delegation of tasks. Is this person considered a 'workman' under the Industrial Disputes Act, 1947?",
+    "answer": "No, this person is not considered a 'workman' under the Act. The definition of 'workman' excludes any person who, being employed in a supervisory capacity, draws wages exceeding ten thousand rupees per mensem or exercises functions mainly of a managerial nature.",
+    "sections_cited": [
+      "2(s)"
+    ],
+    "exact_section_texts": [
+      "[(s) “workman” means any person (including an apprentice) employed in any industry to do any manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward, whether the terms of employment be express or implied, and for the purposes of any proceeding under this Act in relation to an industrial dispute, includes any such person who has been dismissed, discharged or retrenched in connection with, or as a consequence of, that dispute, or whose dismissal, discharge or retrenchment has led to that dispute, but does not include any such person— ... (iv) who, being employed in a supervisory capacity, draws wages exceeding [ten thousand rupees] per mensem or exercises, either by the nature of the duties attached to the office or by reason of the powers vested in him, functions mainly of a managerial nature.]"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q002",
+    "question": "A company wants to retrench a workman who has been in continuous service for 3 years. The company pays him compensation equivalent to fifteen days' average pay for each completed year of service and serves a notice on the appropriate Government. However, it fails to give the workman one month's notice or pay wages in lieu of notice. Is this retrenchment valid under the Act?",
+    "answer": "No, the retrenchment is not valid. Section 25F lays down three conditions that must be fulfilled before a workman can be retrenched. These conditions are cumulative. The employer's failure to give one month's notice or wages in lieu thereof, as required by clause (a) of Section 25F, renders the retrenchment invalid.",
+    "sections_cited": [
+      "25F"
+    ],
+    "exact_section_texts": [
+      "25F. Conditions precedent to retrenchment of workmen.—No workman employed in any industry who has been in continuous service for not less than one year under an employer shall be retrenched by that employer until—\n(a) the workman has been given one month's notice in writing indicating the reasons for retrenchment and the period of notice has expired, or the workman has been paid in lieu of such notice, wages for the period of the notice;\n(b) the workman has been paid, at the time of retrenchment, compensation which shall be equivalent to fifteen days' average pay [for every completed year of continuous service] or any part thereof in excess of six months; and\n(c) notice in the prescribed manner is served on the appropriate Government [or such authority as may be specified by the appropriate Government by notification in the Official Gazette]."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q003",
+    "question": "Workmen in a public hospital, which is a public utility service, go on strike. They gave their employer a notice of strike 10 days before commencing the strike. Is this strike illegal?",
+    "answer": "Yes, the strike is illegal. According to Section 22(1)(b) of the Act, no person employed in a public utility service shall go on strike within fourteen days of giving a notice of strike.",
+    "sections_cited": [
+      "22(1)"
+    ],
+    "exact_section_texts": [
+      "22. Prohibition of strikes and lock-outs.—(1) No person employed in a public utility service shall go on strike in breach of contract—\n(a) without giving to the employer notice of strike, as hereinafter provided, within six weeks before striking; or\n(b) within fourteen days of giving such notice; or\n(c) before the expiry of the date of strike specified in any such notice as aforesaid; or\n(d) during the pendency of any conciliation proceedings before a conciliation officer and seven days after the conclusion of such proceedings."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q004",
+    "question": "An employer wants to change the weekly rest day for his workmen from Sunday to Tuesday. This change is not based on any settlement or award. Does the employer need to give a notice to the workmen before implementing this change?",
+    "answer": "Yes, the employer must give a notice of change to the workmen. Section 9A requires an employer to give notice for any change in the conditions of service specified in the Fourth Schedule. Item 4 of the Fourth Schedule covers 'Hours of work and rest intervals'. Changing the weekly rest day is a change in rest intervals and thus requires a notice to be given as per Section 9A.",
+    "sections_cited": [
+      "9A",
+      "THE FOURTH SCHEDULE"
+    ],
+    "exact_section_texts": [
+      "9A. Notice of change.—No employer, who proposes to effect any change in the conditions of service applicable to any workman in respect of any matter specified in the Fourth Schedule, shall effect such change,—\n(a) without giving to the workmen likely to be affected by such change a notice in the prescribed manner of the nature of the change proposed to be effected; or\n(b) within twenty-one days of giving such notice:",
+      "THE FOURTH SCHEDULE\n(See section 9A)\nCONDITIONS OF SERVICE FOR CHANGE OF WHICH NOTICE IS TO BE GIVEN\n...\n4. Hours of work and rest intervals;"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q005",
+    "question": "A single workman, Priya, is dismissed from her job at a software company. No other workman or any trade union is involved in her case. Can her dismissal be considered an 'industrial dispute' under the Act?",
+    "answer": "Yes, the dismissal of an individual workman is deemed to be an industrial dispute. Section 2A(1) of the Act explicitly states that any dispute or difference arising out of the discharge, dismissal, retrenchment, or termination of an individual workman shall be deemed to be an industrial dispute, notwithstanding that no other workman or union of workmen is a party to the dispute.",
+    "sections_cited": [
+      "2A(1)"
+    ],
+    "exact_section_texts": [
+      "[2A. Dismissal, etc., of an individual workman to be deemed to be an industrial dispute.—[(1)] Where any employer discharges, dismisses, retrenches, or otherwise terminates the services of an individual workman, any dispute or difference between that workman and his employer connected with, or arising out of, such discharge, dismissal, retrenchment or termination shall be deemed to be an industrial dispute notwithstanding that no other workman nor any union of workmen is a party to the dispute.]"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q006",
+    "question": "A Labour Court directs the reinstatement of a workman, Mr. Sharma. The employer challenges this award by filing a petition in the High Court. Mr. Sharma has not been employed anywhere else since the award was passed and files an affidavit to this effect in the High Court. Is the employer obligated to pay him any wages while the High Court case is pending?",
+    "answer": "Yes, the employer is liable to pay Mr. Sharma his full wages last drawn, inclusive of any maintenance allowance, during the period of pendency of the proceedings in the High Court. This obligation is mandated by Section 17B, provided the workman has filed an affidavit stating he has not been employed in any establishment during such period.",
+    "sections_cited": [
+      "17B"
+    ],
+    "exact_section_texts": [
+      "[17B. Payment of full wages to workman pending proceedings in higher courts.—Where in any case, a Labour Court, Tribunal or National Tribunal by its award directs reinstatement of any workman and the employer prefers any proceedings against such award in a High Court or the Supreme Court, the employer shall be liable to pay such workman, during the period of pendency of such proceedings in the High Court or the Supreme Court, full wages last drawn by him, inclusive of any maintenance allowance admissible to him under any rule if the workman had not been employed in any establishment during such period and an affidavit by such workman had been filed to that effect in such Court...]"
+    ],
+    "notes": "The proviso to Section 17B allows the High Court or Supreme Court to order that no wages be paid if it is proved that the workman was employed and receiving adequate remuneration, but the primary obligation rests on the employer upon the filing of the affidavit."
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q007",
+    "question": "A manufacturing company employing 150 workmen for the past two years decides to close down its operations. The employer applies for prior permission from the appropriate Government 30 days before the intended closure date. Is this a valid procedure for closure?",
+    "answer": "No, this is not a valid procedure. For an industrial establishment to which Chapter VB applies (i.e., one with 100 or more workmen), Section 25-O(1) requires the employer to apply for prior permission for closure at least ninety days before the date on which the closure is to become effective. Applying only 30 days in advance is a violation of this mandatory requirement.",
+    "sections_cited": [
+      "25K(1)",
+      "25-O(1)"
+    ],
+    "exact_section_texts": [
+      "25K. Application of Chapter VB.—(1) The provisions of this Chapter shall apply to an industrial establishment (not being an establishment of a seasonal character or in which work is performed only intermittently) in which not less than [one hundred] workmen were employed on an average per working day for the preceding twelve months.",
+      "[25-O. Procedure for closing down an undertaking.—(1) An employer who intends to close down an undertaking of an industrial establishment to which this Chapter applies shall, in the prescribed manner, apply, for prior permission at least ninety days before the date on which the intended closure is to become effective, to the appropriate Government, stating clearly the reasons for the intended closure of the undertaking and a copy of such application shall also be served simultaneously on the representatives of the workmen in the prescribed manner...]"
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Industrial Disputes Act, 1947",
+    "id": "IDA1947_Q008",
+    "question": "A dispute regarding bonus payment is pending before a Labour Court. During this period, the employer, without seeking the court's permission, dismisses a workman who is a party to the dispute. The reason for dismissal is an alleged act of theft, which the employer claims is connected to the agitation for bonus. Is the employer's action permissible?",
+    "answer": "No, the employer's action is not permissible without the express written permission of the Labour Court. Section 33(1)(b) prohibits an employer from discharging or punishing any workman concerned in a pending industrial dispute for any misconduct connected with that dispute, unless the employer has obtained the express permission in writing from the authority before which the proceeding is pending.",
+    "sections_cited": [
+      "33(1)"
+    ],
+    "exact_section_texts": [
+      "[33. Conditions of service, etc., to remain unchanged under certain circumstances during pendency of proceedings.—(1) During the pendency of any conciliation proceeding before a conciliation officer or a Board or of any proceeding before [an arbitrator or] a Labour Court or Tribunal or National Tribunal in respect of an industrial dispute, no employer shall, —\n(a) in regard to any matter connected with the dispute, alter, to the prejudice of the workmen concerned in such dispute, the conditions of service applicable to them immediately before the commencement of such proceeding; or\n(b) for any misconduct connected with the dispute, discharge or punish, whether by dismissal or otherwise, any workmen concerned in such dispute,\nsave with the express permission in writing of the authority before which the proceeding is pending."
+    ],
+    "notes": "Adjudication would be needed in a real case to determine the factual question of whether the misconduct was genuinely 'connected with the dispute'. The answer assumes the facts as stated in the question."
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q001",
+    "question": "Rohan verbally agrees to sell his apartment in Mumbai, valued at ₹50 lakhs, to Priya. Priya pays the full amount and Rohan gives her the keys. Is this a legally valid sale of the apartment under the Transfer of Property Act?",
+    "answer": "No, this is not a valid sale. For a tangible immoveable property of a value of one hundred rupees and upwards, the transfer of ownership can only be made by a registered instrument.",
+    "sections_cited": [
+      "54"
+    ],
+    "exact_section_texts": [
+      "\"Sale\" defined.—\"Sale” is a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised.",
+      "Sale how made.—Such transfer, in the case of tangible immoveable property of the value of one hundred rupees and upwards, or in the case of a reversion or other intangible thing, can be made only by a registered instrument."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q002",
+    "question": "Amar is the only son of a wealthy businessman, Bhim. While Bhim is still alive, Amar enters into a contract to sell a specific property from his father's estate to Chandan, expecting to inherit it upon Bhim's death. Is this transfer legally valid?",
+    "answer": "No, the transfer is not valid. The chance of an heir-apparent succeeding to an estate is a mere possibility of a like nature which cannot be transferred.",
+    "sections_cited": [
+      "6"
+    ],
+    "exact_section_texts": [
+      "What may be transferred.—Property of any kind may be transferred, except as otherwise provided by this Act or by any other law for the time being in force.",
+      "(a) The chance of an heir-apparent succeeding to an estate, the chance of a relation obtaining a legacy on the death of a kinsman, or any other mere possibility of a like nature, cannot be transferred."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q003",
+    "question": "A lawsuit is pending in a competent court between Sameer and Tara regarding the ownership of a plot of land. During the pendency of this suit, Sameer sells the plot to Usha without the court's permission. The court ultimately rules in favour of Tara. Is Tara's right to the property affected by the sale to Usha?",
+    "answer": "No, the transfer of the property to Usha by Sameer will not affect Tara's rights under the court's decree. The property cannot be transferred by a party to the suit so as to affect the rights of any other party, except with the court's authority.",
+    "sections_cited": [
+      "52"
+    ],
+    "exact_section_texts": [
+      "Transfer of property pending suit relating thereto.—During the [pendency] in any Court having authority [...] of [any] suit or proceeding [which is not collusive and] in which any right to immoveable property is directly and specifically in question, the property cannot be transferred or otherwise dealt with by any party to the suit or proceeding so as to affect the rights of any other party thereto under any decree or order which may be made therein, except under the authority of the Court and on such terms as it may impose."
+    ],
+    "notes": "This assumes the suit is not collusive, as specified in the section."
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q004",
+    "question": "Anjali wishes to gift her house to her nephew, Vikram. She writes a letter stating her intention, which she signs. Two of her friends also sign the letter as witnesses. Vikram accepts the gift. However, the letter is never registered. Is the gift of the house legally valid?",
+    "answer": "No, the gift is not legally valid. A gift of immoveable property must be effected by a registered instrument signed by or on behalf of the donor and attested by at least two witnesses.",
+    "sections_cited": [
+      "123"
+    ],
+    "exact_section_texts": [
+      "Transfer how effected.—For the purpose of making a gift of immoveable property, the transfer must be effected by a registered instrument signed by or on behalf of the donor, and attested by at least two witnesses."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q005",
+    "question": "Radha, who lives abroad, allows her brother, Mohan, to manage her flat in Delhi. With Radha's implied consent, all property documents and utility bills are put in Mohan's name, making him appear as the owner. Mohan sells the flat to Suresh for a fair price. Suresh, after checking the documents in Mohan's name, buys the property in good faith. Can Radha later have the transfer declared invalid on the grounds that Mohan was not the real owner?",
+    "answer": "No, the transfer shall not be voidable on the ground that Mohan was not authorized to make it, provided that Suresh, the transferee, acted in good faith and took reasonable care to ascertain that Mohan had the power to make the transfer.",
+    "sections_cited": [
+      "41"
+    ],
+    "exact_section_texts": [
+      "Transfer by ostensible owner.—Where, with the consent, express or implied, of the persons interested in immoveable property, a person is the ostensible owner of such property and transfers the same for consideration, the transfer shall not be violable on the ground that the transferor was not authorised to make it: Provided that the transferee, after taking reasonable care to ascertain that the transferor had power to make the transfer, has acted in good faith."
+    ],
+    "notes": "The final outcome depends on a court's determination of the factual questions of 'reasonable care' and 'good faith' on the part of Suresh."
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q006",
+    "question": "Mr. Sharma sells a plot of land to Mr. Gupta. The sale deed includes a condition that Mr. Gupta or any of his successors are absolutely forbidden from ever selling, mortgaging, or leasing the property to anyone. Is this condition legally enforceable?",
+    "answer": "No, the condition is void. Where property is transferred subject to a condition or limitation that absolutely restrains the transferee from disposing of his interest, the condition is void.",
+    "sections_cited": [
+      "10"
+    ],
+    "exact_section_texts": [
+      "Condition restraining alienation.—Where property is transferred subject to a condition or limitation absolutely restraining the transferee or any person claiming under him from parting with or disposing of his interest in the property, the condition or limitation is void, except in the case of a lease where the condition is for the benefit of the lessor or those claiming under him..."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q007",
+    "question": "A landlord rents out a shop for commercial use on a month-to-month basis. There is no written contract specifying a notice period for termination. The landlord now wants the tenant to vacate. What is the minimum notice period the landlord must provide under the Act?",
+    "answer": "In the absence of a contract or local law or usage to the contrary, the lease is deemed to be a lease from month to month, terminable by fifteen days' notice.",
+    "sections_cited": [
+      "106"
+    ],
+    "exact_section_texts": [
+      "106. Duration of certain leases in absence of written contract or local usage.—(1) In the absence of a contract or local law or usage to the contrary, a lease of immovable property for agricultural or manufacturing purposes shall be deemed to be a lease from year to year, terminable, on the part of either lessor or lessee, by six months' notice; and a lease of immovable property for any other purpose shall be deemed to be a lease from month to month, terminable, on the part of either lessor or lessee, by fifteen days' notice."
+    ],
+    "notes": ""
+  },
+  {
+    "act": "The Transfer of Property Act, 1882",
+    "id": "TPA1882_Q008",
+    "question": "Ajay enters into a written agreement, signed by him, to sell his land to Bimal for ₹10 lakhs. Bimal pays ₹8 lakhs, takes possession of the land, and builds a boundary wall. However, the final sale deed is never executed or registered. Can Ajay later file a suit to evict Bimal from the land on the grounds that the title never passed?",
+    "answer": "No, Ajay is debarred from enforcing any right against Bimal in respect of the property, including the right to evict him, provided Bimal has performed or is willing to perform his part of the contract.",
+    "sections_cited": [
+      "53A"
+    ],
+    "exact_section_texts": [
+      "53A. Part performance.—Where any person contracts to transfer for consideration any immoveable property by writing signed by him or on his behalf from which the terms necessary to constitute the transfer can be ascertained with reasonable certainty, and the transferee has, in part performance of the contract, taken possession of the property or any part thereof, or the transferee, being already in possession, continues in possession in part performance of the contract and has done some act in furtherance of the contract, and the transferee has performed or is willing to perform his part of the contract, then, notwithstanding that [...] the transfer has not been completed in the manner prescribed therefor by the law for the time being in force, the transferor or any person claiming under him shall be debarred from enforcing against the transferee and persons claiming under him any right in respect of the property of which the transferee has taken or continued in possession, other than a right expressly provided by the terms of the contract"
+    ],
+    "notes": "A court would need to verify the facts, including Bimal's willingness to pay the remaining consideration."
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "IDA1947_Q001",
+    "question": "An individual is employed in a supervisory role at a factory and earns a monthly wage of ₹12,000. His duties are primarily managerial in nature, involving significant decision-making and delegation of tasks. Is this person considered a 'workman' under the Industrial Disputes Act, 1947?",
+    "answer": "No, this person is not considered a 'workman' under the Act. The definition of 'workman' excludes any person who, being employed in a supervisory capacity, draws wages exceeding ten thousand rupees per mensem or exercises functions mainly of a managerial nature.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "2(s)"
+    ],
+    "exact_section_texts": [
+      "[(s) “workman” means any person (including an apprentice) employed in any industry to do any manual, unskilled, skilled, technical, operational, clerical or supervisory work for hire or reward, whether the terms of employment be express or implied, and for the purposes of any proceeding under this Act in relation to an industrial dispute, includes any such person who has been dismissed, discharged or retrenched in connection with, or as a consequence of, that dispute, or whose dismissal, discharge or retrenchment has led to that dispute, but does not include any such person— ... (iv) who, being employed in a supervisory capacity, draws wages exceeding [ten thousand rupees] per mensem or exercises, either by the nature of the duties attached to the office or by reason of the powers vested in him, functions mainly of a managerial nature.]"
+    ],
+    "rationale": "Section 2(s)(iv) provides two alternative conditions for excluding a supervisor from the definition of 'workman': drawing wages over ₹10,000 per month, OR performing mainly managerial functions. Since the individual in the scenario meets both criteria (salary of ₹12,000 and managerial duties), he is explicitly excluded from the definition of a 'workman'.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IDA1947_Q002",
+    "question": "A company wants to retrench a workman who has been in continuous service for 3 years. The company pays him compensation equivalent to fifteen days' average pay for each completed year of service and serves a notice on the appropriate Government. However, it fails to give the workman one month's notice or pay wages in lieu of notice. Is this retrenchment valid under the Act?",
+    "answer": "No, the retrenchment is not valid. Section 25F lays down three conditions that must be fulfilled before a workman can be retrenched. These conditions are cumulative. The employer's failure to give one month's notice or wages in lieu thereof, as required by clause (a) of Section 25F, renders the retrenchment invalid.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "25F"
+    ],
+    "exact_section_texts": [
+      "25F. Conditions precedent to retrenchment of workmen.—No workman employed in any industry who has been in continuous service for not less than one year under an employer shall be retrenched by that employer until—\n(a) the workman has been given one month's notice in writing indicating the reasons for retrenchment and the period of notice has expired, or the workman has been paid in lieu of such notice, wages for the period of the notice;\n(b) the workman has been paid, at the time of retrenchment, compensation which shall be equivalent to fifteen days' average pay [for every completed year of continuous service] or any part thereof in excess of six months; and\n(c) notice in the prescribed manner is served on the appropriate Government [or such authority as may be specified by the appropriate Government by notification in the Official Gazette]."
+    ],
+    "rationale": "Section 25F lists three mandatory conditions for a valid retrenchment. The use of the word 'and' between clauses (b) and (c) indicates that all conditions must be satisfied. The employer has not satisfied condition (a), making the entire retrenchment action non-compliant with the statute.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IDA1947_Q003",
+    "question": "Workmen in a public hospital, which is a public utility service, go on strike. They gave their employer a notice of strike 10 days before commencing the strike. Is this strike illegal?",
+    "answer": "Yes, the strike is illegal. According to Section 22(1)(b) of the Act, no person employed in a public utility service shall go on strike within fourteen days of giving a notice of strike.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "22(1)"
+    ],
+    "exact_section_texts": [
+      "22. Prohibition of strikes and lock-outs.—(1) No person employed in a public utility service shall go on strike in breach of contract—\n(a) without giving to the employer notice of strike, as hereinafter provided, within six weeks before striking; or\n(b) within fourteen days of giving such notice; or\n(c) before the expiry of the date of strike specified in any such notice as aforesaid; or\n(d) during the pendency of any conciliation proceedings before a conciliation officer and seven days after the conclusion of such proceedings."
+    ],
+    "rationale": "Section 22(1)(b) establishes a mandatory waiting period of fourteen days after a strike notice is given in a public utility service. Since the workmen commenced the strike only 10 days after giving notice, they acted in direct contravention of this provision, making their strike illegal.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IDA1947_Q004",
+    "question": "An employer wants to change the weekly rest day for his workmen from Sunday to Tuesday. This change is not based on any settlement or award. Does the employer need to give a notice to the workmen before implementing this change?",
+    "answer": "Yes, the employer must give a notice of change to the workmen. Section 9A requires an employer to give notice for any change in the conditions of service specified in the Fourth Schedule. Item 4 of the Fourth Schedule covers 'Hours of work and rest intervals'. Changing the weekly rest day is a change in rest intervals and thus requires a notice to be given as per Section 9A.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "9A",
+      "THE FOURTH SCHEDULE"
+    ],
+    "exact_section_texts": [
+      "9A. Notice of change.—No employer, who proposes to effect any change in the conditions of service applicable to any workman in respect of any matter specified in the Fourth Schedule, shall effect such change,—\n(a) without giving to the workmen likely to be affected by such change a notice in the prescribed manner of the nature of the change proposed to be effected; or\n(b) within twenty-one days of giving such notice:",
+      "THE FOURTH SCHEDULE\n(See section 9A)\nCONDITIONS OF SERVICE FOR CHANGE OF WHICH NOTICE IS TO BE GIVEN\n...\n4. Hours of work and rest intervals;"
+    ],
+    "rationale": "Section 9A read with Item 4 of the Fourth Schedule makes it mandatory for an employer to issue a notice before altering rest intervals. A change in the weekly day of rest falls squarely within this category. The exceptions listed in the proviso to Section 9A (change due to settlement/award or applicability of certain government service rules) do not apply in this scenario.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IDA1947_Q005",
+    "question": "A single workman, Priya, is dismissed from her job at a software company. No other workman or any trade union is involved in her case. Can her dismissal be considered an 'industrial dispute' under the Act?",
+    "answer": "Yes, the dismissal of an individual workman is deemed to be an industrial dispute. Section 2A(1) of the Act explicitly states that any dispute or difference arising out of the discharge, dismissal, retrenchment, or termination of an individual workman shall be deemed to be an industrial dispute, notwithstanding that no other workman or union of workmen is a party to the dispute.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "2A(1)"
+    ],
+    "exact_section_texts": [
+      "[2A. Dismissal, etc., of an individual workman to be deemed to be an industrial dispute.—[(1)] Where any employer discharges, dismisses, retrenches, or otherwise terminates the services of an individual workman, any dispute or difference between that workman and his employer connected with, or arising out of, such discharge, dismissal, retrenchment or termination shall be deemed to be an industrial dispute notwithstanding that no other workman nor any union of workmen is a party to the dispute.]"
+    ],
+    "rationale": "Section 2A(1) creates a legal fiction that elevates a dispute concerning an individual workman's termination to the status of an 'industrial dispute'. This provision was specifically inserted to allow individual workmen to seek remedies under the Act without needing the support of a union or other workmen.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IDA1947_Q006",
+    "question": "A Labour Court directs the reinstatement of a workman, Mr. Sharma. The employer challenges this award by filing a petition in the High Court. Mr. Sharma has not been employed anywhere else since the award was passed and files an affidavit to this effect in the High Court. Is the employer obligated to pay him any wages while the High Court case is pending?",
+    "answer": "Yes, the employer is liable to pay Mr. Sharma his full wages last drawn, inclusive of any maintenance allowance, during the period of pendency of the proceedings in the High Court. This obligation is mandated by Section 17B, provided the workman has filed an affidavit stating he has not been employed in any establishment during such period.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "17B"
+    ],
+    "exact_section_texts": [
+      "[17B. Payment of full wages to workman pending proceedings in higher courts.—Where in any case, a Labour Court, Tribunal or National Tribunal by its award directs reinstatement of any workman and the employer prefers any proceedings against such award in a High Court or the Supreme Court, the employer shall be liable to pay such workman, during the period of pendency of such proceedings in the High Court or the Supreme Court, full wages last drawn by him, inclusive of any maintenance allowance admissible to him under any rule if the workman had not been employed in any establishment during such period and an affidavit by such workman had been filed to that effect in such Court...]"
+    ],
+    "rationale": "Section 17B provides a specific right to a workman who has an award of reinstatement in his favour. It ensures that the workman is not left without means of subsistence during the period the employer challenges the award in a higher court. The liability on the employer is triggered by the filing of the proceeding in the higher court and the workman filing the requisite affidavit.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": "The proviso to Section 17B allows the High Court or Supreme Court to order that no wages be paid if it is proved that the workman was employed and receiving adequate remuneration, but the primary obligation rests on the employer upon the filing of the affidavit."
+  },
+  {
+    "id": "IDA1947_Q007",
+    "question": "A manufacturing company employing 150 workmen for the past two years decides to close down its operations. The employer applies for prior permission from the appropriate Government 30 days before the intended closure date. Is this a valid procedure for closure?",
+    "answer": "No, this is not a valid procedure. For an industrial establishment to which Chapter VB applies (i.e., one with 100 or more workmen), Section 25-O(1) requires the employer to apply for prior permission for closure at least ninety days before the date on which the closure is to become effective. Applying only 30 days in advance is a violation of this mandatory requirement.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "25K(1)",
+      "25-O(1)"
+    ],
+    "exact_section_texts": [
+      "25K. Application of Chapter VB.—(1) The provisions of this Chapter shall apply to an industrial establishment (not being an establishment of a seasonal character or in which work is performed only intermittently) in which not less than [one hundred] workmen were employed on an average per working day for the preceding twelve months.",
+      "[25-O. Procedure for closing down an undertaking.—(1) An employer who intends to close down an undertaking of an industrial establishment to which this Chapter applies shall, in the prescribed manner, apply, for prior permission at least ninety days before the date on which the intended closure is to become effective, to the appropriate Government, stating clearly the reasons for the intended closure of the undertaking and a copy of such application shall also be served simultaneously on the representatives of the workmen in the prescribed manner...]"
+    ],
+    "rationale": "The company, employing 150 workmen, falls under the purview of Chapter VB as per Section 25K. Consequently, the special procedure for closure in Section 25-O is applicable. This section mandates a minimum notice period of 90 days for the application. The employer's 30-day application period is insufficient and invalidates the procedure.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IDA1947_Q008",
+    "question": "A dispute regarding bonus payment is pending before a Labour Court. During this period, the employer, without seeking the court's permission, dismisses a workman who is a party to the dispute. The reason for dismissal is an alleged act of theft, which the employer claims is connected to the agitation for bonus. Is the employer's action permissible?",
+    "answer": "No, the employer's action is not permissible without the express written permission of the Labour Court. Section 33(1)(b) prohibits an employer from discharging or punishing any workman concerned in a pending industrial dispute for any misconduct connected with that dispute, unless the employer has obtained the express permission in writing from the authority before which the proceeding is pending.",
+    "act": "The Industrial Disputes Act, 1947",
+    "sections_cited": [
+      "33(1)"
+    ],
+    "exact_section_texts": [
+      "[33. Conditions of service, etc., to remain unchanged under certain circumstances during pendency of proceedings.—(1) During the pendency of any conciliation proceeding before a conciliation officer or a Board or of any proceeding before [an arbitrator or] a Labour Court or Tribunal or National Tribunal in respect of an industrial dispute, no employer shall, —\n(a) in regard to any matter connected with the dispute, alter, to the prejudice of the workmen concerned in such dispute, the conditions of service applicable to them immediately before the commencement of such proceeding; or\n(b) for any misconduct connected with the dispute, discharge or punish, whether by dismissal or otherwise, any workmen concerned in such dispute,\nsave with the express permission in writing of the authority before which the proceeding is pending."
+    ],
+    "rationale": "Section 33(1)(b) provides protection to workmen during the pendency of a dispute. It prevents employers from taking punitive action for misconduct connected with the dispute to victimize workmen. Since the misconduct is stated to be connected to the pending bonus dispute, the employer was required to obtain prior written permission from the Labour Court before dismissing the workman. Acting without this permission is a contravention of the Act.",
+    "confidence": "high",
+    "difficulty": "advanced",
+    "adjudication_needed": true,
+    "notes": "Adjudication would be needed in a real case to determine the factual question of whether the misconduct was genuinely 'connected with the dispute'. The answer assumes the facts as stated in the question."
+  }
+]

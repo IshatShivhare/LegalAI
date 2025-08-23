@@ -1,0 +1,144 @@
+[
+  {
+    "id": "SOGA1930_Q001",
+    "question": "Ayan agrees to buy a specific vintage car from a collector, Bhairav. They sign a contract. However, unknown to both, the car was destroyed in a garage fire the night before the contract was made. Is the contract between Ayan and Bhairav valid?",
+    "answer": "No, the contract is void.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "7"
+    ],
+    "exact_section_texts": [
+      "7. Goods perishing before making of contract.—Where there is a contract for the sale of specific goods, the contract is void if the goods without the knowledge of the seller have, at the time when the contract was made, perished or become so damaged as no longer to answer to their description in the contract."
+    ],
+    "rationale": "The contract was for the sale of specific goods (the vintage car). Since the goods had perished without the seller's knowledge before the contract was made, Section 7 renders the contract void.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "SOGA1930_Q002",
+    "question": "Priya visits a specialty outdoor gear shop and tells the owner she needs a tent specifically for a high-altitude winter trek, emphasizing that it must withstand sub-zero temperatures and high winds. The owner, who is an experienced mountaineer and deals in such equipment, recommends a particular model. Priya buys it, but during the trek, the tent's fabric tears in moderate wind, proving unfit for the conditions she described. Does Priya have a claim against the shop owner?",
+    "answer": "Yes. Where a buyer makes known the particular purpose for which goods are required, relying on the seller's skill and judgment, and the goods are of a description that the seller supplies in their business, there is an implied condition that the goods will be reasonably fit for that purpose. Since the tent was not fit for the specified purpose, this condition has been breached.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "16"
+    ],
+    "exact_section_texts": [
+      "16. Implied conditions as to quality or fitness.—(1) Where the buyer, expressly or by implication, makes known to the seller the particular purpose for which the goods are required, so as to show that the buyer relies on the seller's skill or judgment, and the goods are of a description which it is in the course of the seller's business to supply (whether he is the manufacturer or producer or not), there is an implied condition that the goods shall be reasonably fit for such purpose:"
+    ],
+    "rationale": "Priya expressly stated the specific, high-risk purpose for the tent, showing reliance on the seller's expertise. As the seller's business is to supply such goods, Section 16(1) implies a condition of fitness for that purpose, which was breached.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication would be needed to determine as a matter of fact whether the buyer did rely on the seller's skill and whether the goods were 'reasonably fit'."
+  },
+  {
+    "id": "SOGA1930_Q003",
+    "question": "A furniture store agrees to sell a specific, ready-to-use dining table from its showroom floor to a customer. The contract is signed and payment is made, with delivery scheduled for the next day. Overnight, before delivery, a fire destroys the showroom and the table. Does the customer or the store bear the loss of the table?",
+    "answer": "The customer bears the loss. According to the Act, in an unconditional contract for the sale of specific goods in a deliverable state, the property in the goods passes to the buyer when the contract is made. The risk of loss follows the transfer of property. Therefore, the goods are at the buyer's risk even if delivery has not been made.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "20",
+      "26"
+    ],
+    "exact_section_texts": [
+      "20. Specific goods in a deliverable state.— Where there is an unconditional contract for the sale of specific goods in a deliverable state, the property in the goods passes to the buyer when the contract is made, and it is immaterial whether the time of payment of the price or the time of delivery of the goods, or both, is postponed.",
+      "26. Risk prima facie passes with property.—Unless otherwise agreed, the goods remain at the seller's risk until the property therein is transferred to the buyer, but when the property therein is transferred to the buyer, the goods are at the buyer's risk whether delivery has been made or not:"
+    ],
+    "rationale": "Section 20 dictates that property in the specific, deliverable table passed to the buyer at the moment the contract was made. Section 26 states that risk follows property. Therefore, the customer owned the table when it was destroyed and must bear the loss.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": "This assumes the contract was 'unconditional' and did not contain any clauses to the contrary."
+  },
+  {
+    "id": "SOGA1930_Q004",
+    "question": "Karan gives his motorcycle to 'Auto Deals', a second-hand vehicle dealer, for servicing. The owner of Auto Deals, a mercantile agent, fraudulently sells Karan's motorcycle to Sunita, who is unaware of the fraud and buys it in good faith. Does Sunita acquire legal ownership of the motorcycle?",
+    "answer": "Yes, Sunita acquires a good title to the motorcycle. Although the seller was not the owner, the seller was a mercantile agent in possession of the goods with the consent of the owner. The sale is valid provided the agent acted in the ordinary course of business and the buyer acted in good faith without notice that the seller lacked authority.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "27"
+    ],
+    "exact_section_texts": [
+      "27. Sale by person not the owner.—Subject to the provisions of this Act and of any other law for the time being in force, where goods are sold by a person who is not the owner thereof and who does not sell them under the authority or with the consent of the owner, the buyer acquires no better title to the goods than the seller had, unless the owner of the goods is by his conduct precluded from denying the seller's authority to sell: Provided that, where a mercantile agent is, with the consent of the owner, in possession of the goods or of a document of title to the goods, any sale made by him, when acting in the ordinary course of business of a mercantile agent, shall be as valid as if he were expressly authorised by the owner of the goods to make the same; provided that the buyer acts in good faith and has not at the time of the contract of sale notice that the seller has not authority to sell."
+    ],
+    "rationale": "The general rule is that a buyer cannot get a better title than the seller. However, the proviso to Section 27 creates an exception for a sale by a mercantile agent in possession of goods with the owner's consent, protecting an innocent buyer who purchases in good faith.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed to factually verify that the dealer qualifies as a 'mercantile agent', was acting in the 'ordinary course of business', and that Sunita acted in 'good faith' and without 'notice'."
+  },
+  {
+    "id": "SOGA1930_Q005",
+    "question": "A wholesaler contracts to sell 500 kg of rice to a retailer. The wholesaler delivers 550 kg by mistake. What are the retailer's legal options upon receiving the excess quantity?",
+    "answer": "The retailer has three options: 1) Accept the 500 kg of rice that was part of the contract and reject the remaining 50 kg. 2) Reject the entire delivery of 550 kg. 3) Accept the entire delivery of 550 kg and pay for the full quantity at the contract rate.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "37"
+    ],
+    "exact_section_texts": [
+      "37. Delivery of wrong quantity.—(2) Where the seller delivers to the buyer a quantity of goods larger than he contracted to sell, the buyer may accept the goods included in the contract and reject the rest, or he may reject the whole. If the buyer accepts the whole of the goods so delivered, he shall pay for them at the contract rate."
+    ],
+    "rationale": "Section 37(2) explicitly outlines the buyer's choices when a seller delivers a quantity of goods larger than what was agreed upon in the contract, giving the buyer flexibility to accept the contracted amount, reject the whole, or accept the whole.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "SOGA1930_Q006",
+    "question": "A manufacturer in Chennai sells and ships a consignment of goods to a buyer in Kolkata via a transport company. While the goods are still with the transporter, the manufacturer learns that the buyer has been declared insolvent. Can the manufacturer legally prevent the delivery of the goods to the buyer?",
+    "answer": "Yes. As an unpaid seller, upon learning of the buyer's insolvency, the manufacturer has the right to stop the goods in transit. This means the manufacturer can resume possession of the goods as long as they are in the course of transit and can retain them until payment is tendered.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "46",
+      "50"
+    ],
+    "exact_section_texts": [
+      "46. Unpaid seller's sights.—(1) Subject to the provisions of this Act and of any law for the time being in force, notwithstanding that the property in the goods may have passed to the buyer, the unpaid seller of goods, as such, has by implication of law— (b) in case of the insolvency of the buyer a right of stopping the goods in transit after he has parted with the possession of them;",
+      "50. Right of stoppage in transit.—Subject to the provisions of this Act, when the buyer of goods becomes insolvent, the unpaid seller who has parted with the possession of the goods has the right of stopping them in transit, that is to say, he may resume possession of the goods as long as they are in the course of transit, and may retain them until payment or tender of the price."
+    ],
+    "rationale": "Section 46(1)(b) grants the unpaid seller the right of stoppage in transit if the buyer becomes insolvent. Section 50 further defines this right, allowing the seller to regain possession from the carrier before delivery to the insolvent buyer.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": "This assumes the seller is 'unpaid' as defined in Section 45."
+  },
+  {
+    "id": "SOGA1930_Q007",
+    "question": "A buyer purchases a new car which comes with a written warranty for the air conditioning system. The AC stops working a month later due to a manufacturing defect, which is a clear breach of the warranty. Can the buyer return the car and demand a full refund?",
+    "answer": "No, the buyer is not entitled to reject the car and get a refund solely for a breach of warranty. The buyer's remedies are to either (a) set up the breach of warranty against the seller to reduce or extinguish the price of the car, or (b) sue the seller for damages resulting from the breach of warranty.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "12",
+      "59"
+    ],
+    "exact_section_texts": [
+      "12. Condition and warranty.—(3) A warranty is a stipulation collateral to the main purpose of the contract, the breach of which gives rise to a claim for damages but not to a right to reject the goods and treat the contract as repudiated.",
+      "59. Remedy for breach of warranty.—(1) Where there is a breach of warranty by the seller, or where the buyer elects or is compelled to treat any breach of a condition on the part of the seller as a breach of warranty, the buyer is not by reason only of such breach of warranty entitled to reject the goods; but he may— (a) set up against the seller the breach of warranty in diminution or extinction of the price; or (b) sue the seller for damages for breach of warranty."
+    ],
+    "rationale": "A warranty is collateral to the main purpose of the contract, and its breach does not permit contract repudiation. Section 12(3) and Section 59(1) explicitly state that a breach of warranty only entitles the buyer to claim damages or a price reduction, not to reject the goods.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "SOGA1930_Q008",
+    "question": "During a public auction of antique furniture, Priya makes the highest bid for a chair. Just as the auctioneer is about to strike the hammer to finalize the sale, she has second thoughts and shouts, 'I withdraw my bid!' Is her withdrawal legally effective?",
+    "answer": "Yes, her withdrawal is legally effective. A sale by auction is complete only when the auctioneer announces its completion, such as by the fall of the hammer. Until that announcement is made, any bidder may retract their bid.",
+    "act": "The Sale of Goods Act, 1930",
+    "sections_cited": [
+      "64"
+    ],
+    "exact_section_texts": [
+      "64. Auction sale.—In the case of a sale by auction— (2) the sale is complete when the auctioneer announces its completion by the fall of the hammer or in other customary manner; and, until such announcement is made, any bidder may retract his bid;"
+    ],
+    "rationale": "Section 64(2) clearly establishes that a bid at an auction is merely an offer, which can be retracted at any point before it is accepted. The acceptance in an auction is signified by the fall of the hammer or other customary announcement.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  }
+]

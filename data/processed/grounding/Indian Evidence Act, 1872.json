@@ -1,0 +1,147 @@
+[
+  {
+    "id": "IEA1872_Q001",
+    "question": "An accused, while in police custody for murder, tells the investigating officer, 'I killed the victim with a knife, and I have hidden that knife under the bridge near my house.' The police subsequently recover the knife from that exact location. In court, can the officer testify about the accused's entire statement?",
+    "answer": "No. The officer cannot testify about the entire statement. Under the Act, so much of the information as relates distinctly to the fact thereby discovered may be proved. Therefore, the part of the statement that led to the discovery of the knife (e.g., 'the knife is hidden under the bridge') is admissible, but the part that amounts to a direct confession of guilt ('I killed the victim') is not, as it was made to a police officer while in custody.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "25",
+      "26",
+      "27"
+    ],
+    "exact_section_texts": [
+      "Section 25. Confession to police-officer not to be proved.—No confession made to a police-officer, shall be proved as against a person accused of any offence.",
+      "Section 26. Confession by accused while in custody of police not to be proved against him.—No confession made by any person whilst he is in the custody of a police-officer, unless it be made in the immediate presence of a Magistrate, shall be proved as against such person.",
+      "Section 27. How much of information received from accused may be proved.—Provided that, when any fact is deposed to as discovered inconsequence of information received from a person accused of any offence, in the custody of a police-officer, so much of such information, whether it amounts to a confession or not, as relates distinctly to the fact thereby discovered, may be proved."
+    ],
+    "rationale": "Sections 25 and 26 create a general bar on proving confessions made to police officers or while in police custody. Section 27 carves out a specific exception, allowing proof of only that part of the statement which distinctly relates to the fact discovered as a consequence of the information.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed to determine precisely which part of the statement 'relates distinctly' to the discovery."
+  },
+  {
+    "id": "IEA1872_Q002",
+    "question": "A child is born to a married couple, Priya and Rohan, during their marriage. Rohan later seeks to disown the child, claiming he is not the biological father. Can the court declare the child illegitimate if the birth occurred during a valid marriage?",
+    "answer": "No, the court cannot declare the child illegitimate on the basis of the father's claim alone. The fact that the child was born during the continuance of a valid marriage is conclusive proof of legitimacy, unless it can be shown that the parties to the marriage had no access to each other at any time when the child could have been begotten.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "112"
+    ],
+    "exact_section_texts": [
+      "Section 112. Birth during marriage, conclusive proof of legitimacy. - The fact that any person was born during the continuance of a valid marriage between his mother and any man, or within two hundred and eighty days after its dissolution, the mother remaining unmarried, shall be conclusive proof that he is the legitimate son of that man, unless it can be shown that the parties to the marriage had no access to each other at any time when he could have been begotten."
+    ],
+    "rationale": "Section 112 establishes a conclusive presumption of legitimacy for a child born during a valid marriage. The only rebuttal permitted by the statute is proof of non-access between the parties at the time of conception.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed for the factual determination of whether 'no access' can be proven by the party asserting it."
+  },
+  {
+    "id": "IEA1872_Q003",
+    "question": "Ajay and Bina sign a detailed written agreement for the sale of a property for Rs. 50 lakhs. Later, in a dispute over payment, Ajay claims that there was a separate verbal agreement at the time of signing that Bina would also pay for the registration charges, a term not mentioned in the written document. Can Ajay introduce evidence of this oral agreement in court?",
+    "answer": "No. When the terms of a contract have been reduced to the form of a document, the law prohibits the admission of evidence of any oral agreement for the purpose of adding to its terms, as between the parties to that document.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "92"
+    ],
+    "exact_section_texts": [
+      "Section 92. Exclusion of evidence of oral agreement. — When the terms of any such contract, grant or other disposition of property, or any matter required by law to be reduced to the form of a document, have been proved according to the last section, no evidence of any oral agreement or statement shall be admitted, as between the parties to any such instrument or their representatives in interest, for the purpose of contradicting, varying, adding to, or subtracting from, its terms:"
+    ],
+    "rationale": "Section 92, often called the parol evidence rule, explicitly bars oral evidence that seeks to add to, vary, contradict, or subtract from the terms of a written contract. The exceptions listed in the provisos (like fraud or a separate oral agreement on a distinct matter) do not apply to this scenario of adding a financial term to the main contract.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IEA1872_Q004",
+    "question": "A man is stabbed and is taken to the hospital. Before dying, he tells the attending nurse that his business partner, Ramesh, was the one who stabbed him. In the murder trial against Ramesh, is the nurse's testimony about the deceased's statement admissible as evidence?",
+    "answer": "Yes. The statement made by the deceased person as to the cause of his death is a relevant fact and is admissible in a proceeding where the cause of his death is in question. This is true even if the deceased was not under the expectation of death when he made the statement.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "32"
+    ],
+    "exact_section_texts": [
+      "Section 32. Cases in which statement of relevant fact by person who is dead or cannot be found, etc., is relevant. — Statements, written or verbal, of relevant facts made by a person who is dead... are themselves relevant facts in the following cases: — (1) When it relates to cause of death.—When the statement is made by a person as to the cause of his death, or as to any of the circumstances of the transaction which resulted in his death, in cases in which the cause of that person's death comes into question. Such statements are relevant whether the person who made them was or was not, at the time when they were made, under expectation of death, and whatever may be the nature of the proceeding in which the cause of his death comes into question."
+    ],
+    "rationale": "Section 32(1) provides a clear exception to the general rule against hearsay for statements, known as dying declarations, made by a person who is now deceased regarding the cause of their death.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": "While the statement is admissible, its credibility and weight are matters for the court to decide."
+  },
+  {
+    "id": "IEA1872_Q005",
+    "question": "A company wants to use a computer-generated printout of its financial ledgers as evidence in a civil suit. To do so, the company's IT manager provides a signed certificate stating that the computer system was operating properly and the data was fed in the ordinary course of business. Is this printout admissible without producing the original server or hard drive?",
+    "answer": "Yes. A computer printout is deemed a document and is admissible in proceedings without the production of the original electronic record, provided the conditions in Section 65B(2) are met and a certificate under Section 65B(4) is furnished. The certificate must identify the electronic record, describe how it was produced, and confirm that the computer was operating correctly and the information was regularly fed into it.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "65A",
+      "65B"
+    ],
+    "exact_section_texts": [
+      "Section 65A. Special provisions as to evidence relating to electronic record. —The contents of electronic records may be proved in accordance with the provisions of section 65B.",
+      "Section 65B. Admissibility of electronic records. — (1) Notwithstanding anything contained in this Act, any information contained in an electronic record which is printed on a paper, stored, recorded or copied in optical or magnetic media produced by a computer (hereinafter referred to as the computer output) shall be deemed to be also a document, if the conditions mentioned in this section are satisfied in relation to the information and computer in question and shall be admissible in any proceedings, without further proof or production of the original, as evidence or any contents of the original or of any fact stated therein of which direct evidence would be admissible.",
+      "Section 65B(4) In any proceedings where it is desired to give a statement in evidence by virtue of this section, a certificate doing any of the following things, that is to say,— (a) identifying the electronic record containing the statement and describing the manner in which it was produced; (b) giving such particulars of any device involved in the production of that electronic record as may be appropriate for the purpose of showing that the electronic record was produced by a computer; (c) dealing with any of the matters to which the conditions mentioned in sub-section (2) relate, and purporting to be signed by a person occupying a responsible official position in relation to the operation of the relevant device or the management of the relevant activities (whichever is appropriate) shall be evidence of any matter stated in the certificate..."
+    ],
+    "rationale": "Section 65A and 65B create a self-contained code for the admissibility of electronic records. By fulfilling the conditions of subsection (2) and providing a valid certificate under subsection (4), a party can have a computer printout admitted as documentary evidence.",
+    "confidence": "high",
+    "difficulty": "advanced",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed to confirm that the certificate is valid and that the person signing it occupies a 'responsible official position'."
+  },
+  {
+    "id": "IEA1872_Q006",
+    "question": "A woman dies from burn injuries two years after her marriage. Her parents provide evidence that her husband had been harassing her for a car and money shortly before her death. In the trial for dowry death, what will the court presume?",
+    "answer": "If it is shown that soon before her death the woman was subjected to cruelty or harassment by her husband for, or in connection with, any demand for dowry, the court shall presume that the husband caused the dowry death.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "113B"
+    ],
+    "exact_section_texts": [
+      "Section 113B. Presumption as to dowry death. —When the question is whether a person has committed the dowry death of a woman and it is shown that soon before her death such woman had been subjected by such person to cruelty or harassment for, or in connection with, any demand for dowry, the court shall presume that such person had caused the dowry death."
+    ],
+    "rationale": "Section 113B creates a mandatory legal presumption ('shall presume') that shifts the burden of proof to the accused. Once the prosecution establishes the prerequisite facts (death within 7 years of marriage and harassment for dowry soon before death), the court is bound to presume the accused caused the dowry death, unless the accused can rebut this presumption.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed for the court to be satisfied that the prerequisite facts, particularly that the harassment occurred 'soon before her death', have been proven by the prosecution."
+  },
+  {
+    "id": "IEA1872_Q007",
+    "question": "A man is on trial for fraud. The prosecution wants to compel his wife to testify about a conversation they had during their marriage, in which he admitted to the fraudulent scheme. The husband objects. Can the wife be forced to testify about this conversation?",
+    "answer": "No. The wife cannot be compelled to disclose any communication made to her by her husband during their marriage. Furthermore, she is not permitted to disclose it without her husband's consent, as the case does not fall under the exceptions of being a suit between them or a crime committed by one against the other.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "122"
+    ],
+    "exact_section_texts": [
+      "Section 122. Communications during marriage.—No person who is or has been married, shall be compelled to disclose any communication made to him during marriage by any person to whom he is or has been married; nor shall he be permitted to disclose any such communication, unless the person who made it, or his representative in interest, consents, except in suits between married persons, or proceedings in which one married person is prosecuted for any crime committed against the other."
+    ],
+    "rationale": "Section 122 grants a strong privilege to communications made within a marriage to protect marital confidence. The privilege belongs to the person who made the statement, and they must consent to its disclosure. The witness spouse cannot be compelled to testify about it.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "IEA1872_Q008",
+    "question": "Mr. Gupta went on a trek in the Himalayas eight years ago and has not been seen or heard from by his family or friends since. His son now wishes to take control of his father's estate. In a legal proceeding, what is the presumption regarding Mr. Gupta's status, and who has the burden of proof?",
+    "answer": "Since it is proved that Mr. Gupta has not been heard of for seven years by those who would naturally have heard of him if he had been alive (his family and friends), the burden of proving that he is still alive shifts to the person who affirms it. In the absence of any such proof, the court may presume he is dead.",
+    "act": "The Indian Evidence Act, 1872",
+    "sections_cited": [
+      "107",
+      "108"
+    ],
+    "exact_section_texts": [
+      "Section 107. Burden of proving death of person known to have been alive within thirty years. — When the question is whether a man is alive or dead, and it is shown that he was alive within thirty years, the burden of proving that he is dead is on the person who affirms it.",
+      "Section 108. Burden of proving that person is alive who has not been heard of for seven years. — [Provided that when] the question is whether a man is alive or dead, and it is proved that he has not been heard of for seven years by those who would naturally have heard of him if he had been alive, the burden of proving that he is alive is [shifted to] the person who affirms it."
+    ],
+    "rationale": "Section 107 establishes the general presumption of life. However, Section 108 provides a crucial exception: after a person has been unheard of for seven years by those who would normally hear from them, the presumption reverses. The burden then falls on anyone claiming the person is still alive to prove it.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed to establish the foundational fact that the person has indeed not been heard of for seven years by those who would naturally have heard from him."
+  }
+]

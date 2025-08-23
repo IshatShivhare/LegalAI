@@ -1,0 +1,140 @@
+[
+  {
+    "id": "REG1908_Q001",
+    "question": "Ayan executes a written deed gifting his apartment, valued at ₹75 lakhs, to his sister, Zara. To avoid registration fees, they do not get the deed registered. Is this transfer of ownership legally valid under the Registration Act, 1908?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "17"
+    ],
+    "exact_section_texts": [
+      "17. Documents of which registration is compulsory.—(1) The following documents shall be registered, if the property to which they relate is situate in a district in which, and if they have been executed on or after the date on which, Act No. XVI of 1864, or the Indian Registration Act, 1866, or the Indian Registration Act, 1871, or the Indian Registration Act, 1877, or this Act came or comes into force, namely:— (a) instruments of gift of immovable property;"
+    ],
+    "rationale": "Section 17(1)(a) mandates that any instrument of gift of immovable property must be registered. Since the gift deed for the apartment was not registered, the transfer is not valid as per this Act.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "REG1908_Q002",
+    "question": "Rohan sells a piece of land to Priya for ₹20 lakhs through a sale deed. The deed is not registered. A year later, Rohan sells the same land to Sameer through a registered sale deed. Does Priya's unregistered deed have legal standing against Sameer's registered deed?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "17",
+      "49",
+      "50"
+    ],
+    "exact_section_texts": [
+      "17. (1) The following documents shall be registered... (b) other non-testamentary instruments which purport or operate to create, declare, assign, limit or extinguish, whether in present or in future, any right, title or interest, whether vested or contingent, of the value of one hundred rupees and upwards, to or in immovable property;",
+      "49. Effect of non-registration of documents required to be registered.—No document required by section 17... to be registered shall— (a) affect any immovable property comprised therein...",
+      "50. Certain registered documents relating to land to take effect against unregistered documents.—(1) Every document of the kinds mentioned in clauses (a), (b), (c) and (d) of section 17, sub-section (1), and clauses (a) and (b) of section 18, shall, if duly registered, take effect as regards the property comprised therein, against every unregistered document relating to the same property, and not being a decree or order, whether such unregistered document be of the same nature as the registered document or not."
+    ],
+    "rationale": "A sale deed for immovable property valued over ₹100 is compulsorily registrable under Section 17(1)(b). As Priya's deed is unregistered, it does not affect the property under Section 49. Furthermore, Section 50(1) explicitly states that a duly registered document (Sameer's deed) will take effect against any unregistered document relating to the same property (Priya's deed).",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "REG1908_Q003",
+    "question": "A sale deed for a property was executed on March 1, 2023. The buyer presents it for registration on August 10, 2023, which is more than four months but less than eight months from the execution date. He claims the delay was due to an unavoidable family emergency. Can the Registrar accept the document for registration?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "23",
+      "25"
+    ],
+    "exact_section_texts": [
+      "23. Time for presenting documents.—Subject to the provisions contained in sections 24, 25 and 26, no document other than a will shall be accepted for registration unless presented for that purpose to the proper officer within four months from the date of its execution:",
+      "25. Provision where delay in presentation is unavoidable.—(1) If, owing to urgent necessity or unavoidable accident, any document executed... is not presented for registration till after the expiration of the time hereinbefore prescribed in that behalf, the Registrar, in cases where the delay in presentation does not exceed four months, may direct that, on payment of a fine not exceeding ten times the amount of the proper registration-fee, such document shall be accepted for registration."
+    ],
+    "rationale": "While Section 23 sets a four-month limit for presentation, Section 25(1) allows the Registrar to accept a document after this period, provided the delay does not exceed an additional four months. This is subject to the Registrar's satisfaction that the delay was due to 'urgent necessity or unavoidable accident' and upon payment of a prescribed fine. The decision rests on the Registrar's discretion.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "The final outcome depends on the Registrar's factual determination of whether the reason provided constitutes 'urgent necessity or unavoidable accident'."
+  },
+  {
+    "id": "REG1908_Q004",
+    "question": "Mr. Kapoor, a resident of Mumbai, owns a plot of land located entirely within the jurisdiction of the Pune sub-district. He executes a sale deed in Mumbai. For his convenience, can he present this sale deed for registration at the Sub-Registrar's office in Mumbai?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "28"
+    ],
+    "exact_section_texts": [
+      "28. Place for registering documents relating to land.—Save as in this Part otherwise provided, every document mentioned in section 17, sub-section (1), clauses (a), (b), (c) [, (d) and (e), section 17, sub-section (2), insofar as such document affects immovable property,] and section 18, clauses (a), (b) [(c) and (cc),] shall be presented for registration in the office of a Sub-Registrar within whose sub-district the whole or some portion of the property to which such document relates is situate."
+    ],
+    "rationale": "No. Section 28 mandates that documents relating to immovable property must be presented for registration at the office of the Sub-Registrar within whose sub-district the property is situated. Since the land is in Pune, the deed must be registered in Pune, regardless of where it was executed or where the owner resides.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "REG1908_Q005",
+    "question": "Anjali presents a lease deed for registration. The Sub-Registrar refuses to register it on the grounds that the property description is vague and does not comply with Section 21. The Sub-Registrar makes an order of refusal and records the reasons. What is Anjali's immediate legal remedy under this Act?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "71",
+      "72"
+    ],
+    "exact_section_texts": [
+      "71. Reasons for refusal to register to be recorded.—(1) Every Sub-Registrar refusing to register a document, except on the ground that the property to which it relates is not situate within his sub-district, shall make an order of refusal and record his reasons for such order in his Book No. 2...",
+      "72. Appeal to Registrar from orders of Sub-Registrar refusing registration on ground other than denial of execution.—(1) Except where the refusal is made on the ground of denial of execution, an appeal shall lie against an order of a Sub-Registrar refusing to admit a document to registration... to the Registrar to whom such Sub-Registrar is subordinate, if presented to such Registrar within thirty days from the date of the order; and the Registrar may reverse or alter such order."
+    ],
+    "rationale": "When a Sub-Registrar refuses registration for a reason other than denial of execution (such as an inadequate property description), the aggrieved party's remedy is to file an appeal. According to Section 72(1), Anjali can appeal to the Registrar of the district within thirty days of the Sub-Registrar's order of refusal.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "REG1908_Q006",
+    "question": "A sale deed is presented for registration. One of the executing parties, Mr. Verma, appears before the Sub-Registrar but denies having signed the document. Consequently, the Sub-Registrar refuses registration. What specific recourse does the person claiming under the document have?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "35",
+      "73"
+    ],
+    "exact_section_texts": [
+      "35. Procedure on admission and denial of execution respectively.— ... (3) (a) If any person by whom the document purports to be executed denies its execution... the registering officer shall refuse to register the document as to the person so denying...",
+      "73. Application to Registrar where Sub-Registrar refuses to register on ground of denial of execution.—(1) When a Sub-Registrar has refused to register a document on the ground that any person by whom it purports to be executed, or his representative or assign, denies its execution, any person claiming under such document... may, within thirty days after the making of the order of refusal, apply to the Registrar to whom such Sub-Registrar is subordinate in order to establish his right to have the document registered."
+    ],
+    "rationale": "When registration is refused due to denial of execution under Section 35(3)(a), the remedy is not a standard appeal. Section 73(1) provides a specific procedure where the claimant can apply to the district Registrar within thirty days to establish the fact of execution and their right to have the document registered.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "REG1908_Q007",
+    "question": "A person is bedridden due to a severe illness and cannot travel to the registration office to execute a power-of-attorney for the sale of his property. Does the Registration Act provide a way for this power-of-attorney to be authenticated without him personally attending the Sub-Registrar's office?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "33"
+    ],
+    "exact_section_texts": [
+      "33. Power-of-attorney recognisable for purposes of section 32.—(1) For the purposes of section 32, the following powers-of-attorney shall alone be recognized, namely:— ... Provided that the following persons shall not be required to attend at any registration-office or Court for the purpose of executing any such power-of-attorney as is mentioned in clauses (a) and (b) of this section, namely:— (i) persons who by reason of bodily infirmity are unable without risk or serious inconvenience so to attend; ... (2) In the case of every such person the Registrar or Sub-Registrar or Magistrate, as the case may be, if satisfied that the power-of-attorney has been voluntarily executed by the person purporting to be the principal, may attest the same without requiring his personal attendance at the office or Court aforesaid. (3) To obtain evidence as to the voluntary nature of the execution, the Registrar or Sub-Registrar or Magistrate may either himself go to the house of the person purporting to be the principal... and examine him, or issue a commission for his examination."
+    ],
+    "rationale": "Yes. The proviso to Section 33(1) exempts persons who cannot attend due to bodily infirmity from personal appearance for executing a power-of-attorney. Section 33(3) empowers the Registrar or Sub-Registrar to visit the person's house or issue a commission for his examination to verify the voluntary nature of the execution and then attest the document.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "The process is subject to the Registrar/Sub-Registrar being satisfied about the bodily infirmity and the voluntary execution of the document."
+  },
+  {
+    "id": "REG1908_Q008",
+    "question": "During an inquiry before a registering officer, a witness intentionally gives a false statement under oath regarding the identity of a person executing a document. What is the penalty for this act under the Registration Act, 1908?",
+    "act": "The Registration Act, 1908",
+    "sections_cited": [
+      "82"
+    ],
+    "exact_section_texts": [
+      "82. Penalty for making false statements, delivering false copies or translations, false personation, and abetment.—Whoever— (a) intentionally makes any false statement, whether on oath or not, and whether it has been recorded or not, before any officer acting in execution of this Act, in any proceeding or enquiry under this Act; ... shall be punishable with imprisonment for a term which may extend to seven years, or with fine, or with both."
+    ],
+    "rationale": "Section 82(a) of the Act makes it a punishable offense to intentionally make a false statement before a registering officer during any proceeding or inquiry. The penalty for such an act is severe, including imprisonment for up to seven years, a fine, or both.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  }
+]

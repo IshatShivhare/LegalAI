@@ -1,0 +1,145 @@
+[
+  {
+    "id": "ARB1996_Q001",
+    "question": "Two companies, 'Innovate Corp' and 'BuildIt Ltd', exchanged a series of emails to finalize a supply contract. In one email, Innovate Corp's director wrote, 'To avoid lengthy court battles, let's agree that any dispute arising from this supply agreement shall be resolved by a sole arbitrator in New Delhi.' BuildIt Ltd's director replied, 'We agree to the arbitration clause.' Does this email exchange constitute a valid arbitration agreement under the Act?",
+    "answer": "Yes, an arbitration agreement is considered to be in writing if it is contained in an exchange of letters, telex, telegrams, or other means of telecommunication, including electronic communication, which provide a record of the agreement. The email exchange between the two companies fulfills this requirement.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "7"
+    ],
+    "exact_section_texts": [
+      "Section 7(3): An arbitration agreement shall be in writing.",
+      "Section 7(4): An arbitration agreement is in writing if it is contained in— (b) an exchange of letters, telex, telegrams or other means of telecommunication [including communication through electronic means] which provide a record of the agreement;"
+    ],
+    "rationale": "Section 7(3) requires an arbitration agreement to be in writing. Section 7(4)(b) clarifies that an exchange of electronic communications, such as emails, that provides a record of the agreement satisfies this writing requirement.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ARB1996_Q002",
+    "question": "A software development agreement between 'CodeCrafters Inc.' and 'Client Solutions' contains a clause for arbitration of all disputes. A dispute over payment arose, and Client Solutions filed a civil suit against CodeCrafters Inc. What is the latest point in the court proceeding by which CodeCrafters Inc. can request the court to refer the matter to arbitration?",
+    "answer": "CodeCrafters Inc. must apply to the judicial authority (the court) to refer the parties to arbitration not later than the date of submitting its first statement on the substance of the dispute. If it fails to do so by this deadline, it may lose its right to have the matter referred to arbitration.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "8"
+    ],
+    "exact_section_texts": [
+      "Section 8(1): A judicial authority, before which an action is brought in a matter which is the subject of an arbitration agreement shall, if a party to the arbitration agreement or any person claiming through or under him, so applies not later than the date of submitting his first statement on the substance of the dispute, then, notwithstanding any judgment, decree or order of the Supreme Court or any Court, refer the parties to arbitration unless it finds that prima facie no valid arbitration agreement exists."
+    ],
+    "rationale": "Section 8(1) explicitly sets the deadline for applying for a reference to arbitration as 'not later than the date of submitting his first statement on the substance of the dispute'. This is the first substantive pleading, such as a written statement or defence.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ARB1996_Q003",
+    "question": "A dispute arose between two Indian companies over a shipment of perishable goods. The contract has an arbitration clause. Before the arbitral tribunal could be constituted, one party discovered that the other was not storing the goods at the required temperature, risking their complete spoilage. Can the aggrieved party approach a court for an urgent order to ensure proper storage of the goods?",
+    "answer": "Yes, a party may, before the commencement of arbitral proceedings, apply to a Court for an interim measure of protection for the preservation of the goods which are the subject-matter of the arbitration agreement. If the Court grants such an order, the arbitral proceedings must be commenced within ninety days from the date of the order.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "9"
+    ],
+    "exact_section_texts": [
+      "Section 9(1): A party may, before or during arbitral proceedings or at any time after the making of the arbitral award but before it is enforced in accordance with section 36, apply to a court— (ii) for an interim measure of protection in respect of any of the following matters, namely:— (a) the preservation, interim custody or sale of any goods which are the subject-matter of the arbitration agreement;",
+      "Section 9(2): Where, before the commencement of the arbitral proceedings, a Court passes an order for any interim measure of protection under sub-section (1), the arbitral proceedings shall be commenced within a period of ninety days from the date of such order or within such further time as the Court may determine."
+    ],
+    "rationale": "Section 9(1)(ii)(a) expressly empowers a court to grant interim measures for the preservation of goods that are the subject of an arbitration agreement, even before the arbitration has formally commenced. Section 9(2) imposes a timeline to initiate arbitration after securing such a pre-arbitral interim order.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ARB1996_Q004",
+    "question": "In an arbitration between 'Alpha Corp' and 'Beta LLC', the parties must appoint a three-member tribunal. Alpha Corp appoints its arbitrator. Beta LLC receives a formal request from Alpha Corp to appoint its arbitrator but fails to do so within 30 days. What recourse does Alpha Corp have?",
+    "answer": "Alpha Corp may request the High Court (or the Supreme Court in an international commercial arbitration) or any person or institution designated by such Court to make the appointment of the second arbitrator on behalf of Beta LLC.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "11"
+    ],
+    "exact_section_texts": [
+      "Section 11(3): Failing any agreement referred to in sub-section (2), in an arbitration with three arbitrators, each party shall appoint one arbitrator, and the two appointed arbitrators shall appoint the third arbitrator who shall act as the presiding arbitrator.",
+      "Section 11(4): If the appointment procedure in sub-section (3) applies and— (a) a party fails to appoint an arbitrator within thirty days from the receipt of a request to do so from the other party;... the appointment shall be made, upon request of a party, by [the Supreme Court or, as the case may be, the High Court or any person or institution designated by such Court];"
+    ],
+    "rationale": "Section 11(4)(a) provides a specific remedy for a party when the opposing party fails to appoint its arbitrator within the stipulated thirty-day period under the default procedure outlined in Section 11(3). The remedy is to request the appropriate court to make the appointment.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ARB1996_Q005",
+    "question": "A person is approached to be an arbitrator in a dispute. He realizes that his brother is a director in one of the corporate parties to the dispute. According to the Act, does this relationship create justifiable doubts about his impartiality and require disclosure?",
+    "answer": "Yes. The grounds listed in the Fifth Schedule are to be used as a guide to determine whether circumstances exist which give rise to justifiable doubts as to an arbitrator's independence or impartiality. The Fifth Schedule, under item 9, specifies that having a close family relationship with a person in the management of one of the parties constitutes such a ground. A brother is considered a 'close family member' per Explanation 1 of the schedule.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "12",
+      "The Fifth Schedule"
+    ],
+    "exact_section_texts": [
+      "Section 12(1): When a person is approached in connection with his possible appointment as an arbitrator, he shall disclose in writing any circumstances,— (a) such as the existence either direct or indirect, of any past or present relationship with or interest in any of the parties or in relation to the subject-matter in dispute, whether financial, business, professional or other kind, which is likely to give rise to justifiable doubts as to his independence or impartiality;",
+      "Explanation 1.—The grounds stated in the Fifth Schedule shall guide in determining whether circumstances exist which give rise to justifiable doubts as to the independence or impartiality of an arbitrator.",
+      "The Fifth Schedule, Item 9: The arbitrator has a close family relationship with one of the parties and in the case of companies with the persons in the management and controlling the company.",
+      "The Fifth Schedule, Explanation 1.—The term “close family member” refers to a spouse, sibling, child, parent or life partner."
+    ],
+    "rationale": "Section 12(1) read with Explanation 1 and Item 9 of the Fifth Schedule directly addresses this scenario. A 'sibling' is a close family member, and a director is part of the management. This relationship falls squarely within the specified grounds that give rise to justifiable doubts about impartiality and must be disclosed.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": false,
+    "notes": ""
+  },
+  {
+    "id": "ARB1996_Q006",
+    "question": "During a domestic arbitration, the claimant fails to submit their statement of claim within the time period determined by the arbitral tribunal, without providing any valid reason. What action must the arbitral tribunal take?",
+    "answer": "Unless the parties have agreed otherwise, if the claimant fails to communicate his statement of claim in accordance with Section 23(1) without showing sufficient cause, the arbitral tribunal is required to terminate the proceedings.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "25"
+    ],
+    "exact_section_texts": [
+      "Section 25: Default of a party.—Unless otherwise agreed by the parties, where, without showing sufficient cause,— (a) the claimant fails to communicate his statement of claim in accordance with sub-section (1) of section 23, the arbitral tribunal shall terminate the proceedings;"
+    ],
+    "rationale": "Section 25(a) provides a clear and mandatory directive to the arbitral tribunal. In the event of a claimant's default in filing the statement of claim without sufficient cause, the tribunal's prescribed course of action is to terminate the proceedings.",
+    "confidence": "high",
+    "difficulty": "basic",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed to determine if the claimant has shown 'sufficient cause' for the delay, which is a factual assessment."
+  },
+  {
+    "id": "ARB1996_Q007",
+    "question": "An arbitral award was passed on January 1, 2023, and received by a company on January 5, 2023. The company wants to challenge the award in court. What is the absolute latest date by which it can file an application to set aside the award, assuming it can prove it was prevented by a sufficient cause from applying earlier?",
+    "answer": "The company must file the application for setting aside the award within three months from January 5, 2023 (the date of receipt). If the court is satisfied that the company was prevented by sufficient cause from making the application within that period, it may entertain the application within a further period of thirty days, but not thereafter. Therefore, the absolute deadline is three months plus an additional thirty days from the date of receipt of the award.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "34"
+    ],
+    "exact_section_texts": [
+      "Section 34(3): An application for setting aside may not be made after three months have elapsed from the date on which the party making that application had received the arbitral award or, if a request had been made under section 33, from the date on which that request had been disposed of by the arbitral tribunal: Provided that if the Court is satisfied that the applicant was prevented by sufficient cause from making the application within the said period of three months it may entertain the application within a further period of thirty days, but not thereafter."
+    ],
+    "rationale": "Section 34(3) establishes a primary limitation period of three months to challenge an award. The proviso allows for a discretionary extension of another thirty days if 'sufficient cause' is shown, but explicitly states 'but not thereafter', making this the final, non-extendable deadline.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication is needed for the court to determine if the applicant was 'prevented by sufficient cause', which is a factual and discretionary finding."
+  },
+  {
+    "id": "ARB1996_Q008",
+    "question": "An arbitral award directs a party to pay a sum of money but is silent on the issue of post-award interest. Is the winning party entitled to any interest on the awarded amount from the date of the award to the date of payment?",
+    "answer": "Yes. Unless the arbitral award directs otherwise, a sum directed to be paid by an award will carry interest at a rate two per cent higher than the current rate of interest prevalent on the date of the award, from the date of the award to the date of payment.",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "sections_cited": [
+      "31"
+    ],
+    "exact_section_texts": [
+      "Section 31(7)(b): A sum directed to be paid by an arbitral award shall, unless the award otherwise directs, carry interest at the rate of two per cent. higher than the current rate of interest prevalent on the date of award, from the date of award to the date of payment."
+    ],
+    "rationale": "Section 31(7)(b) acts as a default provision. If the award itself does not specify the post-award interest, this clause automatically applies, mandating the payment of interest at a statutorily determined rate.",
+    "confidence": "high",
+    "difficulty": "intermediate",
+    "adjudication_needed": true,
+    "notes": "Adjudication would be needed to determine the 'current rate of interest' prevalent on the date of the award, which is a question of fact."
+  }
+]
