@@ -6,6 +6,7 @@ VERIFIED = "data/processed/verifier"
 PARAPHRASED = "data/processed/paraphraser"
 SCENARIO_FOLDER = "data/processed/scenario-based"
 GROUNDING_FOLDER = "data/processed/grounding"
+MULTIHOP_FOLDER = "data/processed/multi-hop"
 
 OUTPUT_FOLDER = "data/dataset"
 
@@ -14,7 +15,8 @@ print("1. Foundation JSONL")
 print("2. Paraphrased JSONL")
 print("3. Scenario-based JSON")
 print("4. Grounding JSON")
-choice = input("Enter choice (1/2/3/4): ").strip()
+print("5. Multi-hop JSON")
+choice = input("Enter choice (1/2/3/4/5): ").strip()
 
 # Ask only for output filename
 filename = input("Enter the output filename (with .json): ").strip()
@@ -22,7 +24,7 @@ output_file = os.path.join(OUTPUT_FOLDER, filename)
 
 combined_data = []
 
-if choice == "1":
+if choice == "1":  # Foundation JSONL
     for filename in os.listdir(VERIFIED):
         if filename.endswith(".jsonl"):
             act_name = os.path.splitext(filename)[0]  # act name from filename
@@ -41,10 +43,10 @@ if choice == "1":
                     except json.JSONDecodeError as e:
                         print(f"Skipping line in {filename} (invalid JSONL): {e}")
 
-elif choice == "2":
+elif choice == "2":  # Paraphrased JSONL
     for filename in os.listdir(PARAPHRASED):
         if filename.endswith(".jsonl"):
-            act_name = os.path.splitext(filename)[0]  # act name from filename
+            act_name = os.path.splitext(filename)[0]
             file_path = os.path.join(PARAPHRASED, filename)
             with open(file_path, "r", encoding="utf-8") as f:
                 for line in f:
@@ -60,7 +62,7 @@ elif choice == "2":
                     except json.JSONDecodeError as e:
                         print(f"Skipping line in {filename} (invalid JSONL): {e}")
 
-elif choice == "3":
+elif choice == "3":  # Scenario-based JSON
     for filename in os.listdir(SCENARIO_FOLDER):
         if filename.endswith(".json"):
             file_path = os.path.join(SCENARIO_FOLDER, filename)
@@ -79,7 +81,7 @@ elif choice == "3":
                 except json.JSONDecodeError as e:
                     print(f"Skipping {filename} (invalid JSON): {e}")
 
-elif choice == "4":
+elif choice == "4":  # Grounding JSON
     for filename in os.listdir(GROUNDING_FOLDER):
         if filename.endswith(".json"):
             file_path = os.path.join(GROUNDING_FOLDER, filename)
@@ -97,6 +99,27 @@ elif choice == "4":
                             "notes": entry.get("notes", "")
                         }
                         combined_data.append(extracted)
+                except json.JSONDecodeError as e:
+                    print(f"Skipping {filename} (invalid JSON): {e}")
+
+elif choice == "5":  # Multi-hop JSON
+    for filename in os.listdir(MULTIHOP_FOLDER):
+        if filename.endswith(".json"):
+            file_path = os.path.join(MULTIHOP_FOLDER, filename)
+            with open(file_path, "r", encoding="utf-8") as f:
+                try:
+                    json_data = json.load(f)
+                    if isinstance(json_data, list):
+                        for item in json_data:
+                            question = item.get("question")
+                            thinking = item.get("thinking_process")
+                            final_answer = item.get("final_answer")
+                            if question and thinking and final_answer:
+                                combined_data.append({
+                                    "question": question,
+                                    "thinking_process": thinking,
+                                    "final_answer": final_answer
+                                })
                 except json.JSONDecodeError as e:
                     print(f"Skipping {filename} (invalid JSON): {e}")
 

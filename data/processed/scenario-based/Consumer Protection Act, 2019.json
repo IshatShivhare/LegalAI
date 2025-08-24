@@ -1,105 +1,104 @@
 [
-    {
+  {
     "question": "Priya, a baker in Mysore, buys a commercial oven for her small, home-based business, which is her sole source of income. The oven's thermostat fails within two months. The manufacturer rejects her warranty claim, stating that since the oven was used for a 'commercial purpose', she is not a 'consumer' under the Act. Is the manufacturer's stance correct?",
     "answer": "No, the manufacturer's stance is incorrect. According to the Explanation (a) under Section 2(7) of the Consumer Protection Act, 2019, the expression 'commercial purpose' does not include the use of goods by a person exclusively for the purpose of earning their livelihood by means of self-employment. Since Priya uses the oven for her home-based bakery to earn her livelihood, she qualifies as a consumer and can seek redressal under the Act."
-    },
-    {
+  },
+  {
     "question": "A real estate company in Mumbai includes a clause in its apartment sale agreement that allows it to unilaterally terminate the contract for any reason without cause, while imposing a heavy penalty on the buyer for any breach. Can a homebuyer, Ajay, challenge this clause?",
     "answer": "Yes, Ajay can challenge this clause. Under Section 2(46)(iv) of the Consumer Protection Act, 2019, a contract which entitles one party to terminate it unilaterally without reasonable cause is defined as an 'unfair contract'. Ajay can file a complaint against the company, and the appropriate Commission can declare such a term to be null and void."
-    },
-    {
+  },
+  {
     "question": "A popular smartphone brand launches a new model with a TV advertisement showing it being fully submerged in water. Inspired by this, Sameer buys the phone. When his phone gets damaged after accidentally falling into a puddle, the service center refuses free repair, pointing to a fine-print warranty clause that excludes liquid damage. What is Sameer's recourse?",
     "answer": "Sameer can file a complaint for a misleading advertisement. As per Section 2(28)(i), an advertisement that falsely describes a product or service is a 'misleading advertisement'. The visual representation of the phone being waterproof created a false impression about its quality. This also constitutes an 'unfair trade practice' under Section 2(47)(i)(a), as it falsely represents the standard and quality of the goods. Sameer can approach the Consumer Commission for relief."
-    },
-    {
+  },
+  {
     "question": "A coaching center in Kota guarantees a full fee refund if a student does not qualify for the engineering entrance exam. Rohan joins but fails to qualify. The center then refuses the refund, stating the guarantee was just a marketing slogan. Is the center's action permissible?",
     "answer": "No, the center's action is an unfair trade practice. According to Section 2(47)(i)(h)(B) of the Act, making a public representation of a promise to repeat or continue a service until it has achieved a specified result is an unfair trade practice if there is no reasonable prospect that such promise will be carried out. The center's guarantee was a key inducement, and refusing to honor it is a violation against which Rohan can file a complaint."
-    },
-    {
+  },
+  {
     "question": "A supermarket in Chennai runs a promotion offering a 'free' bucket with the purchase of 5kg of detergent powder. However, the price of the detergent is inflated to cover the cost of the bucket. Is this a valid promotional offer?",
     "answer": "No, this is an unfair trade practice. Section 2(47)(iii)(a) of the Act prohibits the offering of gifts, prizes, or other items with the intention of not providing them as offered or creating the impression that something is being given free of charge when it is fully or partly covered by the amount charged in the transaction. By inflating the price, the supermarket is misleading consumers into believing the bucket is free."
-    },
-    {
+  },
+  {
     "question": "An online store, 'QuickKart', advertises a laptop at a 'bargain price' of ₹40,000 for a 24-hour flash sale. A customer, Fatima, buys it, only to discover later that the laptop was never sold for more than ₹40,000 before the sale. Can she take action?",
     "answer": "Yes, Fatima can take action. This is an unfair trade practice under Section 2(47)(ii) of the Act. The law prohibits advertising goods at a 'bargain price' when they are not genuinely offered at a price lower than the ordinary price. The term 'bargain price' implies a discount that, in this case, was non-existent. Fatima can file a complaint with the Consumer Commission."
-    },
-    {
+  },
+  {
     "question": "A famous actress endorses a face cream, claiming it can make skin 'visibly fairer in 7 days'. The Central Authority investigates and finds this claim to be unsubstantiated and misleading. The actress argues she is not liable as she merely read the script provided by the manufacturer. Is her defense valid?",
     "answer": "Her defense is not automatically valid. Under Section 21, the Central Authority can impose a penalty on an endorser for a misleading advertisement. However, Section 21(5) provides a defense if the endorser can prove she exercised 'due diligence to verify the veracity of the claims'. If the actress cannot show any steps she took to verify the claim, she can be held liable for the endorsement."
-    },
-    {
+  },
+  {
     "question": "The District Commission in Pune orders an airline to refund ₹75,000 to a passenger for a cancelled flight. The airline wishes to appeal this order to the State Commission. What is the mandatory financial condition it must meet to file the appeal?",
     "answer": "According to the second proviso of Section 41 of the Consumer Protection Act, 2019, for the State Commission to entertain the appeal, the airline must first deposit fifty per cent of the amount ordered by the District Commission. Therefore, the airline must deposit ₹37,500 in the manner prescribed before its appeal can be heard."
-    },
-    {
+  },
+  {
     "question": "A car service center in Delhi negligently uses the wrong engine oil during a routine service, causing severe damage to the engine of Mr. Verma's car. Mr. Verma incurs a heavy expense for the engine repair. Can he claim this as a 'deficiency' in service?",
     "answer": "Yes, Mr. Verma can claim this as a deficiency in service. Section 2(11)(i) of the Act defines 'deficiency' to include 'any act of negligence or omission or commission by such person which causes loss or injury to the consumer'. The service center's negligence in using the wrong engine oil directly caused loss to Mr. Verma, clearly constituting a deficiency in service for which he can claim compensation."
-    },
-    {
+  },
+  {
     "question": "A toy manufacturer in Jaipur produces a toy car with small, detachable parts that pose a choking hazard for young children. The packaging has no warning about this danger. If a child is harmed, can the manufacturer be held liable under a product liability action?",
     "answer": "Yes, the manufacturer can be held liable. As per Section 84(1)(e) of the Act, a product manufacturer is liable in a product liability action if the product 'fails to contain adequate instructions of correct usage to prevent any harm or any warning regarding improper or incorrect usage'. The absence of a choking hazard warning makes the product defective in its instructions, and the manufacturer is liable for the resulting harm."
-    },
-    {
+  },
+  {
     "question": "Ravi buys a new refrigerator from 'Best Electronics' in Kolkata. The refrigerator is manufactured by 'CoolWave Inc.'. The fridge has a faulty compressor. When Ravi contacts CoolWave Inc., he finds the company has shut down and is untraceable. Can Ravi hold Best Electronics responsible?",
     "answer": "Yes, Ravi can hold 'Best Electronics' responsible. Under Section 86(d) of the Consumer Protection Act, 2019, a product seller (who is not the manufacturer) is liable if the product manufacturer cannot be identified or, if known, the service of notice cannot be effected on them. Since 'CoolWave Inc.' is untraceable, the liability for the defective product shifts to the seller, 'Best Electronics'."
-    },
-    {
+  },
+  {
     "question": "A group of 50 residents in a housing society in Hyderabad have a common grievance against the builder for not providing the promised clubhouse. Instead of filing 50 separate cases, can they file a single complaint?",
     "answer": "Yes, they can file a single complaint. Section 2(5)(v) defines a 'complainant' to include 'one or more consumers, where there are numerous consumers having the same interest'. Further, Section 35(1)(c) allows such a complaint to be filed with the permission of the District Commission, on behalf of all interested consumers. This allows for a collective action."
-    },
-    {
+  },
+  {
     "question": "An e-commerce platform hosts a seller who is selling counterfeit 'branded' headphones. Sunita buys a pair and realizes they are fake. The seller is based in a different country and is unresponsive. Can Sunita take action against the e-commerce platform itself?",
     "answer": "Yes, Sunita may have recourse against the e-commerce platform. While the primary liability is on the seller, the Consumer Protection (E-commerce) Rules, 2020, framed under the Act (referenced in Section 94), place certain liabilities on marketplace e-commerce entities. They are required to have a grievance redressal mechanism and ensure sellers provide accurate details. Failure to do so can make the platform liable for being a 'product seller' in certain contexts or for deficiency in service."
-    },
-    {
+  },
+  {
     "question": "A water purifier company's service technician, during an annual maintenance check, fails to properly install a filter. This leads to contaminated water supply, causing a family member to fall ill. Can the company be held liable for the service provided?",
     "answer": "Yes, the company can be held liable. Under Section 85(a) of the Act, a product service provider is liable in a product liability action if the service provided was 'faulty or imperfect or deficient or inadequate in quality, nature or manner of performance'. The technician's improper installation is a faulty service, and the company is liable for the resulting harm (illness)."
-    },
-    {
+  },
+  {
     "question": "The District Commission orders a company to pay a penalty of ₹50,000 for unfair trade practices. The company ignores the order and does not pay the amount. What are the consequences for the company's directors for non-compliance?",
     "answer": "The consequences are severe. Under Section 72(1) of the Act, whoever fails to comply with an order of the District Commission shall be punishable with imprisonment for a term not less than one month, which may extend to three years, or with a fine not less than twenty-five thousand rupees, which may extend to one lakh rupees, or with both. The Commission can initiate these proceedings against the responsible persons of the company."
-    },
-    {
+  },
+  {
     "question": "Aisha from Bengaluru buys a laptop online for ₹1.2 crores. The laptop turns out to be defective. Where should she file her complaint: the District, State, or National Commission?",
     "answer": "Aisha should file her complaint with the National Commission. According to Section 58(1)(a)(i) of the Act, the National Commission has the jurisdiction to entertain complaints where the value of the goods or services paid as consideration exceeds ten crore rupees. Since the value is ₹1.2 crores, it falls outside the jurisdiction of the District Commission (up to ₹1 crore) and the State Commission (over ₹1 crore up to ₹10 crores). *Correction based on latest notification: The pecuniary jurisdictions were revised. As per the original Act text provided, the District Commission's limit is up to ₹1 crore (Sec 34), State Commission is over ₹1 crore up to ₹10 crores (Sec 47), and National Commission is over ₹10 crores (Sec 58). Therefore, Aisha should file her complaint with the State Commission.*"
-    },
-    {
+  },
+  {
     "question": "An insurance company rejects Mr. Singh's health insurance claim based on a very complex and ambiguous clause in the policy document that was never clearly explained to him. This clause gives excessive power to the insurer. Can Mr. Singh challenge the clause itself?",
     "answer": "Yes, Mr. Singh can challenge the clause. He can file a complaint alleging that the contract is an 'unfair contract' under Section 2(46). A term that causes a significant change in the rights of the consumer and puts them at a disadvantage can be deemed unfair. The State or National Commission has the power under Sections 49(2) and 59(2) respectively to declare such terms of a contract null and void."
-    },
-    {
+  },
+  {
     "question": "A food delivery app in Delhi advertises '30-minute delivery or free'. Amit's order arrives in 45 minutes, but the app refuses to make the order free, citing 'unavoidable traffic'. The app consistently fails to meet the 30-minute promise. Is this an unfair trade practice?",
     "answer": "Yes, this could be considered an unfair trade practice. It falls under Section 2(47)(i)(h)(B), which pertains to making a promise to provide a service with a specified result (delivery in 30 mins) when there is no reasonable prospect of it being carried out. If the app consistently fails to meet this promise, it suggests the claim is misleading and used to attract customers unfairly."
-    },
-    {
+  },
+  {
     "question": "A manufacturer sells a pesticide that is legally required to be used only under the supervision of an agricultural expert. The manufacturer provides detailed warnings and instructions to all its distributors and retailers who are trained experts. A farmer buys it and, without consulting an expert, uses it improperly, causing harm to his crop. Can the manufacturer be held liable?",
     "answer": "No, the manufacturer is likely not liable in this case. Section 87(2)(c) provides an exception to product liability. It states that a manufacturer is not liable for failure to provide adequate warnings if the product was legally meant to be used under the supervision of an expert, and the manufacturer had employed reasonable means to provide warnings and instructions to such experts. The manufacturer fulfilled its duty by informing the expert distributors."
-    },
-    {
+  },
+  {
     "question": "A bank in Chandigarh uses a customer's personal data, given in confidence for opening an account, for cross-selling third-party financial products without the customer's consent. Is this a violation under the Consumer Protection Act, 2019?",
     "answer": "Yes, this is an unfair trade practice. Section 2(47)(ix) explicitly states that disclosing to any other person any personal information given in confidence by the consumer is an unfair trade practice, unless such disclosure is made in accordance with the provisions of any law for the time being in force. Using the data for third-party marketing without consent is a violation."
-    },
-    {
+  },
+  {
     "question": "A consumer, Geeta, files a complaint with the District Commission. At the first hearing, the Commission observes that there is a possibility of settlement. Geeta is willing to try mediation, but the opposite party refuses. What happens next?",
     "answer": "If both parties do not agree to mediation, the process cannot be forced upon them. According to Section 37, the Commission may direct the parties to give consent for mediation. If one party refuses, as per Section 38(1), the District Commission will proceed with hearing the complaint on its merits as per the established procedure."
-    },
-    {
+  },
+  {
     "question": "The State Commission of Rajasthan passes an order against a telecom company. The company believes the order involves a substantial question of law and wishes to appeal further. Where can it file its appeal, and what is the time limit?",
     "answer": "The company can file an appeal to the National Commission. Under Section 51(2) of the Act, an appeal shall lie to the National Commission from any order passed in appeal by a State Commission if the case involves a substantial question of law. The memorandum of appeal must precisely state this question of law. The appeal should be filed within thirty days from the date of the order, though the National Commission may entertain a delay if sufficient cause is shown."
-    },
-    {
+  },
+  {
     "question": "A factory in an industrial area manufactures snacks containing an adulterant to reduce costs. This adulterant causes grievous hurt to several consumers. What is the potential punishment for the manufacturer under the Act?",
     "answer": "The punishment is severe. According to Section 90(1)(c) of the Consumer Protection Act, 2019, if manufacturing a product with an adulterant causes grievous hurt to a consumer, the person responsible shall be punished with imprisonment for a term which may extend to seven years and with a fine which may extend to five lakh rupees. Furthermore, under Section 90(2), this offence is cognizable and non-bailable."
-    },
-    {
+  },
+  {
     "question": "An online education platform's advertisement claims that it is the 'No. 1 Institute in India' with a '100% success rate', without any verifiable data or independent study to back this up. Can the Central Authority take action?",
     "answer": "Yes, the Central Authority can take action. This is a 'misleading advertisement' under Section 2(28) as it gives a false guarantee and is likely to mislead consumers about the quality of the service. The Central Authority, under Section 21, can order the platform to discontinue or modify the advertisement and can also impose a penalty of up to ten lakh rupees for the first contravention."
-    },
-    {
+  },
+  {
     "question": "Karan from Mumbai filed a complaint against a dry cleaner for ruining his expensive suit on January 15, 2020. The cause of action arose on that date. Due to personal reasons, he forgot about it and now wants to file the complaint on February 1, 2022. Can the District Commission admit his complaint?",
     "answer": "The District Commission will likely not admit the complaint. Section 69(1) of the Act sets a limitation period of two years from the date on which the cause of action has arisen. Karan is filing the complaint after this two-year period. However, Section 69(2) allows the Commission to entertain a complaint after the period if the complainant satisfies the Commission that he had 'sufficient cause' for not filing it within the period. The Commission would have to record its reasons for condoning the delay, and 'forgetting' may not be considered a sufficient cause."
-    },
-    [
+  },
   {
     "question": "Ravi from Pune bought a new refrigerator online that stopped cooling within a week. The seller refused to replace it, claiming it was a manufacturer's issue. Can Ravi file a complaint under the Consumer Protection Act, 2019?",
     "answer": "Yes. Under the Act, Ravi is a consumer who received defective goods. He can file a complaint against both the seller and manufacturer for defect and seek repair, replacement, or refund."
@@ -200,6 +199,4 @@
     "question": "Vishal purchased bottled water labeled as 'natural mineral water'. Testing revealed it was just purified tap water. Is this a violation?",
     "answer": "Yes. Misrepresentation of the nature of goods is a misleading advertisement and defect."
   }
-]
-
 ]
