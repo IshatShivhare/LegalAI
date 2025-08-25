@@ -7,6 +7,7 @@ PARAPHRASED = "data/processed/paraphraser"
 SCENARIO_FOLDER = "data/processed/scenario-based"
 GROUNDING_FOLDER = "data/processed/grounding"
 MULTIHOP_FOLDER = "data/processed/multi-hop"
+CROSS_ACT_FOLDER = "data/processed/cross-acts"
 
 OUTPUT_FOLDER = "data/dataset"
 
@@ -16,7 +17,8 @@ print("2. Paraphrased JSONL")
 print("3. Scenario-based JSON")
 print("4. Grounding JSON")
 print("5. Multi-hop JSON")
-choice = input("Enter choice (1/2/3/4/5): ").strip()
+print("6. Cross-act JSON")
+choice = input("Enter choice (1/2/3/4/5/6): ").strip()
 
 # Ask only for output filename
 filename = input("Enter the output filename (with .json): ").strip()
@@ -106,6 +108,27 @@ elif choice == "5":  # Multi-hop JSON
     for filename in os.listdir(MULTIHOP_FOLDER):
         if filename.endswith(".json"):
             file_path = os.path.join(MULTIHOP_FOLDER, filename)
+            with open(file_path, "r", encoding="utf-8") as f:
+                try:
+                    json_data = json.load(f)
+                    if isinstance(json_data, list):
+                        for item in json_data:
+                            question = item.get("question")
+                            thinking = item.get("thinking_process")
+                            final_answer = item.get("final_answer")
+                            if question and thinking and final_answer:
+                                combined_data.append({
+                                    "question": question,
+                                    "thinking_process": thinking,
+                                    "final_answer": final_answer
+                                })
+                except json.JSONDecodeError as e:
+                    print(f"Skipping {filename} (invalid JSON): {e}")
+
+elif choice == "6":  # Multi-hop JSON
+    for filename in os.listdir(CROSS_ACT_FOLDER):
+        if filename.endswith(".json"):
+            file_path = os.path.join(CROSS_ACT_FOLDER, filename)
             with open(file_path, "r", encoding="utf-8") as f:
                 try:
                     json_data = json.load(f)
