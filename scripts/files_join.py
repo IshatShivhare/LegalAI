@@ -8,6 +8,7 @@ SCENARIO_FOLDER = "data/processed/scenario-based"
 GROUNDING_FOLDER = "data/processed/grounding"
 MULTIHOP_FOLDER = "data/processed/multi-hop"
 CROSS_ACT_FOLDER = "data/processed/cross-acts"
+OUTOFCONTEXT_FOLDER = "data/processed/out-of-context"
 
 OUTPUT_FOLDER = "data/dataset"
 
@@ -18,7 +19,8 @@ print("3. Scenario-based JSON")
 print("4. Grounding JSON")
 print("5. Multi-hop JSON")
 print("6. Cross-act JSON")
-choice = input("Enter choice (1/2/3/4/5/6): ").strip()
+print("7. Out-of-Context JSON")
+choice = input("Enter choice (1/2/3/4/5/6/7): ").strip()
 
 # Ask only for output filename
 filename = input("Enter the output filename (with .json): ").strip()
@@ -142,6 +144,25 @@ elif choice == "6":  # Multi-hop JSON
                                     "question": question,
                                     "thinking_process": thinking,
                                     "final_answer": final_answer
+                                })
+                except json.JSONDecodeError as e:
+                    print(f"Skipping {filename} (invalid JSON): {e}")
+
+elif choice == "7":  # Scenario-based JSON
+    for filename in os.listdir(OUTOFCONTEXT_FOLDER):
+        if filename.endswith(".json"):
+            file_path = os.path.join(OUTOFCONTEXT_FOLDER, filename)
+            with open(file_path, "r", encoding="utf-8") as f:
+                try:
+                    json_data = json.load(f)
+                    if isinstance(json_data, list):
+                        for item in json_data:
+                            question = item.get("question")
+                            answer = item.get("answer")
+                            if question and answer:
+                                combined_data.append({
+                                    "question": question,
+                                    "answer": answer
                                 })
                 except json.JSONDecodeError as e:
                     print(f"Skipping {filename} (invalid JSON): {e}")
