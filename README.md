@@ -151,6 +151,27 @@ cd fine_tuning
 python scripts/train.py --config configs/default_config.yaml
 ```
 
+### Manual Text Cleaning
+Use the helper script for manual cleaning:
+```bash
+python scripts/text_cleaner.py
+```
+
+### Dataset Conversion for Fine-tuning
+Convert processed datasets to training format with vector DB context retrieval:
+```bash
+python main.py --convert-dataset
+```
+
+This command:
+- Processes all JSON files in `data/dataset/`
+- Retrieves relevant context from the vector database
+- Formats data for fine-tuning with proper prompt/response structure
+- Splits data into training and validation sets
+- Saves as JSONL files in `fine_tuning/data/`
+
+**Note**: The `--convert-dataset` command handles import issues automatically and is the recommended way to run dataset conversion.
+
 ## 📊 Data Flow
 
 ```
@@ -237,6 +258,21 @@ Use the helper script for manual cleaning:
 ```bash
 python scripts/text_cleaner.py
 ```
+
+### Dataset Conversion for Fine-tuning
+Convert processed datasets to training format with vector DB context retrieval:
+```bash
+python main.py --convert-dataset
+```
+
+This command:
+- Processes all JSON files in `data/dataset/`
+- Retrieves relevant context from the vector database
+- Formats data for fine-tuning with proper prompt/response structure
+- Splits data into training and validation sets
+- Saves as JSONL files in `fine_tuning/data/`
+
+**Note**: The `--convert-dataset` command handles import issues automatically and is the recommended way to run dataset conversion.
 
 ## 📈 Performance Tips
 

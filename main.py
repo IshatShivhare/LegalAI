@@ -27,6 +27,62 @@ def get_law_files(data_dir: str = None) -> list:
     
     return law_files
 
+def run_dataset_conversion():
+    """Run the dataset conversion script with proper path setup"""
+    try:
+        # Add the project root to Python path to resolve imports
+        project_root = Path(__file__).parent
+        sys.path.insert(0, str(project_root))
+        
+        # Now import and run the conversion
+        from fine_tuning.scripts.convert_dataset import load_and_convert
+        from fine_tuning.configs.settings import get_dataset_paths
+        from sklearn.model_selection import train_test_split
+        import json
+        
+        print("🚀 Starting dataset conversion with vector DB context retrieval...")
+        
+        # Get configuration
+        dataset_paths = get_dataset_paths()
+        
+        # Ensure output directory exists
+        dataset_paths["output_dir"].mkdir(parents=True, exist_ok=True)
+        
+        all_data = load_and_convert()
+
+        print(f"\n📊 Total examples processed: {len(all_data)}")
+
+        # Train/val split using configuration
+        test_split_ratio = 0.1
+        random_seed = 42
+        
+        train_data, val_data = train_test_split(
+            all_data, 
+            test_size=test_split_ratio, 
+            random_state=random_seed
+        )
+
+        # Save to JSONL
+        with open(dataset_paths["train_file"], "w", encoding="utf-8") as f:
+            for item in train_data:
+                f.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+        with open(dataset_paths["val_file"], "w", encoding="utf-8") as f:
+            for item in val_data:
+                f.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+        print(f"✅ Saved {len(train_data)} training samples to {dataset_paths['train_file']}")
+        print(f"✅ Saved {len(val_data)} validation samples to {dataset_paths['val_file']}")
+        print(f"📁 Output directory: {dataset_paths['output_dir']}")
+        
+        return True
+        
+    except Exception as e:
+        print(f"❌ Dataset conversion failed: {e}")
+        import traceback
+        traceback.print_exc()
+        return False
+
 def main():
     """Main function to run the pipeline"""
     parser = argparse.ArgumentParser(description="Legal Dataset Preparation Pipeline")
@@ -90,8 +146,18 @@ def main():
         action="store_true",
         help="List available extractor files for vector database updates"
     )
+    parser.add_argument(
+        "--convert-dataset", 
+        action="store_true",
+        help="Convert processed dataset to training format with vector DB context retrieval"
+    )
     
     args = parser.parse_args()
+    
+    # Convert dataset
+    if args.convert_dataset:
+        success = run_dataset_conversion()
+        return 0 if success else 1
     
     # List available laws
     if args.list_laws:
