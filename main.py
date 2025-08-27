@@ -151,9 +151,43 @@ def main():
         action="store_true",
         help="Convert processed dataset to training format with vector DB context retrieval"
     )
+    parser.add_argument(
+        "--fine-tune",
+        action="store_true",
+        help="Run fine-tuning flow with interactive model selection (numeric)"
+    )
     
     args = parser.parse_args()
     
+    # Fine-tuning entry point
+    if args.fine_tune:
+        import runpy
+
+        options = {
+            "1": "mistral_7b",
+            "2": "llama3_8b",
+            "3": "gpt_oss_20b",
+        }
+
+        print("Select model for fine-tuning:")
+        print("  1) mistral_7b")
+        print("  2) llama3_8b")
+        print("  3) gpt_oss_20b")
+        choice = input("Enter the number (1-3): ").strip()
+
+        if choice not in options:
+            print("❌ Invalid selection. Please run again and choose 1, 2, or 3.")
+            return 1
+
+        selected_model = options[choice]
+        os.environ["FINE_TUNE_MODEL"] = selected_model
+        print(f"✅ Selected model: {selected_model}")
+        print("🚀 Launching fine-tuning script...\n")
+
+        # Execute the training script in-process so imports resolve correctly
+        runpy.run_path(str(Path(__file__).parent / "fine_tuning" / "scripts" / "train.py"), run_name="__main__")
+        return 0
+
     # Convert dataset
     if args.convert_dataset:
         success = run_dataset_conversion()

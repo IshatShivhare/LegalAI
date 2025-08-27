@@ -11,6 +11,12 @@ LORA_TARGET_MODULES_CONFIG = {
     ],
     "llama3_8b": [
         "q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"
+    ],
+    "gpt_oss_20b": [ # <-- NEW ENTRY
+        "query_key_value",
+        "dense",
+        "dense_h_to_4h",
+        "dense_4h_to_h"
     ]
 }
 

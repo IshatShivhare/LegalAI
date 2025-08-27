@@ -35,6 +35,10 @@ MODELS_CONFIG = {
     "llama3_8b": {
         "base_model_id": "meta-llama/Meta-Llama-3-8B-Instruct",
         "new_model_name": "llama-3-8b-instruct-custom-finetuned"
+    },
+    "gpt_oss_20b": {
+        "base_model_id": "pos-gpt/gpt-oss-20b",
+        "new_model_name": "gpt-oss-20b-custom-finetuned"
     }
 }
 
