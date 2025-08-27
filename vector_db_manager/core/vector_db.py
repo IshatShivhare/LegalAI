@@ -6,6 +6,7 @@ import chromadb
 from chromadb.config import Settings
 import re
 from sentence_transformers import CrossEncoder
+import torch
 
 from vector_db_manager.config.settings import VECTOR_DB_CONFIG, VECTOR_DB_DIR, MAX_DOC_LENGTH
 from vector_db_manager.utils.db_utils import (
@@ -24,12 +25,18 @@ class VectorDatabase:
         self.collection_name = collection_name or VECTOR_DB_CONFIG["collection_name"]
         self.use_reranking = use_reranking
         
+        # --- GPU UTILIZATION CHANGE ---
+        # Determine the device to use for the CrossEncoder model
+        self.device = 'cuda' if torch.cuda.is_available() else 'cpu'
+        print(f"✅ Cross-Encoder will run on device: {self.device.upper()}")
+        
         # Initialize cross-encoder for reranking if enabled
         self.cross_encoder = None
         if self.use_reranking:
             try:
                 cross_encoder_model = cross_encoder_model or VECTOR_DB_CONFIG.get("cross_encoder_model", "cross-encoder/ms-marco-MiniLM-L-6-v2")
-                self.cross_encoder = CrossEncoder(cross_encoder_model)
+                # Pass the selected device to the model
+                self.cross_encoder = CrossEncoder(cross_encoder_model, device=self.device)
                 print(f"🔄 Loaded cross-encoder: {cross_encoder_model}")
             except Exception as e:
                 print(f"⚠️ Failed to load cross-encoder: {e}")
@@ -216,7 +223,7 @@ class VectorDatabase:
         
         if use_reranking and self.cross_encoder:
             # Retrieve more documents for reranking
-            retrieval_n_results = VECTOR_DB_CONFIG.get("rerank_retrieval_count", 10)
+            retrieval_n_results = VECTOR_DB_CONFIG.get("rerank_retrieval_count", 7)
         else:
             # Direct retrieval without reranking
             retrieval_n_results = final_n_results
@@ -266,6 +273,100 @@ class VectorDatabase:
             print(f"⚠️ Error retrieving from vector DB: {e}")
             return []
     
+    def query_batch(self, queries: List[str], n_results: int = None, filter_dict: Dict = None, 
+                    use_reranking: bool = None) -> List[List[Dict]]:
+        """
+        Query the vector database for a batch of similar sections, with optional cross-encoder reranking.
+        This is much more efficient for processing multiple queries at once.
+        """
+        if not queries:
+            return []
+
+        # Override instance setting if explicitly provided
+        if use_reranking is None:
+            use_reranking = self.use_reranking
+            
+        final_n_results = n_results or VECTOR_DB_CONFIG["n_results"]
+        
+        if use_reranking and self.cross_encoder:
+            retrieval_n_results = VECTOR_DB_CONFIG.get("rerank_retrieval_count", 7)
+        else:
+            retrieval_n_results = final_n_results
+            
+        try:
+            # 1. Perform a single batch query to ChromaDB
+            results = self.collection.query(
+                query_texts=queries,
+                n_results=retrieval_n_results,
+                include=['documents', 'metadatas', 'distances'],
+                where=filter_dict
+            )
+            
+            # 2. Process the results and prepare for reranking
+            all_retrieved_sections = []
+            rerank_pairs = []
+            query_indices = [] # To map reranked results back to original queries
+
+            for i, query in enumerate(queries):
+                query_sections = []
+                if results['documents'] and results['documents'][i]:
+                    for j, doc in enumerate(results['documents'][i]):
+                        metadata = results['metadatas'][i][j]
+                        distance = results['distances'][i][j]
+                        section_dict = {
+                            'text': doc,
+                            'act': metadata.get('act', ''),
+                            'section_id': metadata.get('section_id', ''),
+                            'title': metadata.get('title', ''),
+                            'metadata': metadata.get('metadata', {}),
+                            'similarity_score': 1 - distance
+                        }
+                        query_sections.append(section_dict)
+                        
+                        # If reranking, prepare the pair
+                        if use_reranking and self.cross_encoder:
+                            doc_text = f"{section_dict.get('title', '')} {section_dict.get('text', '')}"
+                            rerank_pairs.append([query, doc_text])
+                            query_indices.append(i) # Track which query this pair belongs to
+                
+                all_retrieved_sections.append(query_sections)
+
+            # 3. Perform a single batch reranking if enabled
+            if use_reranking and self.cross_encoder and rerank_pairs:
+                print(f"🔄 Reranking {len(rerank_pairs)} query-document pairs in a single batch...")
+                
+                # Get all scores in one go
+                scores = self.cross_encoder.predict(rerank_pairs, show_progress_bar=True)
+                
+                # Assign scores back to the original documents
+                pair_idx = 0
+                for i in range(len(all_retrieved_sections)):
+                    for section in all_retrieved_sections[i]:
+                        # Check if the current section corresponds to a reranked pair
+                        if pair_idx < len(query_indices) and query_indices[pair_idx] == i:
+                            section['rerank_score'] = float(scores[pair_idx])
+                            pair_idx += 1
+                        else:
+                            section['rerank_score'] = -1.0 # Default score if not reranked
+
+                    # Sort sections for the current query by the new rerank score
+                    all_retrieved_sections[i] = sorted(
+                        all_retrieved_sections[i], 
+                        key=lambda x: x['rerank_score'], 
+                        reverse=True
+                    )
+                print("🎯 Batch reranking complete.")
+
+            # 4. Trim results to the final desired count
+            final_batch_results = [sections[:final_n_results] for sections in all_retrieved_sections]
+            
+            print(f"📤 Returning contexts for {len(final_batch_results)} queries (reranking: {'✅' if use_reranking and self.cross_encoder else '❌'})")
+            return final_batch_results
+            
+        except Exception as e:
+            print(f"⚠️ Error retrieving from vector DB in batch: {e}")
+            return [[] for _ in queries] # Return empty lists for each query on error
+
     def get_collection_stats(self) -> Dict:
         """Get collection statistics"""
         try:

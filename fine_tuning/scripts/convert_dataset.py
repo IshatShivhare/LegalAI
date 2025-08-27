@@ -1,6 +1,7 @@
 import os
 import json
 import sys
+import random
 from pathlib import Path
 from sklearn.model_selection import train_test_split
 
@@ -29,7 +30,8 @@ from fine_tuning.configs.settings import (
     get_vector_db_settings,
     get_formatting_settings,
     get_file_type_settings,
-    get_processing_settings
+    get_processing_settings,
+    get_dataset_config
 )
 
 def format_example(example, file_type, retrieved_context=None):
@@ -39,10 +41,6 @@ def format_example(example, file_type, retrieved_context=None):
     
     # Get base context from the example
     base_context = []
-    
-    # Add exact section texts if available
-    if "exact_section_texts" in example and example["exact_section_texts"]:
-        base_context.extend(example["exact_section_texts"])
     
     # Add retrieved context from vector DB if available
     if retrieved_context:
@@ -98,15 +96,23 @@ def format_example(example, file_type, retrieved_context=None):
     }
 
 def load_and_convert(vector_db=None):
-    """Load and convert dataset with optional vector DB context retrieval"""
-    all_data = []
+    """
+    Load and convert dataset with optional context retrieval, processing one file at a time
+    and randomly sampling from the paraphrased dataset.
+    """
+    all_formatted_data = []
     
     # Get configuration
     vector_db_config = get_vector_db_settings()
     processing_config = get_processing_settings()
+    dataset_config = get_dataset_config()
     dataset_paths = get_dataset_paths()
     
-    # Initialize vector DB if available and enabled
+    # --- ADDED: Use random_seed for reproducibility of sampling ---
+    
+    random.seed(dataset_config["random_seed"])
+    
+    # Initialize vector DB once at the start
     if (vector_db is None and 
         vector_db_config["enable_context_retrieval"] and 
         VECTOR_DB_AVAILABLE):
@@ -119,58 +125,61 @@ def load_and_convert(vector_db=None):
             print("✅ Vector database initialized successfully")
         except Exception as e:
             print(f"⚠️ Warning: Could not initialize vector database: {e}")
-            print("📋 Proceeding without context retrieval")
             vector_db = None
     elif not VECTOR_DB_AVAILABLE:
         print("📋 Vector database not available, proceeding without context retrieval")
         vector_db = None
 
-    for filename in os.listdir(dataset_paths["input_dir"]):
-        if filename.endswith(".json"):
-            file_path = dataset_paths["input_dir"] / filename
-            file_type = filename.replace(".json", "")
-            
-            print(f"📖 Processing {filename}...")
+    # Loop through each file in the input directory
+    input_files = [f for f in os.listdir(dataset_paths["input_dir"]) if f.endswith(".json")]
+    
+    for i, filename in enumerate(input_files):
+        print(f"\n--- Processing File {i+1}/{len(input_files)}: {filename} ---")
+        file_path = dataset_paths["input_dir"] / filename
+        file_type = filename.replace(".json", "")
+        
+        with open(file_path, "r", encoding="utf-8") as f:
+            file_examples = json.load(f)
+        
+        # --- START: LOGIC FOR SAMPLING PARAPHRASED QUESTIONS ---
+        if filename == "paraphrased.json":
+            sample_size = processing_config.get("paraphrased_sample_size")
+            if sample_size is not None and len(file_examples) > sample_size:
+                print(f"   Sampling {sample_size} random examples from {len(file_examples)} in {filename}...")
+                file_examples = random.sample(file_examples, sample_size)
+            else:
+                print(f"  Using all {len(file_examples)} examples from {filename} (sample size not set or file is too small).")
+        # --- END: LOGIC FOR SAMPLING PARAPHRASED QUESTIONS ---
 
-            with open(file_path, "r", encoding="utf-8") as f:
-                data = json.load(f)
+        file_questions = [ex.get("question", "") for ex in file_examples]
+        print(f"  🔍 Processing {len(file_examples)} examples for this file.")
 
-            for i, ex in enumerate(data):
-                retrieved_context = None
-                
-                # Try to retrieve relevant context from vector DB
-                if (vector_db and 
-                    ex.get("question") and 
-                    vector_db_config["enable_context_retrieval"] and
-                    VECTOR_DB_AVAILABLE):
-                    try:
-                        # Use the question to retrieve relevant sections
-                        query = ex["question"]
-                        retrieved_sections = vector_db.query(
-                            query=query,
-                            n_results=vector_db_config["retrieval_count"],
-                            use_reranking=vector_db_config["use_reranking"]
-                        )
-                        
-                        if retrieved_sections:
-                            retrieved_context = retrieved_sections
-                            print(f"  📎 Retrieved {len(retrieved_sections)} relevant sections for example {i+1}")
-                        else:
-                            print(f"  ℹ️ No relevant sections found for example {i+1}")
-                            
-                    except Exception as e:
-                        print(f"  ⚠️ Error retrieving context for example {i+1}: {e}")
-                        if processing_config["error_handling"] == "stop":
-                            raise
-                
-                formatted = format_example(ex, file_type, retrieved_context)
-                all_data.append(formatted)
-                
-                # Progress indicator
-                if (i + 1) % processing_config["progress_interval"] == 0:
-                    print(f"  ✅ Processed {i + 1}/{len(data)} examples")
+        # Retrieve context for this file's batch of questions
+        file_retrieved_contexts = [None] * len(file_examples)
+        if vector_db and vector_db_config["enable_context_retrieval"] and file_questions:
+            print(f"  🚀 Retrieving context for {len(file_questions)} questions...")
+            try:
+                file_retrieved_contexts = vector_db.query_batch(
+                    queries=file_questions,
+                    n_results=vector_db_config["retrieval_count"],
+                    use_reranking=vector_db_config["use_reranking"]
+                )
+                print("    ✅ Batch context retrieval for file complete.")
+            except Exception as e:
+                print(f"    ⚠️ An error occurred during batch retrieval for this file: {e}")
+                if processing_config["error_handling"] == "stop":
+                    raise
+        
+        # Format all examples from this file with their pre-fetched context
+        print(f"  📝 Formatting {len(file_examples)} examples...")
+        for j, example in enumerate(file_examples):
+            retrieved_context = file_retrieved_contexts[j]
+            formatted = format_example(example, file_type, retrieved_context)
+            all_formatted_data.append(formatted)
+        
+        print(f"  ✅ Finished processing {filename}.")
 
-    return all_data
+    return all_formatted_data
 
 if __name__ == "__main__":
     print("🚀 Starting dataset conversion with vector DB context retrieval...")

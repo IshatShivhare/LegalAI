@@ -11,6 +11,7 @@ load_dotenv()
 # === Directory Structure ===
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
+MODELS_DIR = PROJECT_ROOT / "fine_tuning" / "models"
 DATASET_DIR = DATA_DIR / "dataset"
 VECTOR_DB_DIR = DATA_DIR / "vector_db"
 FINE_TUNING_DATA_DIR = PROJECT_ROOT / "fine_tuning" / "data"
@@ -24,6 +25,19 @@ DATASET_CONFIG = {
     "test_split_ratio": 0.1,
     "random_seed": 42
 }
+
+# === Model Configuration ===
+MODELS_CONFIG = {
+    "mistral_7b": {
+        "base_model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+        "new_model_name": "mistral-7b-instruct-custom-finetuned"
+    },
+    "llama3_8b": {
+        "base_model_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+        "new_model_name": "llama-3-8b-instruct-custom-finetuned"
+    }
+}
+
 
 # === Vector Database Configuration ===
 VECTOR_DB_CONFIG = {
@@ -62,10 +76,6 @@ FILE_TYPE_CONFIG = {
         "include_thinking": True,
         "context_importance": "high"
     },
-    "grounding": {
-        "include_thinking": False,
-        "context_importance": "medium"
-    },
     "foundation": {
         "include_thinking": False,
         "context_importance": "medium"
@@ -90,37 +100,9 @@ PROCESSING_CONFIG = {
     "progress_interval": 100,
     "max_workers": 1,  # Set to 1 for sequential processing to avoid vector DB conflicts
     "error_handling": "continue",  # Options: "continue", "stop", "log_only"
-    "logging_level": "INFO"
+    "logging_level": "INFO",
+    "paraphrased_sample_size": 1300  # Number of random samples to take from paraphrased.json. Set to None to use all.
 }
-
-# === Fine-tuning Model Configuration ===
-MODEL_CONFIG = {
-    "base_model": "microsoft/DialoGPT-medium",  # Example base model
-    "max_length": 512,
-    "temperature": 0.7,
-    "learning_rate": 5e-5,
-    "batch_size": 4,
-    "epochs": 3,
-    "gradient_accumulation_steps": 4,
-    "warmup_steps": 100,
-    "weight_decay": 0.01
-}
-
-# === Training Configuration ===
-TRAINING_CONFIG = {
-    "output_dir": FINE_TUNING_DATA_DIR / "models",
-    "logging_dir": PROJECT_ROOT / "fine_tuning" / "logs",
-    "evaluation_strategy": "steps",
-    "eval_steps": 500,
-    "save_steps": 1000,
-    "save_total_limit": 3,
-    "load_best_model_at_end": True,
-    "metric_for_best_model": "eval_loss"
-}
-
-# Ensure directories exist
-for directory in [FINE_TUNING_DATA_DIR, TRAINING_CONFIG["output_dir"], TRAINING_CONFIG["logging_dir"]]:
-    directory.mkdir(parents=True, exist_ok=True)
 
 # === Utility Functions ===
 def get_dataset_paths():
@@ -130,6 +112,18 @@ def get_dataset_paths():
         "output_dir": DATASET_CONFIG["output_dir"],
         "train_file": DATASET_CONFIG["output_dir"] / DATASET_CONFIG["train_file"],
         "val_file": DATASET_CONFIG["output_dir"] / DATASET_CONFIG["val_file"]
+    }
+
+def get_model_config(model_name: str):
+    """Get model configuration and paths for a specific model."""
+    if model_name not in MODELS_CONFIG:
+        raise ValueError(f"Model '{model_name}' not configured in settings.py. Available models: {list(MODELS_CONFIG.keys())}")
+    
+    config = MODELS_CONFIG[model_name]
+    return {
+        "base_model_id": config["base_model_id"],
+        "new_model_name": config["new_model_name"],
+        "output_dir": MODELS_DIR / config["new_model_name"]
     }
 
 def get_vector_db_settings():
@@ -150,8 +144,7 @@ def get_processing_settings():
 
 def get_model_settings():
     """Get model configuration"""
-    return MODEL_CONFIG.copy()
+    return MODELS_CONFIG.copy()
 
-def get_training_settings():
-    """Get training configuration"""
-    return TRAINING_CONFIG.copy()
+def get_dataset_config():
+    return DATASET_CONFIG.copy()
