@@ -1,17 +1,11 @@
 """
-Configuration settings for the Fine-Tuning Component
+Configuration settings for Dataset Conversion
 """
-import os
 from pathlib import Path
-from dotenv import load_dotenv
-
-# Load environment variables
-load_dotenv()
 
 # === Directory Structure ===
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
-MODELS_DIR = PROJECT_ROOT / "fine_tuning" / "models"
 DATASET_DIR = DATA_DIR / "dataset"
 VECTOR_DB_DIR = DATA_DIR / "vector_db"
 FINE_TUNING_DATA_DIR = PROJECT_ROOT / "fine_tuning" / "data"
@@ -24,22 +18,6 @@ DATASET_CONFIG = {
     "val_file": "val.jsonl",
     "test_split_ratio": 0.1,
     "random_seed": 42
-}
-
-# === Model Configuration ===
-MODELS_CONFIG = {
-    "mistral_7b": {
-        "base_model_id": "mistralai/Mistral-7B-Instruct-v0.2",
-        "new_model_name": "mistral-7b-instruct-custom-finetuned"
-    },
-    "llama3_8b": {
-        "base_model_id": "meta-llama/Meta-Llama-3-8B-Instruct",
-        "new_model_name": "llama-3-8b-instruct-custom-finetuned"
-    },
-    "gpt_oss_20b": {
-        "base_model_id": "pos-gpt/gpt-oss-20b",
-        "new_model_name": "gpt-oss-20b-custom-finetuned"
-    }
 }
 
 
@@ -118,17 +96,6 @@ def get_dataset_paths():
         "val_file": DATASET_CONFIG["output_dir"] / DATASET_CONFIG["val_file"]
     }
 
-def get_model_config(model_name: str):
-    """Get model configuration and paths for a specific model."""
-    if model_name not in MODELS_CONFIG:
-        raise ValueError(f"Model '{model_name}' not configured in settings.py. Available models: {list(MODELS_CONFIG.keys())}")
-    
-    config = MODELS_CONFIG[model_name]
-    return {
-        "base_model_id": config["base_model_id"],
-        "new_model_name": config["new_model_name"],
-        "output_dir": MODELS_DIR / config["new_model_name"]
-    }
 
 def get_vector_db_settings():
     """Get vector database settings"""
@@ -145,10 +112,6 @@ def get_file_type_settings(file_type: str):
 def get_processing_settings():
     """Get processing settings"""
     return PROCESSING_CONFIG.copy()
-
-def get_model_settings():
-    """Get model configuration"""
-    return MODELS_CONFIG.copy()
 
 def get_dataset_config():
     return DATASET_CONFIG.copy()
