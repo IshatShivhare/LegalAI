@@ -1,0 +1,1653 @@
+{
+  "comparison_summary": {
+    "without_reranking": {
+      "hit_rate": 0.7395833333333334,
+      "hit_rate_percentage": 73.95833333333334,
+      "mrr": 0.5368055555555555,
+      "avg_retrieval_time": 0.026274373133977253,
+      "total_questions": 96,
+      "successful_retrievals": 96,
+      "failed_retrievals": 0
+    },
+    "with_reranking": {
+      "hit_rate": 0.7395833333333334,
+      "hit_rate_percentage": 73.95833333333334,
+      "mrr": 0.6104166666666667,
+      "avg_retrieval_time": 0.06013085196415583,
+      "total_questions": 96,
+      "successful_retrievals": 96,
+      "failed_retrievals": 0
+    },
+    "improvements": {
+      "hit_rate_improvement": 0.0,
+      "hit_rate_improvement_percentage": 0.0,
+      "mrr_improvement": 0.07361111111111118,
+      "time_overhead_seconds": 0.033856478830178574,
+      "time_overhead_ms": 33.856478830178574,
+      "hit_rate_relative_improvement_percent": 0.0,
+      "mrr_relative_improvement_percent": 13.712807244501954
+    }
+  },
+  "wrong_questions": {
+    "without_reranking": [
+      {
+        "question_id": "ARB1996_Q002",
+        "question": "A software development agreement between 'CodeCrafters Inc.' and 'Client Solutions' contains a claus...",
+        "act": "The Arbitration and Conciliation Act, 1996",
+        "expected_sections": [
+          "8"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Arbitration and Concillation Act, 1996",
+            "section_id": "21",
+            "similarity_score": 0.28264474868774414,
+            "rerank_score": null
+          },
+          {
+            "act": "Arbitration and Concillation Act, 1996",
+            "section_id": "21",
+            "similarity_score": 0.28264474868774414,
+            "rerank_score": null
+          },
+          {
+            "act": "The Industrial Disputes Act, 1947",
+            "section_id": "10A",
+            "similarity_score": 0.2244856357574463,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q001",
+        "question": "Rohan buys a high-end printer for his small, home-based printing business, which is his only source ...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "2(7)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "83.",
+            "similarity_score": 0.08044129610061646,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "83.",
+            "similarity_score": 0.08044129610061646,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "82.",
+            "similarity_score": -0.022342324256896973,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q002",
+        "question": "Priya, who lives in Mumbai, bought a laptop online from a company whose head office is in Bengaluru....",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "34(2)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "47.",
+            "similarity_score": 0.02667975425720215,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "47.",
+            "similarity_score": 0.02667975425720215,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "101.",
+            "similarity_score": 0.0020971298217773438,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q004",
+        "question": "The District Commission ordered a company to refund Rs. 50,000 to a consumer for a deficient service...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "72(1)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "39.",
+            "similarity_score": 0.13792568445205688,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "39.",
+            "similarity_score": 0.13792568445205688,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "47.",
+            "similarity_score": 0.08177131414413452,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q006",
+        "question": "Ankur bought a new hairdryer. He modified it by removing the safety grill to increase the airflow. S...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "87(1)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "83.",
+            "similarity_score": 0.27900612354278564,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "83.",
+            "similarity_score": 0.27900612354278564,
+            "rerank_score": null
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "82.",
+            "similarity_score": 0.11647564172744751,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q008",
+        "question": "A consumer signs a gym membership contract which states that if the consumer cancels the membership ...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "2(46)(ii)",
+          "47(1)(a)(ii)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "IT Act, 2000",
+            "section_id": "77",
+            "similarity_score": -0.07869493961334229,
+            "rerank_score": null
+          },
+          {
+            "act": "IT Act, 2000",
+            "section_id": "77",
+            "similarity_score": -0.07869493961334229,
+            "rerank_score": null
+          },
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "24",
+            "similarity_score": -0.10383927822113037,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "ICA1872_Q002",
+        "question": "Rohan owes Priya Rs. 50,000, but the debt is now barred by the law for the limitation of suits. Roha...",
+        "act": "The Indian Contract Act, 1872",
+        "expected_sections": [
+          "25"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "62.",
+            "similarity_score": 0.07045221328735352,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "62.",
+            "similarity_score": 0.07045221328735352,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "63.",
+            "similarity_score": 0.05424642562866211,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "ICA1872_Q006",
+        "question": "Arjun takes a loan of Rs. 100,000 from a lender, with a contract clause stating that if he fails to ...",
+        "act": "The Indian Contract Act, 1872",
+        "expected_sections": [
+          "74"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "62.",
+            "similarity_score": 0.16230493783950806,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "62.",
+            "similarity_score": 0.16230493783950806,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "146.",
+            "similarity_score": 0.10156917572021484,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "IPA1932_Q003",
+        "question": "A partner in a trading firm, without any specific authorization from the other partners, unilaterall...",
+        "act": "The Indian Partnership Act, 1932",
+        "expected_sections": [
+          "19"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Indian Partnership Act, 1932",
+            "section_id": "15",
+            "similarity_score": 0.33177363872528076,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Partnership Act, 1932",
+            "section_id": "15",
+            "similarity_score": 0.33177363872528076,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Partnership Act, 1932",
+            "section_id": "14",
+            "similarity_score": 0.2516896724700928,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "IPA1932_Q008",
+        "question": "'Creative Designs', an unregistered partnership firm, completed a project for a client who now refus...",
+        "act": "The Indian Partnership Act, 1932",
+        "expected_sections": [
+          "69"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "56.",
+            "similarity_score": -0.06040358543395996,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "56.",
+            "similarity_score": -0.06040358543395996,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "61.",
+            "similarity_score": -0.06803548336029053,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "ITA2000_Q001",
+        "question": "Two business partners wish to create a legally binding power-of-attorney document entirely in electr...",
+        "act": "The Information Technology Act, 2000",
+        "expected_sections": [
+          "1",
+          "THE FIRST SCHEDULE"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "3",
+            "similarity_score": 0.2575671672821045,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "3",
+            "similarity_score": 0.2575671672821045,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "85A",
+            "similarity_score": 0.12341547012329102,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "REG1908_Q002",
+        "question": "Rohan sells a piece of land to Priya for ₹20 lakhs through a sale deed. The deed is not registered. ...",
+        "act": "The Registration Act, 1908",
+        "expected_sections": [
+          "17",
+          "49",
+          "50"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "48",
+            "similarity_score": 0.0589756965637207,
+            "rerank_score": null
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "48",
+            "similarity_score": 0.0589756965637207,
+            "rerank_score": null
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "64",
+            "similarity_score": 0.05039572715759277,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "REG1908_Q004",
+        "question": "Mr. Kapoor, a resident of Mumbai, owns a plot of land located entirely within the jurisdiction of th...",
+        "act": "The Registration Act, 1908",
+        "expected_sections": [
+          "28"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "66",
+            "similarity_score": 0.17628949880599976,
+            "rerank_score": null
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "66",
+            "similarity_score": 0.17628949880599976,
+            "rerank_score": null
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "64",
+            "similarity_score": 0.14950817823410034,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "SRA1963_Q003",
+        "question": "A agrees to sell a plot of land measuring 1000 square meters to B. It is later discovered that A onl...",
+        "act": "The Specific Relief Act, 1963",
+        "expected_sections": [
+          "12"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "56.",
+            "similarity_score": 0.05870997905731201,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "56.",
+            "similarity_score": 0.05870997905731201,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "54.",
+            "similarity_score": 0.03420126438140869,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "SRA1963_Q005",
+        "question": "A company, 'BuildFast Ltd', breaches its contract to construct a warehouse for 'StoreSafe Inc'. Stor...",
+        "act": "The Specific Relief Act, 1963",
+        "expected_sections": [
+          "16",
+          "20"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "24",
+            "similarity_score": 0.1021198034286499,
+            "rerank_score": null
+          },
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "24",
+            "similarity_score": 0.1021198034286499,
+            "rerank_score": null
+          },
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "29",
+            "similarity_score": -0.032466769218444824,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "SRA1963_Q007",
+        "question": "Due to a mutual mistake by both parties, a written sale agreement for a plot incorrectly records the...",
+        "act": "The Specific Relief Act, 1963",
+        "expected_sections": [
+          "26"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "60.",
+            "similarity_score": 0.060124337673187256,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "60.",
+            "similarity_score": 0.060124337673187256,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "61.",
+            "similarity_score": 0.008026838302612305,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "ISA1899_Q001",
+        "question": "An individual files a lawsuit to recover a loan and wants to submit an unstamped promissory note as ...",
+        "act": "The Indian Stamp Act, 1899",
+        "expected_sections": [
+          "35"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "2",
+            "similarity_score": 0.16350436210632324,
+            "rerank_score": null
+          },
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "2",
+            "similarity_score": 0.16350436210632324,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "164",
+            "similarity_score": 0.15021032094955444,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "ISA1899_Q003",
+        "question": "A sale deed for a property located in Mumbai was executed in London on January 1, 2023. The executed...",
+        "act": "The Indian Stamp Act, 1899",
+        "expected_sections": [
+          "18"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "69.",
+            "similarity_score": 0.16639089584350586,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "69.",
+            "similarity_score": 0.16639089584350586,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "1.",
+            "similarity_score": 0.040805935859680176,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "ISA1899_Q007",
+        "question": "A company is executing a complex merger document and is uncertain about the correct amount of stamp ...",
+        "act": "The Indian Stamp Act, 1899",
+        "expected_sections": [
+          "31",
+          "32"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "89",
+            "similarity_score": 0.050533413887023926,
+            "rerank_score": null
+          },
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "89",
+            "similarity_score": 0.050533413887023926,
+            "rerank_score": null
+          },
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "41",
+            "similarity_score": -0.018082022666931152,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "ISA1899_Q008",
+        "question": "A person purchases a property through a transaction that involves multiple documents: a main sale de...",
+        "act": "The Indian Stamp Act, 1899",
+        "expected_sections": [
+          "4"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "2.",
+            "similarity_score": 0.15282928943634033,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "2.",
+            "similarity_score": 0.15282928943634033,
+            "rerank_score": null
+          },
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "28",
+            "similarity_score": 0.12504911422729492,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "IDA1947_Q008",
+        "question": "A dispute regarding bonus payment is pending before a Labour Court. During this period, the employer...",
+        "act": "The Industrial Disputes Act, 1947",
+        "expected_sections": [
+          "33(1)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "The Industrial Disputes Act, 1947",
+            "section_id": "11A",
+            "similarity_score": 0.07415211200714111,
+            "rerank_score": null
+          },
+          {
+            "act": "The Industrial Disputes Act, 1947",
+            "section_id": "11A",
+            "similarity_score": 0.07415211200714111,
+            "rerank_score": null
+          },
+          {
+            "act": "The Industrial Disputes Act, 1947",
+            "section_id": "25C",
+            "similarity_score": 0.02627396583557129,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q002",
+        "question": "Amar is the only son of a wealthy businessman, Bhim. While Bhim is still alive, Amar enters into a c...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "6"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "43.",
+            "similarity_score": 0.2573791742324829,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "43.",
+            "similarity_score": 0.2573791742324829,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "13.",
+            "similarity_score": 0.11965715885162354,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q003",
+        "question": "A lawsuit is pending in a competent court between Sameer and Tara regarding the ownership of a plot ...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "52"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "28.",
+            "similarity_score": 0.03193926811218262,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "28.",
+            "similarity_score": 0.03193926811218262,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "27.",
+            "similarity_score": 0.03176844120025635,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q006",
+        "question": "Mr. Sharma sells a plot of land to Mr. Gupta. The sale deed includes a condition that Mr. Gupta or a...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "10"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "17",
+            "similarity_score": 0.23492377996444702,
+            "rerank_score": null
+          },
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "17",
+            "similarity_score": 0.23492377996444702,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "73.",
+            "similarity_score": 0.16951358318328857,
+            "rerank_score": null
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q008",
+        "question": "Ajay enters into a written agreement, signed by him, to sell his land to Bimal for ₹10 lakhs. Bimal ...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "53A"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.026274373133977253,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "29.",
+            "similarity_score": 0.10026884078979492,
+            "rerank_score": null
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "29.",
+            "similarity_score": 0.10026884078979492,
+            "rerank_score": null
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "54.",
+            "similarity_score": 0.08368253707885742,
+            "rerank_score": null
+          }
+        ]
+      }
+    ],
+    "with_reranking": [
+      {
+        "question_id": "ARB1996_Q002",
+        "question": "A software development agreement between 'CodeCrafters Inc.' and 'Client Solutions' contains a claus...",
+        "act": "The Arbitration and Conciliation Act, 1996",
+        "expected_sections": [
+          "8"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Arbitration and Concillation Act, 1996",
+            "section_id": "21",
+            "similarity_score": 0.28264474868774414,
+            "rerank_score": -1.087815284729004
+          },
+          {
+            "act": "Arbitration and Concillation Act, 1996",
+            "section_id": "21",
+            "similarity_score": 0.28264474868774414,
+            "rerank_score": -1.087815284729004
+          },
+          {
+            "act": "Arbitration and Concillation Act, 1996",
+            "section_id": "54",
+            "similarity_score": 0.16833221912384033,
+            "rerank_score": -1.4973154067993164
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q001",
+        "question": "Rohan buys a high-end printer for his small, home-based printing business, which is his only source ...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "2(7)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "83.",
+            "similarity_score": 0.08044129610061646,
+            "rerank_score": -10.005754470825195
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "83.",
+            "similarity_score": 0.08044129610061646,
+            "rerank_score": -10.005754470825195
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "82.",
+            "similarity_score": -0.022342324256896973,
+            "rerank_score": -10.199427604675293
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q004",
+        "question": "The District Commission ordered a company to refund Rs. 50,000 to a consumer for a deficient service...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "72(1)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "39.",
+            "similarity_score": 0.07197338342666626,
+            "rerank_score": 0.042880550026893616
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "39.",
+            "similarity_score": 0.07197338342666626,
+            "rerank_score": 0.042880550026893616
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "39.",
+            "similarity_score": 0.13792568445205688,
+            "rerank_score": -0.25863564014434814
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q006",
+        "question": "Ankur bought a new hairdryer. He modified it by removing the safety grill to increase the airflow. S...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "87(1)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "86.",
+            "similarity_score": 0.04231441020965576,
+            "rerank_score": -8.642011642456055
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "86.",
+            "similarity_score": 0.04231441020965576,
+            "rerank_score": -8.642011642456055
+          },
+          {
+            "act": "Consumer Protection Act, 2019",
+            "section_id": "83.",
+            "similarity_score": 0.27900612354278564,
+            "rerank_score": -8.651933670043945
+          }
+        ]
+      },
+      {
+        "question_id": "CPA2019_Q008",
+        "question": "A consumer signs a gym membership contract which states that if the consumer cancels the membership ...",
+        "act": "The Consumer Protection Act, 2019",
+        "expected_sections": [
+          "2(46)(ii)",
+          "47(1)(a)(ii)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "IT Act, 2000",
+            "section_id": "64",
+            "similarity_score": -0.11322677135467529,
+            "rerank_score": -7.389594554901123
+          },
+          {
+            "act": "IT Act, 2000",
+            "section_id": "64",
+            "similarity_score": -0.11322677135467529,
+            "rerank_score": -7.389594554901123
+          },
+          {
+            "act": "IT Act, 2000",
+            "section_id": "77",
+            "similarity_score": -0.07869493961334229,
+            "rerank_score": -7.869732856750488
+          }
+        ]
+      },
+      {
+        "question_id": "ICA1872_Q002",
+        "question": "Rohan owes Priya Rs. 50,000, but the debt is now barred by the law for the limitation of suits. Roha...",
+        "act": "The Indian Contract Act, 1872",
+        "expected_sections": [
+          "25"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "60.",
+            "similarity_score": -0.04287838935852051,
+            "rerank_score": 0.5516294836997986
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "60.",
+            "similarity_score": -0.04287838935852051,
+            "rerank_score": 0.5516294836997986
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "145.",
+            "similarity_score": -0.02024257183074951,
+            "rerank_score": -7.107267379760742
+          }
+        ]
+      },
+      {
+        "question_id": "ICA1872_Q006",
+        "question": "Arjun takes a loan of Rs. 100,000 from a lender, with a contract clause stating that if he fails to ...",
+        "act": "The Indian Contract Act, 1872",
+        "expected_sections": [
+          "74"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "177.",
+            "similarity_score": 0.031060516834259033,
+            "rerank_score": -1.8081581592559814
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "177.",
+            "similarity_score": 0.031060516834259033,
+            "rerank_score": -1.8081581592559814
+          },
+          {
+            "act": "Indian Contract Act, 1872",
+            "section_id": "62.",
+            "similarity_score": 0.16230493783950806,
+            "rerank_score": -2.642852783203125
+          }
+        ]
+      },
+      {
+        "question_id": "IEA1872_Q008",
+        "question": "Mr. Gupta went on a trek in the Himalayas eight years ago and has not been seen or heard from by his...",
+        "act": "The Indian Evidence Act, 1872",
+        "expected_sections": [
+          "107",
+          "108"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "100",
+            "similarity_score": -0.10104560852050781,
+            "rerank_score": -8.735050201416016
+          },
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "100",
+            "similarity_score": -0.10104560852050781,
+            "rerank_score": -8.735050201416016
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "46",
+            "similarity_score": -0.045939087867736816,
+            "rerank_score": -9.109443664550781
+          }
+        ]
+      },
+      {
+        "question_id": "IPA1932_Q003",
+        "question": "A partner in a trading firm, without any specific authorization from the other partners, unilaterall...",
+        "act": "The Indian Partnership Act, 1932",
+        "expected_sections": [
+          "19"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Indian Partnership Act, 1932",
+            "section_id": "36",
+            "similarity_score": 0.13184815645217896,
+            "rerank_score": -0.6849959492683411
+          },
+          {
+            "act": "Indian Partnership Act, 1932",
+            "section_id": "36",
+            "similarity_score": 0.13184815645217896,
+            "rerank_score": -0.6849959492683411
+          },
+          {
+            "act": "Indian Partnership Act, 1932",
+            "section_id": "20",
+            "similarity_score": 0.2461121678352356,
+            "rerank_score": -1.0906944274902344
+          }
+        ]
+      },
+      {
+        "question_id": "IPA1932_Q008",
+        "question": "'Creative Designs', an unregistered partnership firm, completed a project for a client who now refus...",
+        "act": "The Indian Partnership Act, 1932",
+        "expected_sections": [
+          "69"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "56.",
+            "similarity_score": -0.06040358543395996,
+            "rerank_score": -5.405792236328125
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "56.",
+            "similarity_score": -0.06040358543395996,
+            "rerank_score": -5.405792236328125
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "57.",
+            "similarity_score": -0.15197539329528809,
+            "rerank_score": -6.787333965301514
+          }
+        ]
+      },
+      {
+        "question_id": "REG1908_Q002",
+        "question": "Rohan sells a piece of land to Priya for ₹20 lakhs through a sale deed. The deed is not registered. ...",
+        "act": "The Registration Act, 1908",
+        "expected_sections": [
+          "17",
+          "49",
+          "50"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "64",
+            "similarity_score": 0.05039572715759277,
+            "rerank_score": -2.985321521759033
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "64",
+            "similarity_score": 0.05039572715759277,
+            "rerank_score": -2.985321521759033
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "48",
+            "similarity_score": 0.0589756965637207,
+            "rerank_score": -3.2910661697387695
+          }
+        ]
+      },
+      {
+        "question_id": "REG1908_Q004",
+        "question": "Mr. Kapoor, a resident of Mumbai, owns a plot of land located entirely within the jurisdiction of th...",
+        "act": "The Registration Act, 1908",
+        "expected_sections": [
+          "28"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "64",
+            "similarity_score": 0.14950817823410034,
+            "rerank_score": -4.758099555969238
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "64",
+            "similarity_score": 0.14950817823410034,
+            "rerank_score": -4.758099555969238
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "66",
+            "similarity_score": 0.17628949880599976,
+            "rerank_score": -4.783421993255615
+          }
+        ]
+      },
+      {
+        "question_id": "SOGA1930_Q003",
+        "question": "A furniture store agrees to sell a specific, ready-to-use dining table from its showroom floor to a ...",
+        "act": "The Sale of Goods Act, 1930",
+        "expected_sections": [
+          "20",
+          "26"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "8.",
+            "similarity_score": -0.17304575443267822,
+            "rerank_score": -3.0510010719299316
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "8.",
+            "similarity_score": -0.17304575443267822,
+            "rerank_score": -3.0510010719299316
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "7.",
+            "similarity_score": -0.08041143417358398,
+            "rerank_score": -4.09014892578125
+          }
+        ]
+      },
+      {
+        "question_id": "SOGA1930_Q006",
+        "question": "A manufacturer in Chennai sells and ships a consignment of goods to a buyer in Kolkata via a transpo...",
+        "act": "The Sale of Goods Act, 1930",
+        "expected_sections": [
+          "46",
+          "50"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "39.",
+            "similarity_score": 0.2824079990386963,
+            "rerank_score": -2.8801567554473877
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "39.",
+            "similarity_score": 0.2824079990386963,
+            "rerank_score": -2.8801567554473877
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "26.",
+            "similarity_score": 0.23905861377716064,
+            "rerank_score": -3.9572982788085938
+          }
+        ]
+      },
+      {
+        "question_id": "SRA1963_Q003",
+        "question": "A agrees to sell a plot of land measuring 1000 square meters to B. It is later discovered that A onl...",
+        "act": "The Specific Relief Act, 1963",
+        "expected_sections": [
+          "12"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "46.",
+            "similarity_score": -0.005743861198425293,
+            "rerank_score": -2.4341318607330322
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "46.",
+            "similarity_score": -0.005743861198425293,
+            "rerank_score": -2.4341318607330322
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "55.",
+            "similarity_score": 0.0317685604095459,
+            "rerank_score": -2.7697582244873047
+          }
+        ]
+      },
+      {
+        "question_id": "SRA1963_Q005",
+        "question": "A company, 'BuildFast Ltd', breaches its contract to construct a warehouse for 'StoreSafe Inc'. Stor...",
+        "act": "The Specific Relief Act, 1963",
+        "expected_sections": [
+          "16",
+          "20"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "24",
+            "similarity_score": 0.1021198034286499,
+            "rerank_score": 1.1529232263565063
+          },
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "24",
+            "similarity_score": 0.1021198034286499,
+            "rerank_score": 1.1529232263565063
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "60.",
+            "similarity_score": -0.049288034439086914,
+            "rerank_score": 1.1510213613510132
+          }
+        ]
+      },
+      {
+        "question_id": "SRA1963_Q007",
+        "question": "Due to a mutual mistake by both parties, a written sale agreement for a plot incorrectly records the...",
+        "act": "The Specific Relief Act, 1963",
+        "expected_sections": [
+          "26"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "60.",
+            "similarity_score": 0.060124337673187256,
+            "rerank_score": -3.5352001190185547
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "60.",
+            "similarity_score": 0.060124337673187256,
+            "rerank_score": -3.5352001190185547
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "55.",
+            "similarity_score": -0.0614469051361084,
+            "rerank_score": -4.185492038726807
+          }
+        ]
+      },
+      {
+        "question_id": "ISA1899_Q001",
+        "question": "An individual files a lawsuit to recover a loan and wants to submit an unstamped promissory note as ...",
+        "act": "The Indian Stamp Act, 1899",
+        "expected_sections": [
+          "35"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "2",
+            "similarity_score": 0.16350436210632324,
+            "rerank_score": -5.299775123596191
+          },
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "2",
+            "similarity_score": 0.16350436210632324,
+            "rerank_score": -5.299775123596191
+          },
+          {
+            "act": "Indian Evidence Act, 1872",
+            "section_id": "64",
+            "similarity_score": 0.08853495121002197,
+            "rerank_score": -6.1406731605529785
+          }
+        ]
+      },
+      {
+        "question_id": "ISA1899_Q005",
+        "question": "A single legal instrument is drafted to both transfer ownership of a warehouse (a conveyance) and cr...",
+        "act": "The Indian Stamp Act, 1899",
+        "expected_sections": [
+          "6"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "4",
+            "similarity_score": 0.09467768669128418,
+            "rerank_score": -3.677145481109619
+          },
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "4",
+            "similarity_score": 0.09467768669128418,
+            "rerank_score": -3.677145481109619
+          },
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "14",
+            "similarity_score": 0.04362732172012329,
+            "rerank_score": -4.974820137023926
+          }
+        ]
+      },
+      {
+        "question_id": "ISA1899_Q008",
+        "question": "A person purchases a property through a transaction that involves multiple documents: a main sale de...",
+        "act": "The Indian Stamp Act, 1899",
+        "expected_sections": [
+          "4"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "2.",
+            "similarity_score": 0.15282928943634033,
+            "rerank_score": -3.5054073333740234
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "2.",
+            "similarity_score": 0.15282928943634033,
+            "rerank_score": -3.5054073333740234
+          },
+          {
+            "act": "The Indian Stamp Act, 1899",
+            "section_id": "28",
+            "similarity_score": 0.12504911422729492,
+            "rerank_score": -4.2364044189453125
+          }
+        ]
+      },
+      {
+        "question_id": "IDA1947_Q008",
+        "question": "A dispute regarding bonus payment is pending before a Labour Court. During this period, the employer...",
+        "act": "The Industrial Disputes Act, 1947",
+        "expected_sections": [
+          "33(1)"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "The Industrial Disputes Act, 1947",
+            "section_id": "17B",
+            "similarity_score": 0.024170219898223877,
+            "rerank_score": 1.645686388015747
+          },
+          {
+            "act": "The Industrial Disputes Act, 1947",
+            "section_id": "17B",
+            "similarity_score": 0.024170219898223877,
+            "rerank_score": 1.645686388015747
+          },
+          {
+            "act": "The Industrial Disputes Act, 1947",
+            "section_id": "2A",
+            "similarity_score": -0.04252326488494873,
+            "rerank_score": 1.1886982917785645
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q002",
+        "question": "Amar is the only son of a wealthy businessman, Bhim. While Bhim is still alive, Amar enters into a c...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "6"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "43.",
+            "similarity_score": 0.2573791742324829,
+            "rerank_score": -4.958635330200195
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "43.",
+            "similarity_score": 0.2573791742324829,
+            "rerank_score": -4.958635330200195
+          },
+          {
+            "act": "Transfer of Property Act, 1882",
+            "section_id": "13.",
+            "similarity_score": 0.11965715885162354,
+            "rerank_score": -5.167441368103027
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q003",
+        "question": "A lawsuit is pending in a competent court between Sameer and Tara regarding the ownership of a plot ...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "52"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "55.",
+            "similarity_score": 0.02892446517944336,
+            "rerank_score": -4.490332126617432
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "55.",
+            "similarity_score": 0.02892446517944336,
+            "rerank_score": -4.490332126617432
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "28.",
+            "similarity_score": 0.03193926811218262,
+            "rerank_score": -5.0921854972839355
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q006",
+        "question": "Mr. Sharma sells a plot of land to Mr. Gupta. The sale deed includes a condition that Mr. Gupta or a...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "10"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "17",
+            "similarity_score": 0.23492377996444702,
+            "rerank_score": -6.508984565734863
+          },
+          {
+            "act": "Specific Relief Act, 1963",
+            "section_id": "17",
+            "similarity_score": 0.23492377996444702,
+            "rerank_score": -6.508984565734863
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "29.",
+            "similarity_score": 0.15954279899597168,
+            "rerank_score": -6.5394206047058105
+          }
+        ]
+      },
+      {
+        "question_id": "TPA1882_Q008",
+        "question": "Ajay enters into a written agreement, signed by him, to sell his land to Bimal for ₹10 lakhs. Bimal ...",
+        "act": "The Transfer of Property Act, 1882",
+        "expected_sections": [
+          "53A"
+        ],
+        "retrieved_count": 5,
+        "hit": false,
+        "rank": null,
+        "retrieval_time": 0.06013085196415583,
+        "retrieved_sections": [
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "29.",
+            "similarity_score": 0.10026884078979492,
+            "rerank_score": -5.016656875610352
+          },
+          {
+            "act": "Sales of Goods Act, 1930",
+            "section_id": "29.",
+            "similarity_score": 0.10026884078979492,
+            "rerank_score": -5.016656875610352
+          },
+          {
+            "act": "Registration Act, 1908",
+            "section_id": "48",
+            "similarity_score": 0.0777888298034668,
+            "rerank_score": -6.670228958129883
+          }
+        ]
+      }
+    ],
+    "count_without_reranking": 25,
+    "count_with_reranking": 25,
+    "improvement_in_wrong_questions": 0
+  }
+}
