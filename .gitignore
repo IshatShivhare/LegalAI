@@ -6,4 +6,6 @@ data/processed/extractor/Companies Act, 2013.json
 data/raw/Companies Act, 2013_full.pdf
 data/raw/Companies Act, 2013.pdf
 *.sqlite3
-scripts/
+/scripts
+train_script.sh
+/paper
