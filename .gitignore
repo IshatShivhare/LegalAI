@@ -8,4 +8,5 @@ data/raw/Companies Act, 2013.pdf
 *.sqlite3
 /scripts
 train_script.sh
-/paper
+data/evaluation
+paper

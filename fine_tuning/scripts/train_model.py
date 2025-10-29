@@ -24,15 +24,15 @@ tokenizer.pad_token = tokenizer.eos_token
 
 model = AutoModelForCausalLM.from_pretrained(
     MODEL_NAME,
-    torch_dtype=torch.float16,
+    dtype=torch.bfloat16,
     device_map="auto"
 )
 
 # Apply LoRA
 lora_config = LoraConfig(
     task_type=TaskType.CAUSAL_LM,
-    r=16,
-    lora_alpha=32,
+    r=32,
+    lora_alpha=64,
     lora_dropout=0.05,
     target_modules=["q_proj", "v_proj", "k_proj", "o_proj",]
 )
@@ -59,7 +59,7 @@ training_args = TrainingArguments(
     per_device_train_batch_size=1,
     per_device_eval_batch_size=1,
     gradient_accumulation_steps=16,
-    evaluation_strategy="steps",
+    eval_strategy="steps",
     eval_steps=200,
     logging_steps=50,
     output_dir=OUTPUT_DIR,
@@ -71,8 +71,17 @@ training_args = TrainingArguments(
     optim="adamw_torch",
     report_to="tensorboard",
     push_to_hub=True,
-    hub_model_id=HF_HUB_MODEL_ID
+    hub_model_id=HF_HUB_MODEL_ID,
+    warmup_steps=100,
+    max_grad_norm=0.3,
+    logging_first_step=True,
+    save_safetensors=True,
+    gradient_checkpointing=True,
+    gradient_checkpointing_kwargs={"use_reentrant": False}  # More memory efficient
 )
+
+# Enable gradient checkpointing
+model.gradient_checkpointing_enable()
 
 # Trainer Initialization
 trainer = Trainer(
@@ -80,12 +89,16 @@ trainer = Trainer(
     train_dataset=dataset["train"],
     eval_dataset=dataset["validation"],
     data_collator=data_collator,
-    tokenizer=tokenizer,
+    tokenizer=tokenizer, # Use proocessing_class instead of tokenizer if needed
     args=training_args
 )
 
+print("Starting Training")
+
 # Start Training
 trainer.train()
+print("Training Completed")
 
 # Push to Hugging Face Hub
 trainer.push_to_hub()
+print("Model pushed to Hugging Face Hub")
