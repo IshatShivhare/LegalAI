@@ -20,29 +20,17 @@ DATASET_CONFIG = {
     "random_seed": 42
 }
 
-
 # === Vector Database Configuration ===
 VECTOR_DB_CONFIG = {
     "use_reranking": True,
     "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
     "retrieval_count": 3,
-    "max_context_length": 1000,  # Max characters per retrieved section
     "enable_context_retrieval": True
 }
 
 # === Dataset Formatting Configuration ===
 FORMATTING_CONFIG = {
-    "prompt_template": {
-        "context_section": "### Context:\n{context}\n\n",
-        "human_section": "### Human:\n{question}\n\n",
-        "instruction": "Use the given context if useful, otherwise answer the question based on your knowledge."
-    },
-    "response_template": {
-        "thinking_process": "**Thinking Process:**\n{thinking}\n\n",
-        "final_answer": "**Final Answer:**\n{answer}"
-    },
     "context_format": {
-        "section_prefix": "Section {section_id} of {act}: ",
         "text_truncate_length": 500,
         "separator": "\n\n"
     }
@@ -80,10 +68,10 @@ FILE_TYPE_CONFIG = {
 PROCESSING_CONFIG = {
     "batch_size": 100,
     "progress_interval": 100,
-    "max_workers": 1,  # Set to 1 for sequential processing to avoid vector DB conflicts
-    "error_handling": "continue",  # Options: "continue", "stop", "log_only"
+    "max_workers": 1,
+    "error_handling": "continue",
     "logging_level": "INFO",
-    "paraphrased_sample_size": 1300  # Number of random samples to take from paraphrased.json. Set to None to use all.
+    "paraphrased_sample_size": 1300
 }
 
 # === Utility Functions ===
@@ -95,7 +83,6 @@ def get_dataset_paths():
         "train_file": DATASET_CONFIG["output_dir"] / DATASET_CONFIG["train_file"],
         "val_file": DATASET_CONFIG["output_dir"] / DATASET_CONFIG["val_file"]
     }
-
 
 def get_vector_db_settings():
     """Get vector database settings"""
@@ -114,4 +101,5 @@ def get_processing_settings():
     return PROCESSING_CONFIG.copy()
 
 def get_dataset_config():
+    """Get dataset configuration"""
     return DATASET_CONFIG.copy()

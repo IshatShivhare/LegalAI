@@ -35,65 +35,54 @@ from fine_tuning.configs.settings import (
 )
 
 def format_example(example, file_type, retrieved_context=None):
-    """Format example with optional retrieved context using configuration"""
+    """
+    Format example with optional retrieved context in a structured format.
+    Returns a dictionary with separate fields that can be used with any model.
+    """
     
     formatting_config = get_formatting_settings()
+    file_type_settings = get_file_type_settings(file_type)
     
-    # Get base context from the example
-    base_context = []
+    # Build context list from retrieved sections
+    context_sections = []
     
-    # Add retrieved context from vector DB if available
     if retrieved_context:
         context_format = formatting_config["context_format"]
         for section in retrieved_context:
-            section_prefix = context_format["section_prefix"].format(
-                section_id=section.get('section_id', 'N/A'),
-                act=section.get('act', 'N/A')
-            )
-            text_length = context_format["text_truncate_length"]
-            section_text = section.get('text', '')[:text_length]
-            if len(section.get('text', '')) > text_length:
-                section_text += "..."
+            section_info = {
+                "section_id": section.get('section_id', 'N/A'),
+                "act": section.get('act', 'N/A'),
+                "text": section.get('text', '')[:context_format["text_truncate_length"]]
+            }
             
-            context_text = f"{section_prefix}{section_text}"
-            base_context.append(context_text)
+            # Add truncation indicator if needed
+            if len(section.get('text', '')) > context_format["text_truncate_length"]:
+                section_info["text"] += "..."
+            
+            context_sections.append(section_info)
     
-    # If no context available, use a placeholder
-    if not base_context:
-        base_context = ["[No specific context available]"]
-    
-    context_format = formatting_config["context_format"]
-    context = context_format["separator"].join(base_context)
-    question = example["question"]
+    # Extract question and answer
+    question = example.get("question", "")
     answer = example.get("answer", "No answer available.")
-
-    # Get file type specific settings
-    file_type_settings = get_file_type_settings(file_type)
+    thinking_process = example.get("thinking_process", None)
     
-    # Build prompt using configuration templates
-    prompt_template = formatting_config["prompt_template"]
-    prompt = (
-        prompt_template["context_section"].format(context=context) +
-        prompt_template["human_section"].format(question=question) +
-        prompt_template["instruction"]
-    )
-    
-    # Build response using configuration templates
-    response_template = formatting_config["response_template"]
-    
-    if file_type_settings["include_thinking"]:
-        thinking = example.get("thinking_process", "Reasoning not provided.")
-        response = (
-            response_template["thinking_process"].format(thinking=thinking) +
-            response_template["final_answer"].format(answer=answer)
-        )
-    else:
-        response = response_template["final_answer"].format(answer=answer)
-
-    return {
-        "prompt": prompt,
-        "response": response
+    # Build the structured output
+    formatted_data = {
+        "question": question,
+        "context": context_sections,
+        "answer": answer,
+        "file_type": file_type,
+        "metadata": {
+            "has_thinking_process": file_type_settings["include_thinking"] and thinking_process is not None,
+            "context_importance": file_type_settings["context_importance"]
+        }
     }
+    
+    # Add thinking process if available and configured
+    if file_type_settings["include_thinking"] and thinking_process:
+        formatted_data["thinking_process"] = thinking_process
+    
+    return formatted_data
 
 def load_and_convert(vector_db=None):
     """
@@ -108,8 +97,7 @@ def load_and_convert(vector_db=None):
     dataset_config = get_dataset_config()
     dataset_paths = get_dataset_paths()
     
-    # --- ADDED: Use random_seed for reproducibility of sampling ---
-    
+    # Set random seed for reproducibility
     random.seed(dataset_config["random_seed"])
     
     # Initialize vector DB once at the start
@@ -141,15 +129,14 @@ def load_and_convert(vector_db=None):
         with open(file_path, "r", encoding="utf-8") as f:
             file_examples = json.load(f)
         
-        # --- START: LOGIC FOR SAMPLING PARAPHRASED QUESTIONS ---
+        # Sample from paraphrased questions if configured
         if filename == "paraphrased.json":
             sample_size = processing_config.get("paraphrased_sample_size")
             if sample_size is not None and len(file_examples) > sample_size:
-                print(f"   Sampling {sample_size} random examples from {len(file_examples)} in {filename}...")
+                print(f"   📊 Sampling {sample_size} random examples from {len(file_examples)} in {filename}...")
                 file_examples = random.sample(file_examples, sample_size)
             else:
-                print(f"  Using all {len(file_examples)} examples from {filename} (sample size not set or file is too small).")
-        # --- END: LOGIC FOR SAMPLING PARAPHRASED QUESTIONS ---
+                print(f"   📊 Using all {len(file_examples)} examples from {filename}")
 
         file_questions = [ex.get("question", "") for ex in file_examples]
         print(f"  🔍 Processing {len(file_examples)} examples for this file.")
@@ -186,6 +173,7 @@ if __name__ == "__main__":
     
     # Get configuration
     dataset_paths = get_dataset_paths()
+    dataset_config = get_dataset_config()
     
     # Ensure output directory exists
     dataset_paths["output_dir"].mkdir(parents=True, exist_ok=True)
@@ -195,16 +183,14 @@ if __name__ == "__main__":
     print(f"\n📊 Total examples processed: {len(all_data)}")
 
     # Train/val split using configuration
-    test_split_ratio = 0.1  # This should come from config but keeping for now
-    random_seed = 42  # This should come from config but keeping for now
-    
     train_data, val_data = train_test_split(
         all_data, 
-        test_size=test_split_ratio, 
-        random_state=random_seed
+        test_size=dataset_config["test_split_ratio"], 
+        random_state=dataset_config["random_seed"]
     )
 
-    # Save to JSONL
+    # Save to JSONL with structured format
+    print(f"\n💾 Saving datasets...")
     with open(dataset_paths["train_file"], "w", encoding="utf-8") as f:
         for item in train_data:
             f.write(json.dumps(item, ensure_ascii=False) + "\n")
@@ -213,6 +199,7 @@ if __name__ == "__main__":
         for item in val_data:
             f.write(json.dumps(item, ensure_ascii=False) + "\n")
 
-    print(f"✅ Saved {len(train_data)} training samples to {dataset_paths['train_file']}")
-    print(f"✅ Saved {len(val_data)} validation samples to {dataset_paths['val_file']}")
-    print(f"📁 Output directory: {dataset_paths['output_dir']}")
+    print(f"\n✅ Dataset conversion complete!")
+    print(f"   📁 Training samples: {len(train_data)} → {dataset_paths['train_file']}")
+    print(f"   📁 Validation samples: {len(val_data)} → {dataset_paths['val_file']}")
+    print(f"   📂 Output directory: {dataset_paths['output_dir']}")

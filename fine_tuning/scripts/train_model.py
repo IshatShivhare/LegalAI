@@ -34,19 +34,88 @@ lora_config = LoraConfig(
     r=32,
     lora_alpha=64,
     lora_dropout=0.05,
-    target_modules=["q_proj", "v_proj", "k_proj", "o_proj",]
+    target_modules=["q_proj", "v_proj", "k_proj", "o_proj"]
 )
 
 model = get_peft_model(model, lora_config)
 
-# Tokenization
-def tokenize(example):
-    prompt = example["prompt"]
-    response = example["response"]
-    full_input = f"{prompt}\n\n{response}{tokenizer.eos_token}"
-    return tokenizer(full_input, truncation=True, max_length=4096)
 
-dataset = dataset.map(tokenize, remove_columns=["prompt", "response"])
+def format_context(context_sections):
+    """Format context sections into readable text"""
+    if not context_sections or len(context_sections) == 0:
+        return "[No specific context available]"
+    
+    formatted_parts = []
+    for section in context_sections:
+        section_id = section.get('section_id', 'N/A')
+        act = section.get('act', 'N/A')
+        text = section.get('text', '')
+        formatted_parts.append(f"Section {section_id} of {act}: {text}")
+    
+    return "\n\n".join(formatted_parts)
+
+
+def build_llama_prompt(example):
+    """Build Llama 3.1 chat template prompt from structured data"""
+    
+    # Format context
+    context_text = format_context(example.get("context", []))
+    
+    # Determine if we need thinking process
+    has_thinking = example.get("thinking_process") is not None and example.get("thinking_process") != ""
+    
+    # System prompt
+    if has_thinking:
+        system_prompt = "You are an expert legal assistant specializing in Indian law. For complex cases, provide detailed step-by-step reasoning before your conclusion. Use the provided context to support your analysis."
+    else:
+        system_prompt = "You are an expert legal assistant specializing in Indian law. Use the provided context to answer questions accurately and cite relevant sections when applicable."
+    
+    # User message
+    user_message = f"Context:\n{context_text}\n\nQuestion: {example['question']}"
+    
+    # Assistant message
+    if has_thinking:
+        assistant_message = f"Let me analyze this step by step:\n\n{example['thinking_process']}\n\nConclusion: {example['answer']}"
+    else:
+        assistant_message = example['answer']
+    
+    # Build messages list
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": user_message},
+        {"role": "assistant", "content": assistant_message}
+    ]
+    
+    return messages
+
+
+def tokenize(example):
+    """Tokenize using Llama 3.1 chat template"""
+    messages = build_llama_prompt(example)
+    
+    # Apply chat template
+    full_text = tokenizer.apply_chat_template(
+        messages,
+        tokenize=False,
+        add_generation_prompt=False
+    )
+    
+    # Tokenize
+    tokenized = tokenizer(
+        full_text,
+        truncation=True,
+        max_length=4096,
+        padding=False
+    )
+    
+    return tokenized
+
+
+# Apply tokenization
+dataset = dataset.map(
+    tokenize,
+    remove_columns=dataset["train"].column_names
+)
 
 # Data Collator
 data_collator = DataCollatorForLanguageModeling(
@@ -77,7 +146,7 @@ training_args = TrainingArguments(
     logging_first_step=True,
     save_safetensors=True,
     gradient_checkpointing=True,
-    gradient_checkpointing_kwargs={"use_reentrant": False}  # More memory efficient
+    gradient_checkpointing_kwargs={"use_reentrant": False}
 )
 
 # Enable gradient checkpointing
@@ -89,16 +158,16 @@ trainer = Trainer(
     train_dataset=dataset["train"],
     eval_dataset=dataset["validation"],
     data_collator=data_collator,
-    tokenizer=tokenizer, # Use proocessing_class instead of tokenizer if needed
+    tokenizer=tokenizer,
     args=training_args
 )
 
-print("Starting Training")
+print("🚀 Starting Training...")
 
 # Start Training
 trainer.train()
-print("Training Completed")
+print("✅ Training Completed")
 
 # Push to Hugging Face Hub
 trainer.push_to_hub()
-print("Model pushed to Hugging Face Hub")
+print("✅ Model pushed to Hugging Face Hub")
