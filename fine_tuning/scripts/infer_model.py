@@ -1,3 +1,15 @@
+"""
+Multi-model inference script.
+
+Usage:
+    python infer_model.py --model llama
+    python infer_model.py --model qwen
+    python infer_model.py --model mistral
+
+Replaces the old --model_name and --hub_model_id arguments with a single
+--model key that loads config from YAML and instantiates the correct handler.
+"""
+
 import os
 import sys
 import json
@@ -14,6 +26,9 @@ project_root = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(project_root))
 
 from fine_tuning.configs.settings import get_vector_db_settings
+from fine_tuning.utils.config_loader import load_model_config
+from fine_tuning.utils.formatting import build_messages
+from fine_tuning.models import get_handler
 
 # Try to import VectorDatabase with graceful fallback
 try:
@@ -31,101 +46,33 @@ except Exception as e:
             return [[]]
 
 
-def format_context(context_sections):
-    """Format context sections into readable text"""
-    if not context_sections or len(context_sections) == 0:
-        return "[No specific context available]"
-    
-    formatted_parts = []
-    for section in context_sections:
-        section_id = section.get('section_id', 'N/A')
-        act = section.get('act', 'N/A')
-        text = section.get('text', '')
-        formatted_parts.append(f"Section {section_id} of {act}: {text}")
-    
-    return "\n\n".join(formatted_parts)
-
-
-def build_llama_prompt(question: str, context_sections: List[Dict]) -> List[Dict]:
-    """Build Llama 3.1 chat template messages"""
-    
-    # Format context
-    context_text = format_context(context_sections)
-    
-    # System prompt for inference (general purpose)
-    system_prompt = "You are an expert legal assistant specializing in Indian law. Use the provided context to answer questions accurately and cite relevant sections when applicable."
-    
-    # User message
-    user_message = f"Context:\n{context_text}\n\nQuestion: {question}"
-    
-    # Build messages list (no assistant message for generation)
-    messages = [
-        {"role": "system", "content": system_prompt},
-        {"role": "user", "content": user_message}
-    ]
-    
-    return messages
-
-
-def generate_answer(
-    model,
-    tokenizer,
-    messages: List[Dict],
-    max_new_tokens: int = 1024,
-    temperature: float = 0.3,
-    top_p: float = 0.9,
-):
-    """Generate answer using Llama 3.1 chat template"""
-    
-    # Apply chat template with generation prompt
-    prompt = tokenizer.apply_chat_template(
-        messages,
-        tokenize=False,
-        add_generation_prompt=True
-    )
-    
-    inputs = tokenizer(prompt, return_tensors="pt").to(model.device)
-    
-    with torch.no_grad():
-        output_ids = model.generate(
-            **inputs,
-            max_new_tokens=max_new_tokens,
-            temperature=temperature,
-            top_p=top_p,
-            do_sample=True,
-            pad_token_id=tokenizer.eos_token_id,
-        )
-    
-    # Decode and extract only the generated response
-    full_text = tokenizer.decode(output_ids[0], skip_special_tokens=True)
-    
-    # Extract the assistant's response (everything after the last "assistant" role marker)
-    if "assistant" in full_text:
-        response = full_text.split("assistant")[-1].strip()
-    else:
-        response = full_text[len(prompt):].strip()
-    
-    return response
-
-
 def main():
-    # Configuration
-    base_dir = Path(__file__).resolve().parent.parent
-    model_name = "meta-llama/Llama-3.1-8B-Instruct"
-    hub_model_id = "IshatShivhare/llama3-8b-ins-lora-legalai"
+    import argparse
 
-    # Input/Output paths
+    # 1. Parse args and load config
+    parser = argparse.ArgumentParser(description="Run inference with a fine-tuned model")
+    parser.add_argument(
+        "--model",
+        type=str,
+        required=True,
+        help="Model key (e.g., llama, qwen, mistral)",
+    )
+    args = parser.parse_args()
+
+    config = load_model_config(args.model)
+
+    # 2. Paths — data/ folder stays exactly as today, results/ organized by model key
+    base_dir = Path(__file__).resolve().parent.parent
     test_file = base_dir / "data" / "test.jsonl"
-    hub_folder_name = hub_model_id.split("/")[-1]
-    answers_dir = base_dir / "results" / hub_folder_name
+    answers_dir = base_dir / "results" / args.model
     answers_dir.mkdir(parents=True, exist_ok=True)
     output_path = answers_dir / "predictions.jsonl"
 
-    # Vector DB setup
+    # 3. Vector DB setup — copy exactly from original script, no changes
     vdb_cfg = get_vector_db_settings()
     use_context = vdb_cfg["enable_context_retrieval"] and VECTOR_DB_AVAILABLE
     vector_db = None
-    
+
     if use_context:
         try:
             print("🔄 Initializing vector database for retrieval...")
@@ -139,7 +86,7 @@ def main():
             vector_db = None
             use_context = False
 
-    # Validating Hugging Face Token presence
+    # 4. HF token auth — copy exactly from original script, including all print statements
     hf_token = os.environ.get("HF_TOKEN")
     auth_token = hf_token if hf_token else True
 
@@ -153,27 +100,21 @@ def main():
     else:
         print("⚠️ Warning: HF_TOKEN environment variable is not set. Relying on cached credentials.", file=sys.stderr)
 
-    # Load tokenizer and base model, then attach LoRA weights
+    # 5. Load tokenizer and model via handler
     print("🔄 Loading base model and tokenizer...", file=sys.stderr)
-    tokenizer = AutoTokenizer.from_pretrained(model_name, use_fast=False, token=auth_token)
-    if tokenizer.pad_token is None:
-        tokenizer.pad_token = tokenizer.eos_token
+    handler = get_handler(args.model, config)
+    tokenizer = handler.get_tokenizer(auth_token=auth_token, mode="infer")
+    base_model = handler.get_model(auth_token=auth_token, mode="infer")
 
-    base_model = AutoModelForCausalLM.from_pretrained(
-        model_name,
-        dtype=torch.bfloat16 if torch.cuda.is_available() else torch.float32,
-        device_map="auto",
-        token=auth_token,
-    )
-    
     print("🔄 Attaching LoRA adapter from Hugging Face Hub...", file=sys.stderr)
-    model = PeftModel.from_pretrained(base_model, hub_model_id, token=auth_token)
+    model = PeftModel.from_pretrained(base_model, config["hub_model_id"], token=auth_token)
     model.eval()
 
-    # Read test.jsonl
+    # 6. Read test.jsonl — copy exactly from original script
+    #    Note: original Llama infer script opens directly without an exists() guard
     print(f"📖 Reading test file: {test_file}")
     test_examples: List[Dict] = []
-    
+
     with open(test_file, "r", encoding="utf-8") as f:
         for line in f:
             if not line.strip():
@@ -184,9 +125,9 @@ def main():
 
     print(f"🧪 Total questions: {len(test_examples)}")
 
-    # Prepare batch retrieval if available
+    # 7. Batch context retrieval — copy exactly from original script
     retrieved_contexts: List[List[Dict]] = [[] for _ in test_examples]
-    
+
     if use_context and test_examples:
         try:
             print("🚀 Retrieving contexts in batch...")
@@ -200,31 +141,33 @@ def main():
             print(f"⚠️ Context retrieval failed, continuing without RAG: {e}")
             retrieved_contexts = [[] for _ in test_examples]
 
-    # Generate answers and write jsonl
+    # 8. Generation loop
     print(f"✍️ Generating and saving answers to: {output_path}")
-    
+
     with open(output_path, "w", encoding="utf-8") as out_f:
         for idx, example in enumerate(test_examples):
             # Get retrieved context for this question
             context = retrieved_contexts[idx] if idx < len(retrieved_contexts) else []
-            
-            # Build messages for Llama chat template
-            messages = build_llama_prompt(example["question"], context)
-            
-            # Generate answer
-            generated_answer = generate_answer(model, tokenizer, messages)
-            
-            # Prepare output record
+
+            # Build messages using shared utility
+            messages = build_messages(example["question"], context, mode="infer")
+
+            # Generate answer via handler (model-specific extraction)
+            generated_answer = handler.generate_answer(
+                model, tokenizer, messages, config["generation"]
+            )
+
+            # Prepare output record — identical to original format
             record = {
                 "question": example["question"],
                 "generated_answer": generated_answer,
                 "ground_truth_answer": example.get("answer", ""),
-                "context_used": context
+                "context_used": context,
             }
-            
+
             out_f.write(json.dumps(record, ensure_ascii=False) + "\n")
-            
-            # Progress indicator
+
+            # Progress indicator — every 10 items (matching original Llama script)
             if (idx + 1) % 10 == 0:
                 print(f"   Processed {idx + 1}/{len(test_examples)} questions")
 

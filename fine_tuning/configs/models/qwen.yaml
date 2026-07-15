@@ -1,0 +1,22 @@
+model_name: "Qwen/Qwen2.5-7B-Instruct"
+hub_model_id: "IshatShivhare/Qwen2.5-7B-Instruct-legalai"
+max_context_length: 4096
+use_fast_tokenizer: false
+
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  target_modules:
+    - q_proj
+    - v_proj
+    - k_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+generation:
+  max_new_tokens: 1024
+  temperature: 0.3
+  top_p: 0.9
