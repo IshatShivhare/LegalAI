@@ -1,311 +1,221 @@
-# Legal Dataset Preparation Pipeline
+# LegalAI — legal question answering with synthetic data, RAG and LoRA fine-tuning
 
-A modular, professional pipeline for preparing legal datasets for fine-tuning large language models. This project is organized into three main components plus data storage.
+[![CI](https://github.com/IshatShivhare/LegalAI/actions/workflows/ci.yml/badge.svg)](https://github.com/IshatShivhare/LegalAI/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 
-## 🏗️ Project Architecture
+An end-to-end pipeline that turns statute PDFs into a question-answering assistant that
+cites the provisions it relies on. It covers 12 Indian commercial and civil statutes:
 
-The project is divided into **three main components** plus **data storage**:
+1. **Synthetic data generation.** A multi-agent LLM pipeline (Gemini) extracts every section of
+   each Act, then generates, verifies and paraphrases questions. It also writes scenario,
+   multi-step reasoning, cross-statute and out-of-scope questions: **10,213 examples of 7 types**.
+2. **Retrieval.** Sections are indexed in Chroma, and the top candidates are reranked with a
+   cross-encoder.
+3. **Fine-tuning.** LoRA supervised fine-tuning of open chat models (Llama 3.1 8B, Qwen2.5 7B,
+   Mistral 7B). Any Hugging Face chat model can be added with one YAML file.
+4. **Evaluation.** A held-out test set of **74 questions approved by a practising lawyer**,
+   scored on answer overlap, section-citation accuracy and retrieval quality, with an optional
+   LLM judge.
 
+> **Not legal advice.** This is a research and portfolio project. Generated answers can be wrong.
+
+## Results
+
+Fine-tuned **Llama 3.1 8B Instruct + LoRA**, answering with retrieved context (top 3 after
+reranking), on the 74 expert-approved test questions
+([predictions](results/generation/llama/predictions.jsonl), [metrics](results/generation/llama/metrics.json)):
+
+| Metric | Score |
+|---|---|
+| Answers that cite a correct section | **70.3%** |
+| Section-citation recall / precision | 63.7% / 68.2% |
+| ROUGE-L F1 vs. the reference answer | 0.311 |
+| Token F1 vs. the reference answer | 0.431 |
+| Retrieved context contains a correct section (strict Hit@3) | 47.3% |
+
+The model cites a correct provision more often (70%) than retrieval surfaces one (47%), so the
+fine-tuned model has learned the statutes, not only how to copy context. Retrieval is the
+clearest place to improve.
+
+Scope of these numbers, and what is still pending:
+- The released adapter was trained with the first version of the pipeline. That version had a
+  leaky validation split, a duplicated index and full-sequence loss; all three are fixed in the
+  current code ([details](#engineering-notes)).
+- The prediction run used sampling (temperature 0.3).
+- Baselines (base model, no RAG) and the Qwen/Mistral runs are not reported yet.
+  `legalai infer --no-adapter` and `--no-rag` produce them; see [results/README.md](results/README.md).
+- In the first retrieval experiment, cross-encoder reranking raised MRR@5 by 14% (0.537 → 0.610)
+  for 34 ms more per query. That experiment used a lenient section matcher, so treat it as
+  indicative; `legalai evaluate retrieval` recomputes it with strict matching.
+
+## How it works
+
+```mermaid
+flowchart LR
+    PDF[Statute PDFs] --> EXT[Extractor]
+    EXT --> SEC[(Sections)]
+    SEC --> IDX[(Chroma index)]
+    SEC --> QNA[Q&A generator] --> VER[Verifier] --> PAR[Paraphraser]
+    SEC --> SYN[Scenario / multi-hop / cross-act /<br/>out-of-scope / grounding generators]
+    IDX -. related sections .-> QNA
+    IDX -. evidence .-> VER
+    VER --> DS[(Datasets)]
+    PAR --> DS
+    SYN --> DS
+    DS --> SFT[SFT builder<br/>leakage-free split]
+    IDX -. top-k + rerank .-> SFT
+    SFT --> TRAIN[LoRA training]
+    DS --> REVIEW[Lawyer review of<br/>grounding questions] --> TEST[(Test set: 74)]
+    TRAIN --> INFER[Inference + RAG] --> EVAL[Evaluation]
+    TEST --> INFER
 ```
-Fine-Tuning/
-├── dataset_preparation/     # Component 1: Dataset Preparation
-│   ├── agents/             # AI agents (extractor, qna_generator, etc.)
-│   ├── config/             # Configuration settings
-│   ├── pipeline/           # Pipeline orchestration
-│   └── utils/              # Utility functions
-├── vector_db_manager/       # Component 2: Vector Database Management
-│   ├── core/               # Core database functionality
-│   ├── config/             # Database configuration
-│   └── utils/              # Database utilities
-├── fine_tuning/            # Component 3: Model Fine-tuning
-│   ├── configs/            # Model configurations
-│   ├── scripts/            # Training scripts
-│   ├── models/             # Model checkpoints
-│   └── evaluation/         # Evaluation metrics
-├── data/                   # Data Storage (Component 4)
-│   ├── raw/                # Original PDF files
-│   ├── processed/          # Intermediate processing results
-│   ├── dataset/            # Final datasets
-│   └── vector_db/          # Vector database storage
-├── scripts/                # Helper scripts
-│   └── text_cleaner.py     # Manual text cleaning utility
-├── logs/                   # Log files
-├── tests/                  # Test files
-├── main.py                 # Main execution script
-├── requirements.txt        # Dependencies
-└── README.md               # This file
-```
 
-## 🔧 Component Overview
+| Stage | What it does |
+|---|---|
+| `extract` | Splits PDF text into overlapping windows and has the LLM return structured sections and schedules (id, title, text, notes). Parts of a section cut across windows are merged. Each Act is indexed as soon as it is extracted. |
+| `qna` | Generates Q&A pairs over batches of sections, adding related sections retrieved from the index as context. |
+| `verify` | Checks each answer against retrieved statute text, makes minimal corrections and flags answers it cannot verify. |
+| `paraphrase` | Rewrites each question 3 ways (same answer) and drops near-duplicates by embedding similarity. |
+| `scenario-based`, `multi-hop`, `cross-acts` | Fact-pattern questions, step-by-step reasoning across provisions, and reasoning across several Acts grouped by theme. |
+| `out-of-context` | Questions outside the covered statutes (other areas of law, other jurisdictions, nonsense, unethical requests) paired with polite refusals. |
+| `grounding` | Evaluation items with the cited sections, the verbatim provisions and a rationale. A practising lawyer reviewed all 96; the 74 approved form the test set. |
 
-### 1. Dataset Preparation Component
-**Purpose**: Extract, process, and generate legal datasets from PDF documents
+### Dataset
 
-**Features**:
-- PDF text extraction with overlapping chunks
-- LLM-powered section and schedule identification
-- Q&A generation with RAG context (automatically includes related schedules)
-- Verification and paraphrasing (automatically includes related schedules)
-- Automatic data validation
+| Type | Examples | Used for |
+|---|---:|---|
+| foundation | 3,243 | training: verified section-level Q&A |
+| paraphrased | 4,737 | training: 1,300 sampled |
+| scenario-based | 690 | training |
+| multi-hop | 700 | training, with reasoning targets |
+| cross-acts | 126 | training, with reasoning targets |
+| out-of-context | 621 | training: teaches the model to decline |
+| grounding | 96 | held out: test set and retrieval evaluation |
 
-**Key Files**:
-- `dataset_preparation/agents/extractor_agent.py` - PDF processing (extracts both sections and schedules)
-- `dataset_preparation/pipeline/dataset_pipeline.py` - Main pipeline
-- `dataset_preparation/config/settings.py` - Configuration
+Chat-formatted splits: 6,012 train / 668 validation / 74 test. Per-Act counts, schemas and
+known issues are in the [data card](data/README.md).
 
-### 2. Vector Database Manager Component
-**Purpose**: Manage vector database operations for storing and retrieving legal sections and schedules
-
-**Features**:
-- ChromaDB integration with persistent storage
-- Section and schedule indexing and retrieval
-- Metadata management
-- Quality filtering
-- Shared access for both dataset preparation and fine-tuning
-
-**Key Files**:
-- `vector_db_manager/core/vector_db.py` - Main database class (handles both sections and schedules)
-- `vector_db_manager/utils/db_utils.py` - Database utilities
-- `vector_db_manager/config/settings.py` - Database configuration
-
-### 3. Fine-tuning Component
-**Purpose**: Fine-tune language models using prepared datasets
-
-**Features**:
-- Model configuration management
-- Training script templates
-- Evaluation metrics
-- Model checkpointing
-- Integration with vector database for RAG
-
-**Key Files**:
-- `fine_tuning/configs/default_config.yaml` - Default training config
-- `fine_tuning/scripts/` - Training and evaluation scripts
-- `fine_tuning/models/` - Trained model storage
-
-### 4. Data Storage
-**Purpose**: Centralized data storage for all components
-
-**Structure**:
-- `data/raw/` - Original PDF documents
-- `data/processed/` - Intermediate processing results
-- `data/dataset/` - Final datasets for fine-tuning
-- `data/vector_db/` - Vector database files
-
-## 🚀 Quick Start
-
-### 1. Installation
+## Quickstart
 
 ```bash
-# Clone the repository
-git clone <repository-url>
-cd Fine-Tuning
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Set up environment variables
-cp env.example .env
-# Edit .env with your API keys
+git clone https://github.com/IshatShivhare/LegalAI.git && cd LegalAI
+python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install -e ".[all,dev]"                             # or pick extras: datagen, rag, train
+cp .env.example .env                                     # GEMINI_API_KEY, HF_TOKEN
+pytest                                                   # 85 tests, no GPU or API keys needed
 ```
 
-### 2. Environment Setup
-
-Create a `.env` file with your API keys:
-
-```env
-OPENROUTER_API_KEY=your_openrouter_api_key
-GEMINI_API_KEY=your_gemini_api_key
-YOUR_SITE_URL=https://your-site.com
-YOUR_SITE_NAME=Your Site Name
-```
-
-### 3. Add Your Legal Documents
-
-Place your PDF law documents in the `data/raw/` directory:
+The processed data, datasets and splits are committed, so every step below can start from
+the data in the repo.
 
 ```bash
-cp your_law_documents.pdf data/raw/
+# Retrieval (CPU, a few minutes): build the index from the extracted sections
+legalai index build --reset
+legalai index query "Is an email exchange a valid arbitration agreement?"
+
+# Data generation (needs GEMINI_API_KEY). Stages are resumable; --force regenerates
+legalai generate                                   # every PDF in data/raw, every stage
+legalai generate "data/raw/IT Act, 2000.pdf" --stages extract qna verify
+legalai status                                     # which stage outputs exist per Act
+
+# Datasets
+legalai dataset build                              # data/processed -> data/dataset/*.json
+legalai dataset sft                                # -> data/sft/{train,val}.jsonl
+
+# Fine-tuning and inference (GPU; HF_TOKEN for gated models and pushing adapters)
+legalai models                                     # llama, mistral, qwen
+legalai train --model llama --no-push
+legalai infer --model llama                        # also: --no-rag, --no-adapter, --limit N
+
+# Evaluation
+legalai evaluate generation results/generation/llama/predictions.jsonl
+legalai evaluate retrieval -k 5                    # dense vs. dense + rerank
+legalai evaluate judge results/generation/llama/predictions.jsonl   # LLM judge
 ```
 
-### 4. Run Dataset Preparation
+On a SLURM cluster: `mkdir -p logs && sbatch scripts/slurm/run.sbatch train --model qwen`.
+More examples are in [docs/usage.md](docs/usage.md).
 
-```bash
-# List available law files
-python main.py --list-laws
+## Configuration and extension
 
-# Run complete dataset preparation pipeline
-python main.py
+All settings live in [`configs/pipeline.yaml`](configs/pipeline.yaml): paths, the LLM
+provider and model, settings for every stage, retrieval and SFT options. Nothing is
+hard-coded in the scripts.
 
-# Process specific files
-python main.py --laws data/raw/contract_act.pdf data/raw/evidence_act.pdf
+- **Another model:** copy [`configs/models/llama.yaml`](configs/models/llama.yaml), change
+  `model_name`, the LoRA targets and the training settings, then `legalai train --model <name>`.
+  The `training:` block is passed straight to `transformers.TrainingArguments`.
+  `load_in_4bit: true` turns on QLoRA.
+- **Other statutes or jurisdictions:** put PDFs in `data/raw`, set `domain` (used in every
+  prompt), and edit the cross-act themes and out-of-scope topics.
+- **Another LLM provider:** implement the one-method `LLMClient` protocol in
+  [`src/legalai/llm`](src/legalai/llm/base.py) and register it in `create_llm`.
 
-# Reset vector database
-python main.py --reset-db
-```
-
-### 5. Fine-tune Model (Future)
-
-```bash
-cd fine_tuning
-python scripts/train.py --config configs/default_config.yaml
-```
-
-### Manual Text Cleaning
-Use the helper script for manual cleaning:
-```bash
-python scripts/text_cleaner.py
-```
-
-### Dataset Conversion for Fine-tuning
-Convert processed datasets to training format with vector DB context retrieval:
-```bash
-python main.py --convert-dataset
-```
-
-This command:
-- Processes all JSON files in `data/dataset/`
-- Retrieves relevant context from the vector database
-- Formats data for fine-tuning with proper prompt/response structure
-- Splits data into training and validation sets
-- Saves as JSONL files in `fine_tuning/data/`
-
-**Note**: The `--convert-dataset` command handles import issues automatically and is the recommended way to run dataset conversion.
-
-## 📊 Data Flow
+## Repository layout
 
 ```
-PDF Documents → Dataset Preparation → Vector Database
-                    ↓
-              Processed Sections → Q&A Generation → Verification → Final Dataset
-                    ↓
-              Fine-tuning Component → Trained Model
+configs/            pipeline.yaml (all settings) and models/*.yaml (one per fine-tunable LLM)
+data/
+  raw/              12 statute PDFs
+  processed/        per-stage, per-Act outputs (extractor, qna_generator, verifier, ...)
+  dataset/          one JSON file per question type
+  sft/              chat-format train / val / test splits
+results/            predictions and evaluation reports
+scripts/slurm/      generic SLURM job wrapper
+src/legalai/
+  llm/              LLM interface, Gemini client (retries, key rotation), JSON parsing
+  datagen/          extractor, Q&A generator, verifier, paraphraser, synthetic generators, pipeline
+  retrieval/        Chroma vector store and cross-encoder reranking
+  dataset/          dataset assembly, SFT conversion, leakage-free split, test-set builder
+  training/         prompts, loss masking, model handler, train, infer
+  evaluation/       strict section matching, metrics, retrieval eval, LLM judge
+  cli.py            `legalai` command
+tests/              85 unit tests (fake LLM, retriever and tokenizer) and data-integrity checks
 ```
 
-## 🔍 Component Interaction
+## Engineering notes
 
-### Dataset Preparation ↔ Vector Database
-- **Dataset Preparation** stores extracted sections and schedules in the vector database
-- **Vector Database** provides RAG context for Q&A generation, including related schedules
-- Both components share the same database configuration
+Problems found in the first version of the pipeline, and how they were fixed:
 
-### Fine-tuning ↔ Vector Database
-- **Fine-tuning** can use vector database for RAG-enhanced training
-- **Vector Database** provides additional context during evaluation
-- Shared access enables advanced training techniques
+- **Validation leakage.** Paraphrases share their source question's answer, and a random split
+  had put 31% of validation answers into training (206 of 668). Splits are now grouped by
+  answer, so a question and its paraphrases always fall on the same side.
+- **Duplicated index.** Document ids contained a random UUID, so re-indexing added a second
+  copy of every section (2,852 stored documents, only 1,419 unique). Every test answer was generated
+  with duplicated context. Ids are now deterministic and indexing uses upserts; results are
+  also deduplicated at query time.
+- **End-of-turn tokens never learned.** The language-model data collator masks padding
+  tokens, and pad was set to the end-of-turn token, so training never supervised the end of an
+  answer. Labels are now built explicitly. The prompt is masked (`completion_only_loss`), and
+  the answer plus its end-of-turn token are trained.
+- **Train/inference mismatch.** Retrieved context is truncated identically in both, chat
+  templates are no longer given a second BOS token, and answers are decoded by token position
+  instead of splitting on the word "assistant". Splitting cut off any answer that contained the
+  word, including the system prompt's own "legal assistant".
+- **Strict evaluation.** The first retrieval evaluation counted section `18` as a match for
+  `8`, and accepted any document whose Act name shared a word, including "Act", with the
+  expected Act. Matching now requires the same Act and the same section number.
+- **transformers 5 compatibility.** The first training script relied on arguments that
+  transformers 5 removed (`Trainer(tokenizer=)`, `save_safetensors`).
 
-### Dataset Preparation ↔ Fine-tuning
-- **Dataset Preparation** generates training datasets
-- **Fine-tuning** consumes these datasets for model training
-- Standardized JSONL format ensures compatibility
+## Limitations
 
-## 🛠️ Configuration
+- The training data is LLM-generated and checked by an LLM verifier. Only the grounding set was
+  reviewed by a person, and that was one reviewer.
+- The released adapter predates the fixes above. Retraining with the current pipeline is the
+  natural next step.
+- The 8 Registration Act grounding items have no reference answer. They are used only for
+  retrieval evaluation.
+- Coverage is 12 statutes. Case law, amendments after the source PDFs and state amendments are
+  not modelled.
 
-### Dataset Preparation Configuration
-Modify `dataset_preparation/config/settings.py`:
+## Models
 
-```python
-EXTRACTOR_CONFIG = {
-    "max_chunk_size": 15000,
-    "overlap_size": 3000,
-    "rate_limit_delay": 1.0
-}
+LoRA adapters are published on the Hugging Face Hub (ids in `configs/models/*.yaml`), for
+example [`IshatShivhare/llama3-8b-ins-lora-legalai`](https://huggingface.co/IshatShivhare/llama3-8b-ins-lora-legalai).
 
-QNA_GENERATOR_CONFIG = {
-    "questions_per_section": 5,
-    "max_context_length": 4000,
-    "temperature": 0.3
-}
-```
+## License
 
-### Vector Database Configuration
-Modify `vector_db_manager/config/settings.py`:
-
-```python
-VECTOR_DB_CONFIG = {
-    "collection_name": "law_sections",
-    "batch_size": 100,
-    "n_results": 3
-}
-```
-
-### Fine-tuning Configuration
-Modify `fine_tuning/configs/default_config.yaml`:
-
-```yaml
-model:
-  name: "microsoft/DialoGPT-medium"
-  max_length: 512
-
-training:
-  batch_size: 4
-  learning_rate: 5e-5
-  num_epochs: 3
-```
-
-## 🔍 Monitoring and Debugging
-
-### Check Processing Status
-```bash
-python main.py --status "Indian Contract Act, 1872"
-```
-
-### View Console Output
-The pipeline provides detailed console output for monitoring progress and debugging issues.
-
-### Manual Text Cleaning
-Use the helper script for manual cleaning:
-```bash
-python scripts/text_cleaner.py
-```
-
-### Dataset Conversion for Fine-tuning
-Convert processed datasets to training format with vector DB context retrieval:
-```bash
-python main.py --convert-dataset
-```
-
-This command:
-- Processes all JSON files in `data/dataset/`
-- Retrieves relevant context from the vector database
-- Formats data for fine-tuning with proper prompt/response structure
-- Splits data into training and validation sets
-- Saves as JSONL files in `fine_tuning/data/`
-
-**Note**: The `--convert-dataset` command handles import issues automatically and is the recommended way to run dataset conversion.
-
-## 📈 Performance Tips
-
-1. **Component Isolation**: Each component can be developed and tested independently
-2. **Shared Database**: Vector database provides efficient data sharing between components
-3. **Resume Capability**: Use `--start-from` to resume from any step
-4. **Memory Management**: Adjust chunk sizes for large documents
-5. **Rate Limiting**: Built-in delays prevent API rate limits
-
-## 🐛 Troubleshooting
-
-### Common Issues
-
-1. **API Rate Limits**: Increase rate limit delays in settings
-2. **Memory Issues**: Reduce chunk sizes in extractor config
-3. **File Not Found**: Ensure PDFs are in `data/raw/` directory
-4. **Vector DB Errors**: Use `--reset-db` to clear corrupted database
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Add tests for new functionality
-4. Ensure all tests pass
-5. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🙏 Acknowledgments
-
-- ChromaDB for vector database functionality
-- Sentence Transformers for embeddings
-- OpenAI and Google for LLM APIs
-- PyMuPDF for PDF processing
+Code: [MIT](LICENSE). The statutes are public legislation of the Government of India
+(see [India Code](https://www.indiacode.nic.in/)).
