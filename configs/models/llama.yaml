@@ -1,0 +1,45 @@
+# Llama 3.1 8B Instruct + LoRA. Hyperparameters are the ones used for the released adapter.
+# Adding a new model only needs a new YAML file in this folder (see README > Adding a model).
+model_name: meta-llama/Llama-3.1-8B-Instruct
+hub_model_id: IshatShivhare/llama3-8b-ins-lora-legalai
+max_context_length: 4096
+use_fast_tokenizer: false
+dtype: bfloat16
+load_in_4bit: false          # true = QLoRA (needs the `quant` extra and a CUDA GPU)
+
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+# Passed verbatim to transformers.TrainingArguments.
+training:
+  num_train_epochs: 3
+  learning_rate: 2.0e-4
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 16
+  warmup_steps: 100
+  max_grad_norm: 0.3
+  optim: adamw_torch
+  bf16: true
+  eval_strategy: steps
+  eval_steps: 200
+  logging_steps: 50
+  logging_first_step: true
+  save_steps: 500
+  save_total_limit: 3
+  report_to: tensorboard
+  gradient_checkpointing: true
+  gradient_checkpointing_kwargs: {use_reentrant: false}
+
+# The released adapter was trained with loss on the full sequence (prompt + answer).
+# true = loss on the assistant answer only (recommended for new runs).
+completion_only_loss: true
+
+generation:
+  max_new_tokens: 1024
+  do_sample: false             # greedy decoding for reproducible evaluation
+  temperature: 0.3             # used only when do_sample is true
+  top_p: 0.9
