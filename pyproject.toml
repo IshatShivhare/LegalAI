@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,12 +8,12 @@ version = "1.0.0"
 description = "End-to-end legal QA: LLM-generated training data from statute PDFs, hybrid RAG with cross-encoder reranking, and LoRA fine-tuning of open LLMs."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Ishat Shivhare" }]
 keywords = ["legal-ai", "rag", "lora", "fine-tuning", "synthetic-data", "llm"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 # Core dependencies are deliberately light: everything heavy is an optional extra and
@@ -45,7 +45,7 @@ train = [
 quant = ["bitsandbytes>=0.43"]
 dev = [
     "pytest>=8.0",
-    "ruff>=0.6",
+    "ruff==0.17.7",  # pinned so CI lint/format results do not change with ruff releases
 ]
 all = ["legalai[datagen,rag,train]"]
 
